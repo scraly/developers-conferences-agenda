@@ -463,6 +463,10 @@
     "latitude": 12.98815675,
     "longitude": 77.62260003796
   },
+  "Benguerir (Morocco)": {
+    "latitude": 32.2327363,
+    "longitude": -7.9465013
+  },
   "Benha (Egypt)": {
     "latitude": 30.4624974,
     "longitude": 31.184063
@@ -2554,10 +2558,6 @@
   "Milwaukee, WI (USA)": {
     "latitude": 43.0410344,
     "longitude": -87.9096783
-  },
-  "Minato (Japan)": {
-    "latitude": 35.6580089,
-    "longitude": 139.7515137
   },
   "Minna (Nigeria)": {
     "latitude": 9.6187093,
