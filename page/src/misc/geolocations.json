@@ -35,6 +35,10 @@
     "latitude": 5.4540953,
     "longitude": 7.5153071
   },
+  "Abidjan (Ivory Coast)": {
+    "latitude": 5.320357,
+    "longitude": -4.016107
+  },
   "Abomey-Calavi (Benin)": {
     "latitude": 6.51096225,
     "longitude": 2.3303076367454025
@@ -1399,6 +1403,10 @@
     "latitude": 54.3706858,
     "longitude": 18.61298210330077
   },
+  "Gdańsk (Poland)": {
+    "latitude": 54.3482907,
+    "longitude": 18.6540233
+  },
   "Gdynia (Poland)": {
     "latitude": 54.518352,
     "longitude": 18.5291932
@@ -1959,6 +1967,10 @@
     "latitude": 27.708317,
     "longitude": 85.3205817
   },
+  "Katowice (Poland)": {
+    "latitude": 50.2137315,
+    "longitude": 19.0058848
+  },
   "Keffi (Nigeria)": {
     "latitude": 8.8453176,
     "longitude": 7.876834
@@ -2354,6 +2366,10 @@
   "Maceió (Brazil)": {
     "latitude": -9.6660417,
     "longitude": -35.7352167
+  },
+  "Machala (Ecuador)": {
+    "latitude": -3.3148937,
+    "longitude": -79.9512804
   },
   "Madison, WI (USA)": {
     "latitude": 43.074761,
@@ -3067,6 +3083,10 @@
     "latitude": 40.5736366,
     "longitude": 15.7835038
   },
+  "Pilsen (Czechia)": {
+    "latitude": 49.7477415,
+    "longitude": 13.3775249
+  },
   "Pisa (Italy)": {
     "latitude": 43.7228386,
     "longitude": 10.4016888
@@ -3691,6 +3711,10 @@
     "latitude": 47.9986851,
     "longitude": 11.3410791
   },
+  "State College, PA (USA)": {
+    "latitude": 40.7944504,
+    "longitude": -77.8616386
+  },
   "Stavanger (Norway)": {
     "latitude": 58.9699756,
     "longitude": 5.7331073
@@ -4055,9 +4079,9 @@
     "latitude": -20.3200917,
     "longitude": -40.3376682
   },
-  "Vitoria (Spain)": {
-    "latitude": 42.8505845,
-    "longitude": -2.66145
+  "Vitória, ES (Brazil)": {
+    "latitude": -20.2796308,
+    "longitude": -40.3150036
   },
   "Volta (Ghana)": {
     "latitude": 6.5781373,
