@@ -1054,6 +1054,7 @@ All the data (past and coming) are available publicly in JSON:
 
 ### July
 
+* 1-2: [Sunny Tech 2027](https://sunny-tech.io/) - Montpellier (France) <a href="https://conference-hall.io/sunny-tech-2027"><img alt="CFP Sunny Tech 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2028-February-2027&color=green"></a>
 * 2: [Normandie.ai 2026](https://normandie.ai) - Rouen (France) <a href="https://conference-hall.io/normandie-ai-2026"><img alt="CFP Normandie.ai 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2013-May-2027&color=green"></a> <a href="https://strapi.normandie.ai/uploads/Dossier_de_Sponsoring_2025_Light_c14c656945.pdf"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 13-14: [Power Summit](https://events.m365-summits.de/PowerSummit1415Juli2026#/) - Online <a href="https://sessionize.com/power-summit-14-15-juli-2026-copy/"><img alt="CFP Power Summit" src="https://img.shields.io/static/v1?label=CFP&message=until%2001-January-2027&color=green"></a>
 * 14-16: [WeAreDevelopers World Congress 2027 - Europe](https://www.wearedevelopers.com/world-congress) - Berlin (Germany)
