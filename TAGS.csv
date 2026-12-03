@@ -4238,3 +4238,55 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-12-19-DevFest Morocco 26,language:english,tech:android,tech:google,topic:developers
 2027-03-18-Agile France 2027,language:english,topic:agile,topic:software-development
 2027-10-27-OffensiveCon Tokyo 2027,language:english,tech:security,topic:offensive-security
+2026-12-05-DevFest Pennsylvania State University 2026,language:english
+2026-12-09-DevFest 2026 with GDG 3City,undefined
+2026-12-10-Developers vPub 0x13,undefined
+2026-12-11-DevFest Machala 2026,undefined
+2026-12-11-GDG DevFest Toronto 2026,undefined
+2026-12-12-GHI-Con 2026,undefined
+2026-12-12-DevFest Libreville 2026,undefined
+2026-12-19-Devfest 2026,undefined
+2026-12-19-DevFest Makassar 2026,undefined
+2026-12-19-DevFest Cuenca 2026,undefined
+2027-01-22-PyCon CI 2027,undefined
+2027-01-25-NDC London 2027,undefined
+2027-01-28-FOSDEM PGDay 2027,undefined
+2027-01-30-DevFest Birmingham 2027,undefined
+2027-02-02-Quarkus:Dev,undefined
+2027-02-03-OSOD 2027 - Open Source Observability Day,undefined
+2027-02-06-DevFest Rīga 2027,undefined
+2027-02-12-CERN PGDay 2027,undefined
+2027-02-13-GopherCon Japan 2027,undefined
+2027-02-19-Power Platform Bootcamp Valencia 2027,undefined
+2027-02-23-axe-con 2027,undefined
+2027-03-02-PGConf India 2027,undefined
+2027-03-03-KubeAuto Day São Paulo,undefined
+2027-03-06-Global AI Bootcamp 2027 Valencia,undefined
+2027-03-12-PyCon SK 2027,undefined
+2027-03-15-KubeAuto Day Barcelona,undefined
+2027-03-16-Nordic PGDay 2027,undefined
+2027-03-18-pgDay Paris 2027,undefined
+2027-03-30-POSETTE: An Event for Postgres 2027,undefined
+2027-04-10-PGDay Boston 2027,undefined
+2027-04-11-PyCon Austria 2027,language:english,tech:python,topic:programming,topic:open-source
+2027-04-12-SREcon27 Americas,language:english,tech:site-reliability,topic:operations
+2027-04-13-PGConf.DE 2027,language:german,tech:postgresql,topic:database,topic:open-source
+2027-04-15-SUGCON Europe 2027,language:english,tech:software,topic:community
+2027-04-15-Nerdearla Chile 2027,language:spanish,tech:software,topic:community
+2027-04-16-PyCon CZ 2027,language:english,tech:python,topic:programming,topic:open-source
+2027-04-17-Orlando Code Camp 2027,language:english,tech:software,topic:programming,topic:community
+2027-04-18-All Things AI 2027,language:english,tech:ai,topic:machine-learning
+2027-04-21-Postgres Conference 2027,language:english,tech:postgresql,topic:database
+2027-04-22-MiXiT 2027,language:french,tech:software,topic:innovation
+2027-05-04-Tech Tactics in Education Spring 2027,language:english,tech:edtech,topic:education
+2027-05-11-PGConf.dev 2027,language:english,tech:postgresql,topic:database
+2027-05-20-PyCon Angola 2027,language:portuguese,tech:python,topic:programming,topic:open-source
+2027-05-21-Data Conference Switzerland 2027,language:english,tech:data,topic:data
+2027-05-24-MakeIT AI 2027,language:english,tech:ai,topic:machine-learning
+2027-05-28-NG Baguette Conf 2027,language:french,tech:angular,topic:web-development
+2027-06-03-AlpesCraft 2027,language:french,tech:software,topic:craftsmanship
+2027-06-09-SREday Katowice 2027 Q2,language:english,tech:site-reliability,topic:operations
+2027-06-21-Voxxed Days Luxembourg 2027,language:english,tech:software,topic:community
+2027-08-16-EuroSciPy 2027,language:english,tech:python,topic:scientific-computing
+2027-09-04-FrOSCon 2027,language:german,tech:software,topic:open-source
+2027-11-10-GopherConAU 2027,language:english,tech:go,topic:programming
