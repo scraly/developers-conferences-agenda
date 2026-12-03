@@ -219,6 +219,10 @@
     "latitude": 51.2211097,
     "longitude": 4.3997081
   },
+  "Aosta (Italy)": {
+    "latitude": 45.7373075,
+    "longitude": 7.3204025
+  },
   "Apeldoorn (Netherlands)": {
     "latitude": 52.1795738,
     "longitude": 5.9300775
@@ -1230,6 +1234,10 @@
   "Edinburgh (UK)": {
     "latitude": 55.9533456,
     "longitude": -3.1883749
+  },
+  "Edirne Merkez (Turkey)": {
+    "latitude": 41.6759327,
+    "longitude": 26.5587225
   },
   "Edmonton, AB (Canada)": {
     "latitude": 53.5462055,
