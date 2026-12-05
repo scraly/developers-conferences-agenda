@@ -4261,3 +4261,57 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-08-16-EuroSciPy 2027,language:english,tech:python,topic:scientific-computing
 2027-09-04-FrOSCon 2027,language:german,tech:software,topic:open-source
 2027-11-10-GopherConAU 2027,language:english,tech:go,topic:programming
+2026-12-09-DevFest 2026 with GDG 3City,language:polish,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
+2026-12-10-Developers vPub 0x13,language:polish,topic:developer,topic:community
+2026-12-11-DevFest Machala 2026,language:spanish,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
+2026-12-11-GDG DevFest Toronto 2026,language:english,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
+2026-12-12-DevFest Edirne,language:turkish,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
+2026-12-12-GHI-Con 2026,language:english,topic:developer,topic:conference
+2026-12-12-DevFest Libreville 2026,language:french,tech:android,tech:cloud,tech:ai,topic:security,topic:developer
+2026-12-19-Devfest 2026,language:english,tech:android,tech:cloud,tech:ai,topic:security,topic:developer
+2026-12-19-DevFest Makassar 2026,language:indonesian,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
+2026-12-19-DevFest Cuenca 2026,language:spanish,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
+2027-01-22-PyCon CI 2027,language:french,tech:python,topic:open-source,topic:developer,topic:conference
+2027-01-25-NDC London 2027,language:english,tech:dotnet,tech:csharp,tech:cloud,tech:ai,topic:developer
+2027-01-28-FOSDEM PGDay 2027,language:english,tech:postgresql,topic:open-source,topic:database,topic:developer
+2027-01-30-DevFest Birmingham 2027,language:english,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Moulins,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Lille,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Marseille,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Mulhouse,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Nancy,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Nantes,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Rennes,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Strasbourg,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Toulouse,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Bordeaux,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Lyon,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Epitech Summit 2027 - Nice,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-02-Quarkus:Dev,language:english,tech:quarkus,tech:java,topic:cloud,topic:open-source,topic:developer
+2027-02-02-Epitech Summit 2027 - Montpellier,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-03-Epitech Summit 2027 - La Réunion,language:french,tech:cloud,tech:ai,topic:students,topic:developer,topic:conference
+2027-02-03-OSOD 2027 - Open Source Observability Day,language:english,tech:observability,topic:open-source,topic:monitoring,topic:developer,topic:conference
+2027-02-04-Epitech Summit 2027 - Paris,language:french,tech:software,topic:education,topic:technology
+2027-02-06-DevFest Rīga 2027,language:english,tech:google,topic:developers,topic:community
+2027-02-07-Wintertech '27,language:italian,tech:software,topic:technology,topic:open-source
+2027-02-08-x402 {payload} North America,language:english,tech:payments,topic:open-source,topic:linux
+2027-02-12-CERN PGDay 2027,language:english,tech:postgresql,topic:databases,topic:open-source
+2027-02-13-GopherCon Japan 2027,language:english,tech:go,topic:programming,topic:open-source
+2027-02-19-Power Platform Bootcamp Valencia 2027,language:spanish,tech:power-platform,topic:bootcamp,topic:microsoft
+2027-02-22-AI Software Factory Summit,language:english,tech:ai,topic:software,topic:automation
+2027-02-23-axe-con 2027,language:english,tech:web,topic:accessibility,topic:quality
+2027-03-02-PGConf India 2027,language:english,tech:postgresql,topic:databases,topic:open-source
+2027-03-03-KubeAuto Day São Paulo,language:english,tech:kubernetes,topic:automation,topic:devops
+2027-03-06-Global AI Bootcamp 2027 Valencia,language:english,tech:ai,topic:bootcamp,topic:machine-learning
+2027-03-08-AWS Women's Community Summit,language:english,tech:aws,topic:cloud,topic:community
+2027-03-12-PyCon SK 2027,language:english,tech:python,topic:programming,topic:open-source
+2027-03-15-KubeAuto Day Barcelona,language:english,tech:kubernetes,topic:automation,topic:devops
+2027-03-16-Nordic PGDay 2027,language:english,tech:postgresql,topic:databases,topic:open-source
+2027-03-18-pgDay Paris 2027,language:english,tech:postgresql,topic:databases,topic:open-source
+2027-03-30-POSETTE: An Event for Postgres 2027,language:english,tech:postgresql,topic:databases,topic:open-source
+2027-04-06-ISPE Nordic Quality Summit 2027,language:english,tech:quality-assurance,topic:manufacturing,topic:pharmaceutical
+2027-04-10-PGDay Boston 2027,language:english,tech:postgresql,topic:databases,topic:open-source
+2027-05-05-PIVOTcon 2027,language:english,tech:data,topic:analytics,topic:open-source
+2027-07-01-Sunny Tech 2027,language:french,tech:software,topic:technology,topic:open-source
+2027-09-07-Devopsdays Portland,language:english,tech:devops,topic:operations,topic:cloud
+2027-12-06-Embedded Open Source Summit Japan,language:english,tech:embedded,topic:open-source,topic:hardware
