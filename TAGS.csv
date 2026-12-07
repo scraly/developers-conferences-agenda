@@ -4315,3 +4315,29 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-07-01-Sunny Tech 2027,language:french,tech:software,topic:technology,topic:open-source
 2027-09-07-Devopsdays Portland,language:english,tech:devops,topic:operations,topic:cloud
 2027-12-06-Embedded Open Source Summit Japan,language:english,tech:embedded,topic:open-source,topic:hardware
+2026-12-31-AI-Ready,language:english,tech:google,tech:ai,topic:career,topic:education
+2027-02-19-Global Power Platform and Agentic AI Summit 2027,language:english,tech:power-platform,tech:ai,topic:agentic-ai,topic:low-code
+2027-02-20-Global Power Platform Bootcamp 2027,language:english,tech:power-platform,topic:training,topic:low-code
+2027-02-25-Databricks Skåne Meetup 2027,language:english,tech:databricks,topic:data,topic:meetup
+2027-03-02-BizApps LATAM Summit 2027,language:spanish,tech:low-code,topic:business,topic:latam
+2027-03-02-Azure AI Connect Online 2027,language:english,tech:azure,tech:ai,topic:cloud
+2027-03-20-AWS Community Day Australia Online 2027,language:english,tech:aws,topic:cloud,topic:community
+2027-03-25-West Michigan M365 Community Day 2027,language:english,tech:microsoft-365,topic:community,topic:productivity
+2027-04-10-Global Azure 2027,language:english,tech:azure,topic:cloud
+2027-04-21-Genesys AI 2027,language:english,tech:ai,topic:contact-center,topic:customer-experience
+2027-05-06-BSidesSLC 2027,language:english,tech:security,topic:cybersecurity,topic:community
+2027-05-06-BSides Porto 2027,language:english,tech:security,topic:cybersecurity,topic:community
+2027-05-11-AGL All Member Meeting 2027,language:english,topic:business,topic:leadership,topic:management
+2027-05-17-Les Rencontres du PMI 2027,language:french,topic:project-management,topic:business
+2027-05-20-AASHE Canada Forum 2027,language:english,topic:sustainability,topic:higher-education
+2027-05-20-AI Coding Summit 2027,language:english,tech:ai,topic:coding
+2027-06-07-Codegarden 2027,language:english,tech:umbraco,topic:cms
+2027-06-10-The hidden costs of AI and the price of dependence 2027,language:french,tech:ai,topic:ethics,topic:policy
+2027-06-10-Azure Bootcamp Switzerland 2027,language:german,tech:azure,topic:training
+2027-06-24-AI Conf 2027,language:italian,tech:ai,topic:conference
+2027-06-24-OWASP Global AppSec EU 2027,language:english,tech:security,topic:application-security
+2027-08-18-RenderATL 2027,language:english,tech:web,topic:frontend
+2027-09-07-CYB3R DAYS Czechia 2027,language:czech,tech:security,topic:cybersecurity
+2027-09-12-Infobip Shift Zadar 2027,language:croatian,tech:cpaas,topic:communications
+2027-09-19-StarWest 2027,language:english,tech:technology,topic:conference
+2027-09-23-CMS Conf 2027,language:polish,tech:cms,topic:content-management
