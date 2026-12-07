@@ -7,18 +7,28 @@
  *   cfp: { untilDate: timestampMs, link, until } | {},
  *   tags: [{ key, value }], closedCaptions, scholarship, sponsoring
  *
- * Security notes (OWASP LLM Top 10):
- *   - LLM01/LLM04: event data is community-contributed; strings are truncated before
- *     reaching the AI context to limit indirect prompt injection surface.
+ * Security notes (OWASP LLM Top 10 + Agentic Top 10):
+ *   - LLM01/LLM04 / ASI01/ASI06: event data is community-contributed; strings are
+ *     stripped of HTML tags and markdown syntax before truncation to reduce agent
+ *     goal-hijack and context-poisoning surface.
  *   - LLM05: URLs are validated to https:// to prevent javascript: or data: URIs
  *     from being returned to an AI that might navigate to them.
  *   - LLM10: results are hard-capped to prevent context flooding.
+ *   - ASI04: supply chain risk — community PRs are the only gate before data reaches
+ *     the agent context; no additional mitigation is possible at this layer.
  */
 
 const MAX_RESULTS = 100
 const MAX_STR = 200
 
-const safeStr = (s) => (typeof s === 'string' ? s.slice(0, MAX_STR) : null)
+// Strip HTML tags and common markdown syntax before truncating (ASI01/ASI06).
+const safeStr = (s) => {
+  if (typeof s !== 'string') return null
+  return s
+    .replace(/<[^>]*>/g, '')
+    .replace(/[*_`#[\]]/g, '')
+    .slice(0, MAX_STR)
+}
 const safeUrl = (u) => (typeof u === 'string' && /^https?:\/\//.test(u) ? u : null)
 
 const matchesText = (event, text) => {

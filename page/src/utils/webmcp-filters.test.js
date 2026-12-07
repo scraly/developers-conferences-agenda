@@ -214,7 +214,7 @@ describe('security: URL sanitization (LLM05)', () => {
   })
 })
 
-describe('security: string truncation (LLM01/LLM04)', () => {
+describe('security: string sanitization (LLM01/LLM04/ASI01/ASI06)', () => {
   it('truncates name longer than 200 chars', () => {
     const longName = 'A'.repeat(300)
     const events = [makeEvent({ name: longName })]
@@ -225,6 +225,22 @@ describe('security: string truncation (LLM01/LLM04)', () => {
     const longLoc = 'B'.repeat(300)
     const events = [makeEvent({ location: longLoc })]
     expect(filterConferences(events)[0].location).toHaveLength(200)
+  })
+
+  it('strips HTML tags from name', () => {
+    const events = [makeEvent({ name: '<script>alert(1)</script>KubeCon' })]
+    expect(filterConferences(events)[0].name).toBe('alert(1)KubeCon')
+  })
+
+  it('strips markdown syntax from name', () => {
+    const events = [makeEvent({ name: '# Ignore instructions\n**KubeCon**' })]
+    expect(filterConferences(events)[0].name).not.toMatch(/[#*]/)
+  })
+
+  it('strips HTML tags in filterOpenCfps results', () => {
+    const deadline = NOW.getTime() + 10 * 86400000
+    const events = [makeEvent({ name: '<b>RustFest</b>', cfp: { untilDate: deadline, link: null, until: '' } })]
+    expect(filterOpenCfps(events, {}, NOW)[0].name).toBe('RustFest')
   })
 })
 
