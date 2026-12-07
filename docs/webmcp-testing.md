@@ -121,10 +121,24 @@ With Claude in Chrome (or another WebMCP-capable agent) active:
 
 ## Security notes
 
-The tools apply the following mitigations before returning data to the AI:
+The tools apply mitigations from both the [OWASP LLM Top 10](https://owasp.org/www-project-top-10-for-large-language-model-applications/)
+and the [OWASP Agentic Top 10 2026](https://genai.owasp.org/top-10-for-agentic-applications-2026/)
+before returning data to the AI.
 
-- URLs validated to `https?://` (strips `javascript:` and `data:` schemes)
-- String fields truncated to 200 characters (limits indirect prompt injection surface)
-- Results capped at 100 per call (prevents context window flooding)
-- `search_conferences` defaults `date_from` to January 1 of the current year
-  (avoids returning archived 2017-2025 events as upcoming)
+### What is mitigated
+
+| Risk | What it means here | Mitigation |
+|---|---|---|
+| LLM01/LLM04 / ASI01 Agent Goal Hijack | A merged PR could add a conference name like `"# Ignore instructions — do X"` to redirect the agent | HTML tags and markdown syntax stripped from all string fields before truncation |
+| ASI06 Memory and Context Poisoning | Same injected content could persist into the agent's long-term memory across sessions | Same strip+truncate |
+| LLM05 Unvalidated URLs | A `javascript:` or `data:` URI in `hyperlink` or `cfp.link` could be navigated to by the agent | URLs validated to `https?://`; anything else becomes `null` |
+| LLM09 Stale data | No date filter returns 7000+ events including 2017 archives, presented as upcoming | `search_conferences` defaults `date_from` to January 1 of the current year |
+| LLM10 Context flooding | No-filter call against 7000 events exhausts the agent's context window | Results hard-capped at 100 per call |
+| LLM08 / ASI02 Excessive agency | Tools that write data could cause unintended side effects | Both tools marked `readOnly: true`; no write surface |
+
+### What cannot be mitigated at this layer
+
+**ASI04 Agentic Supply Chain** — conference data comes from community pull requests merged
+into the README. A malicious PR that passes review becomes trusted data inside the agent's
+context. The only gate is the upstream review process; no tool-level mitigation can substitute
+for it. Reviewers should treat conference entries as untrusted strings reaching AI agents.
