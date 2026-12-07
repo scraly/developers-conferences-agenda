@@ -2,6 +2,10 @@ import { tool } from 'webmcp-tools'
 import allEvents from 'misc/all-events.json'
 import { filterConferences, filterOpenCfps } from 'utils/webmcp-filters'
 
+if (import.meta.env.DEV) {
+  import('webmcp-tools/devtools').then(({ initDevtools }) => initDevtools())
+}
+
 tool('search_conferences', {
   description:
     'Search developer conferences by topic, country, or date range. ' +
