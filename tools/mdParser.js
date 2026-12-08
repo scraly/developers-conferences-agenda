@@ -320,7 +320,15 @@ const hasTrustedShieldsUrl = (text) => {
   });
 };
 
-const extractCfp = (shieldCode) => {
+const extractCfp = (miscCode) => {
+  // Isolate the CFP badge (with its wrapping link if any): other shields on the
+  // same line (e.g. Closed Captions) would otherwise be matched by the greedy
+  // label/message regexes below.
+  const shieldCode = (
+    miscCode.match(/<a[^>]*>\s*<img[^>]*label=CFP&[^>]*>\s*<\/a>/i)
+    || miscCode.match(/<img[^>]*label=CFP&[^>]*>/i)
+    || [miscCode]
+  )[0];
   if (!hasTrustedShieldsUrl(shieldCode)) return {};
   const label = shieldCode.replaceAll(/^.*label=([^&]*)&.*$/g, "$1");
   if (!label.match(/cfp/i)) return {};
