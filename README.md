@@ -660,6 +660,7 @@ All the data (past and coming) are available publicly in JSON:
 * 25-29: [NDC London 2027](https://ndclondon.com) - London (UK) <a href="https://sessionize.com/ndc-london-2027/"><img alt="CFP NDC London 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-August-2026&color=red"></a>
 * 27: [eBPF Security Summit Online 2027](https://ebpf.io/summit-2027/) - Online <a href="https://sessionize.com/ebpf-security-summit-2027/"><img alt="CFP eBPF Security Summit Online 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2024-November-2026&color=red"></a>
 * 28: [Code & Compliance 2027](https://codeandcompliance.orcwg.org) - Brussels (Belgium) <a href="https://sessionize.com/codeandcompliance_jan2027/"><img alt="CFP Code & Compliance 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2007-December-2026&color=red"></a> <a href="https://codeandcompliance.orcwg.org"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
+* 28: [CHAOSScon Europe 2027](https://www.chaoss.community/chaosscon-2027-eu) - Brussels (Belgium)
 * 28: [Drupal 4 Gov 2027](http://drupal4gov.eu/) - Brussels (Belgium) <a href="https://pretalx.com/drupal-4-gov-2027-2026/cfp"><img alt="CFP Drupal 4 Gov 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2015-November-2026&color=red"></a>
 * 28-29: [MySQL Belgian Days 2027](https://sessionize.com/mysql-belgian-days-2027/) - Brussels (Belgium) <a href="https://sessionize.com/mysql-belgian-days-2027/"><img alt="CFP MySQL Belgian Days 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-November-2026&color=red"></a>
 * 28-29: [FOSDEM PGDay 2027](https://2027.fosdempgday.org/) - Brussels (Belgium) <a href="https://2027.fosdempgday.org/callforpapers/"><img alt="CFP FOSDEM PGDay 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2001-December-2026&color=red"></a>
@@ -885,6 +886,7 @@ All the data (past and coming) are available publicly in JSON:
 * 8-9: [AtlSecCon 2027](https://www.atlseccon.com) - Halifax, NS (Canada) <a href="https://sessionize.com/atlseccon-2027/"><img alt="CFP AtlSecCon 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2001-January-2027&color=green"></a>
 * 9: [BSides Groningen 2027](https://bsidesgrunn.org/) - Groningen (Netherlands) <a href="https://sessionize.com/bsides-groningen-2027/"><img alt="CFP BSides Groningen 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-January-2027&color=green"></a> <a href="https://bsidesgrunn.org/2025/01/21/sponsoring/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 9: [BSides OT UK 2027](https://bsidesot.uk/) - Manchester (UK) <a href="https://pretalx.com/bsides-ot-uk-2027/cfp"><img alt="CFP BSides OT UK 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2003-January-2027&color=green"></a>
+* 9-11: [WordCamp Asia 2027](https://asia.wordcamp.org/2027) - Penang (Malaysia)
 * 10: [Melbourne Data Saturday 2027](https://datasaturdays.com/Dashboard) - Melbourne (Australia) <a href="https://sessionize.com/melbourne-data-saturday-2027/"><img alt="CFP Melbourne Data Saturday 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-January-2027&color=green"></a>
 * 10: [Global Azure 2027](https://globalazure.pt/) - Lisbon (Portugal) <a href="https://sessionize.com/global-azure-portugal-2027/"><img alt="CFP Global Azure 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-January-2027&color=green"></a> <a href="https://globalazure.pt/#contact"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 10: [DEVJVM Barranquilla Colombia 2027](https://devjvm.com) -  Barranquilla (Colombia) <a href="https://sessionize.com/devjvm-2027"><img alt="CFP DEVJVM Barranquilla Colombia 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2018-December-2026&color=green"></a>
@@ -922,7 +924,7 @@ All the data (past and coming) are available publicly in JSON:
 * 19-20: [foss-north 2027](https://foss-north.se/2027/index.html) - Göteborg (Sweden) <a href="https://foss-north.se/events/2027/callforpapers/"><img alt="CFP foss-north 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2015-February-2027&color=green"></a> <a href="https://foss-north.se/2027/contribute.html#sponsors"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 19-22: [Arc of AI 2027](https://www.arcofai.com/) - Austin, TX (USA) <a href="https://www.arcofai.com/cfp"><img alt="CFP Arc of AI 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2018-December-2026&color=green"></a>
 * 20-21: [DevOpsDays Atlanta 2027](https://devopsdays.org/events/2027-atlanta) - Atlanta, GA (USA) <a href="https://talks.devopsdays.org/devopsdays-atlanta-2027/cfp"><img alt="CFP DevOpsDays Atlanta 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2019-January-2027&color=green"></a>
-* 20-22: [PyCon DE 2027](https://pretalx.com/pyconde-2027/) - Heidelberg (Germany) <a href="https://pretalx.com/pyconde-2027/cfp"><img alt="CFP PyCon DE 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2020-December-2026&color=green"></a>
+* 20-22: [PyCon DE 2027](https://2027.pycon.de) - Heidelberg (Germany) <a href="https://pretalx.com/pyconde-2027/cfp"><img alt="CFP PyCon DE 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2020-December-2026&color=green"></a>
 * 21: [AiX Conference](https://aixconf.co.uk) - Newcastle upon Tyne (UK)
 * 21: [Genesys AI 2027](https://luma.com/uuand2iz) - Chicago, IL (USA) <a href="https://sessionize.com/genesys-ai/"><img alt="CFP Genesys AI 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-March-2027&color=green"></a>
 * 21-22: [GITEX AI MEDITERRANEAN](https://www.gitexitaly.com) - Rome (Italy)
@@ -959,7 +961,7 @@ All the data (past and coming) are available publicly in JSON:
 ### May
 
 * 1: [Boise Code Camp 2027](https://www.boisecodecamp.com) - Boise, ID (USA) <a href="https://sessionize.com/bcc2027/"><img alt="CFP Boise Code Camp 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-March-2027&color=green"></a>
-* 2-4: [Write the Docs Portland 2027](http://www.writethedocs.org/) - Portland, OR (USA) <a href="https://pretalx.com/wtd-portland-2027/cfp"><img alt="CFP Write the Docs Portland 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2018-January-2027&color=green"></a> <a href="http://www.writethedocs.org/sponsorship/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
+* 2-4: [Write the Docs Portland 2027](https://www.writethedocs.org/conf/portland/2027) - Portland, OR (USA) <a href="https://pretalx.com/wtd-portland-2027/cfp"><img alt="CFP Write the Docs Portland 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2018-January-2027&color=green"></a> <a href="http://www.writethedocs.org/sponsorship/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 3-5: [M365 Summit 2027](https://www.m365-summits.de/event/m365-summit-03-05-mai-2027) - Online <a href="https://sessionize.com/m365-summit-03-05-april-2027/"><img alt="CFP M365 Summit 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2005-December-2026&color=red"></a>
 * 4-6: [Innovate QA 2027](https://innovateqaevents.com) - Bellevue, WA (USA) <a href="https://sessionize.com/innovate-qa-2027/"><img alt="CFP Innovate QA 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2017-February-2027&color=green"></a> <a href="https://innovateqaevents.com/sponsor/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 4: [Tech Tactics in Education Spring 2027](https://techtacticsineducation.com/) - Online <a href="https://sessionize.com/tech-tactics-in-education-spring-2027"><img alt="CFP Tech Tactics in Education Spring 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2019-February-2027&color=green"></a>
@@ -1024,8 +1026,9 @@ All the data (past and coming) are available publicly in JSON:
 * 26-27: [GITEX AI SERBIA](https://www.gitexserbia.com) - Belgrade (Serbia)
 * 26-27: [EUCtech 2027](https://conference.euctech.dk) - Billund (Denmark) <a href="https://sessionize.com/euctech-denmark-conference-2027/"><img alt="CFP EUCtech 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2001-December-2026&color=red"></a>
 * 26-28: [WebExpo](https://webexpo.net) - Prague (Czechia) <a href="https://www.linkedin.com/company/923725"><img alt="CFP WebExpo" src="https://img.shields.io/static/v1?label=CFP&message=until%2001-October-2026&color=red"></a>
-* 27-28: [DevSum 2027](https://www.devsum.se) - Stockholm (Sweden) <a href="https://sessionize.com/devsum-2027/"><img alt="CFP DevSum 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2008-December-2026&color=green"></a> <a href="https://www.devsum.se/partners/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
+* 27-28: [DevSum 2027](https://www.devsum.se) - Stockholm (Sweden) <a href="https://sessionize.com/devsum-2027/"><img alt="CFP DevSum 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2008-December-2026&color=red"></a> <a href="https://www.devsum.se/partners/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 27-28: [Security Fest](https://securityfest.com/) - Göteborg (Sweden)
+* 27-29: [WordCamp Europe 2027](https://europe.wordcamp.org/2027) - Málaga (Spain)
 * 28: [NG Baguette Conf 2027](https://ngbaguette.angulardevs.fr/en/) - Paris (France) <a href="https://conference-hall.io/ng-baguette-conf-2027"><img alt="CFP NG Baguette Conf 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2029-January-2027&color=green"></a> <a href="https://ngbaguette.angulardevs.fr/en/sponsors/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 31-02/06: [Cloudland 2027](https://www.cloudland.org) - Soltau (Germany) <a href="https://sessionize.com/cloudland-2027/"><img alt="CFP Cloudland 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2017-March-2027&color=green"></a>
 * 31-04/06: [Domain-Driven Design Europe and Data Mesh Live 2027](https://dddeurope.com/) - Amsterdam (Netherlands) <a href="https://sessionize.com/aardling27/"><img alt="CFP Domain-Driven Design Europe and Data Mesh Live 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2017-January-2027&color=green"></a>
@@ -1037,11 +1040,13 @@ All the data (past and coming) are available publicly in JSON:
 * 2: [SSTIC](https://www.sstic.org) - Rennes (France)
 * 2-3: [NTD 2027](https://sessionize.com/ntd-2027/) - Tallinn (Estonia) <a href="https://sessionize.com/ntd-2027/"><img alt="CFP NTD 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-December-2026&color=green"></a>
 * 2-4: [EUCTech Oslo 2027](https://euctech.no/) - Oslo (Norway) <a href="https://sessionize.com/euctech-2027/"><img alt="CFP EUCTech 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2014-May-2027&color=green"></a> <a href="https://euctech.no/#sponsors"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
+* 2-5: [PyCon Italia 2027](https://2027.pycon.it) - Bologna (Italy)
 * 3: [Cloud Native Days France 2027](https://www.cloudnativedays.fr/) - Paris (France)
 * 3-4: [Devworld Conference](https://www.devworldconference.com) - Amsterdam (Netherlands)
 * 3-4: [Craft Conference 2027](https://craft-conf.com/2027/) - Budapest (Hungary) <a href="https://craft-conf.com/2027/join-as-a-speaker/"><img alt="CFP Craft Conference 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-November-2026&color=red"></a> <a href="https://craft-conf.com/2027/sponsors-partners/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 3-4: [AlpesCraft 2027](https://www.alpescraft.fr/) - Grenoble (France) <a href="https://www.alpescraft.fr/sponsoring/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 4: [BSides Kristiansand 2027](https://bsideskrs.no/) - Kristiansand (Norway) <a href="https://sessionize.com/bsides-kristiansand-2027/"><img alt="CFP BSides Kristiansand 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2003-January-2027&color=green"></a>
+* 5-6: [T-DOSE 2027](https://www.t-dose.org) - Geldrop (Netherlands)
 * 6-11: [AI Con USA 2027](https://aiconusa.techwell.com/) - Seattle, WA (USA) <a href="https://aiconusa.techwell.com/speak-ai-con-usa"><img alt="CFP AI Con USA 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2018-October-2026&color=red"></a>
 * 7-11: [Codegarden 2027](https://codegarden.umbraco.com/) - Copenhagen (Denmark) <a href="https://sessionize.com/codegarden-2027/"><img alt="CFP Codegarden 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2008-February-2027&color=green"></a>
 * 8-9: [21st Silicon Saxony Days 2027](https://www.silicon-saxony-day.de/) - Dresden (Germany) <a href="https://sessionize.com/21st-silicon-saxony-days/"><img alt="CFP 21st Silicon Saxony Days 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2013-December-2026&color=green"></a> <a href="https://www.silicon-saxony-day.de/%5C%5C%5C"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
@@ -1066,12 +1071,15 @@ All the data (past and coming) are available publicly in JSON:
 * 14-16: [ILA Women and Leadership Conference 2027](https://ilaglobalnetwork.org/events/8th-women-and-leadership-conference/) - Saint Paul, MN (USA) <a href="https://sessionize.com/ila-8th-women-and-leadership-conference/"><img alt="CFP ILA Women and Leadership Conference 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2013-November-2026&color=red"></a> <a href="https://ilaglobalnetwork.org/support-ila/#Branding"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 16: [AGNTSummit Sydney](https://events.linuxfoundation.org/agntsummit-sydney/) - Sydney (Australia)
 * 16-17: [Data Centre North America](https://datacentrecongress.com/northamerica) - San Jose, CA (USA)
+* 16-18: [Devoxx Poland 2027](https://devoxx.pl/) - Kraków (Poland) <a href="https://devoxxpl27.cfp.dev/"><img alt="CFP devoxx poland 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2028-February-2027&color=green"></a>
+* 18-19: [PyCon Thailand 2027](https://th.pycon.org) - Bangkok (Thailand)
 * 19-22: [eduWeb Summit 2027](https://www.eduwebsummit.com) - Charleston, SC (USA) <a href="https://sessionize.com/eduwebsummit2027/"><img alt="CFP eduWeb Summit 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2018-December-2026&color=green"></a> <a href="https://www.eduwebsummit.com/general-information/participate-with-eduweb"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 21-25: [VibeKode Munich](https://vibekode.it/munich) - Munich (Germany)
 * 21-22: [Voxxed Days Luxembourg 2027](https://luxembourg.voxxeddays.com/en/) - Luxembourg (Luxembourg)
 * 24: [AWS Community Summit Birmingham 2027](https://www.comsum.co.uk/brum-27) - Birmingham (UK) <a href="https://sessionize.com/aws-community-summit-birmingham-20266087/"><img alt="CFP AWS Community Summit Birmingham 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2029-April-2027&color=green"></a>
 * 24: [AI Conf 2027](https://www.aiconf.it) - Milan (Italy) <a href="https://sessionize.com/ai-conf-2027/"><img alt="CFP AI Conf 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-January-2027&color=green"></a> <a href="https://www.aiconf.it/diventa-sponsor"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 24-25: [OWASP Global AppSec EU 2027](https://www.owasp.org) - Vienna (Austria) <a href="https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/"><img alt="CFP OWASP Global AppSec EU 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2029-January-2027&color=green"></a>
+* 28-01/07: [DWX](https://www.developer-world.com/dwx) - Mannheim (Germany)
 
 ### July
 
@@ -1088,7 +1096,7 @@ All the data (past and coming) are available publicly in JSON:
 
 * 2-6: [Visual Studio Live! & Artificial Intelligence Live! 2027](https://vslive.com/events/microsofthq-2027/home.aspx) - Redmond, WA (USA) <a href="https://sessionize.com/VSLAILMSHQ27/"><img alt="CFP Visual Studio Live! & Artificial Intelligence Live! 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2014-December-2026&color=green"></a>
 * 9-13: [TechMentor & Cybersecurity Live 2027](https://techmentorevents.com/events/microsofthq-2027/home.aspx) - Redmond, WA (USA) <a href="https://sessionize.com/TMCLMSHQ27/"><img alt="CFP TechMentor & Cybersecurity Live 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2014-December-2026&color=green"></a> <a href="https://techmentorevents.com/pages/sponsorship.aspx"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
-* 9-14: [JuliaCon 2027](https://pretalx.com/juliacon-2027/) - Rhineland Palatinate (Germany) <a href="https://pretalx.com/juliacon-2027/cfp"><img alt="CFP JuliaCon 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2015-January-2027&color=green"></a>
+* 9-14: [JuliaCon 2027](https://juliacon.org/2027) - Tallinn (Estonia) <a href="https://pretalx.com/juliacon-2027/cfp"><img alt="CFP JuliaCon 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2015-January-2027&color=green"></a>
 * 10-11: [Devopsdays Chicago](https://devopsdays.org/events/2027-chicago) - Chicago, IL (USA)
 * 16-21: [EuroSciPy 2027](https://euroscipy.org/) - Leipzig (Germany)
 * 18-19: [RenderATL 2027](https://www.renderatl.com) - Atlanta, GA (USA) <a href="https://sessionize.com/renderatl-2027/"><img alt="CFP RenderATL 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2028-February-2027&color=green"></a> <a href="https://renderatl.typeform.com/to/Npyf4cgW"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
@@ -1098,12 +1106,16 @@ All the data (past and coming) are available publicly in JSON:
 ### September
 
 * 4-5: [FrOSCon 2027](https://froscon.org/) - Sankt Augustin (Germany)
+* 5-11: [DebConf27](https://wiki.debian.org/DebConf/27) - Asahikawa (Japan)
 * 7-8: [Devopsdays Portland](https://devopsdays.org/events/2027-portland-or) - Portland, OR (USA)
 * 7-8: [CYB3R DAYS Czechia 2027](https://www.cyb3r-days.com) - Prague (Czechia) <a href="https://sessionize.com/cyb3r-days-2027/"><img alt="CFP CYB3R DAYS Czechia 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2027-February-2027&color=green"></a>
+* 7-10: [RustConf 2027](https://rustconf.com) - Vancouver, BC (Canada) & Online
 * 9: [Escape 2027](https://escconf.com/) - Johannesburg (South Africa) <a href="https://sessionize.com/escape-2027/"><img alt="CFP Escape 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-March-2027&color=green"></a>
 * 9: [Open Nexus India Featuring: AGNTSummit + KubeCon + CloudNativeCon + Open Source Summit + PyTorch Conference](https://events.linuxfoundation.org/open-nexus-india/) - Bengaluru (India)
 * 12-14: [Infobip Shift Zadar 2027](https://shift.infobip.com/) - Zadar (Croatia) <a href="https://sessionize.com/infobip-shift-zadar-2027/"><img alt="CFP Infobip Shift Zadar 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2025-June-2027&color=green"></a> <a href="https://airtable.com/app4qAVnpHTyYZwmF/shrTF0IjYtOoG5IHM"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
+* 13-17: [DjangoCon US 2027](https://2027.djangocon.us) - Riverside, CA (USA)
 * 15-17: [Annual Global Summit on Robotics, AI and Machine Learning](https://vividglobalsummits.com/2027/agsrobot) - Rome (Italy)
+* 17-18: [Texas Linux Fest 2027](https://www.texaslinuxfest.org) - Austin, TX (USA)
 * 18: [BSides Kraków 2027](https://bsideskrakow.pl) - Kraków (Poland) <a href="https://sessionize.com/bsides-krakow-2027/"><img alt="CFP BSides Kraków 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-June-2027&color=green"></a>
 * 19-24: [StarWest 2027](https://starwestconf.com/) - Anaheim, CA (USA) <a href="https://starwestconf.com/speak-starwest"><img alt="CFP StarWest 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-January-2027&color=green"></a> <a href="https://starwestconf.com/#sponsors"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 20: [Embedded Open Source Summit Europe](https://events.linuxfoundation.org/embedded-open-source-summit-europe/) - Glasgow (UK)
@@ -1114,8 +1126,11 @@ All the data (past and coming) are available publicly in JSON:
 
 ### October
 
+* 4-7: [OCP Global Summit 2027](https://www.opencompute.org/events/ocp-summit/2027-ocp-global-summit) - San Francisco, CA (USA)
 * 6-7: [PyTorch Conference 2027](https://events.linuxfoundation.org/pytorch-conference-2027/) - San Jose, CA (USA)
 * 4-8: [Devoxx Belgium](https://devoxx.be) - Antwerp (Belgium) <a href="https://devoxx.be/sponsors"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
+* 12-14: [ROSCon Global 2027](https://roscon.ros.org/2027) - Kraków (Poland)
+* 17-19: [All Things Open 2027](https://allthingsopen.org/events/all-things-open-2027) - Raleigh, NC (USA)
 * 18-19: [Artificial Intelligence](https://artificialintelligence.novelticsconferences.com) - Barcelona (Spain)
 * 22: [Devopsdays bogota](https://devopsdays.org/events/2027-bogota) - Bogotá (Colombia)
 * 27-28: [OffensiveCon Tokyo 2027](https://pretalx.com/offensivecon27-tokyo/) - Tokyo (Japan) <a href="https://cfp.offensivecon.jp"><img alt="CFP OffensiveCon Tokyo 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2001-August-2027&color=green"></a>

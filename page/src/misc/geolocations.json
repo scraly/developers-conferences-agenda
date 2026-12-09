@@ -3043,6 +3043,10 @@
     "latitude": -31.7699736,
     "longitude": -52.3410161
   },
+  "Penang (Malaysia)": {
+    "latitude": 5.4065013,
+    "longitude": 100.2559077
+  },
   "Pereira (Colombia)": {
     "latitude": 4.8087174,
     "longitude": -75.690601
@@ -3370,6 +3374,10 @@
   "Rio de Janeiro (Brazil)": {
     "latitude": -22.9068467,
     "longitude": -43.1728965
+  },
+  "Riverside, CA (USA)": {
+    "latitude": 33.9732079,
+    "longitude": -117.3730926
   },
   "Riyadh (Saudi Arabia)": {
     "latitude": 23.333333,
