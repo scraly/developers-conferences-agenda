@@ -1999,6 +1999,10 @@
     "latitude": 52.0406502,
     "longitude": -0.7594092
   },
+  "Khartoum (Sudan)": {
+    "latitude": 15.5635972,
+    "longitude": 32.5349123
+  },
   "Kiel (Germany)": {
     "latitude": 54.3227085,
     "longitude": 10.135555
@@ -2358,6 +2362,10 @@
   "Luxembourg (Luxembourg)": {
     "latitude": 49.815273,
     "longitude": 6.129582999999999
+  },
+  "Luxor (Egypt)": {
+    "latitude": 25.702096,
+    "longitude": 32.647186
   },
   "Luzern (Switzerland)": {
     "latitude": 47.05016819999999,
@@ -3255,6 +3263,10 @@
     "latitude": 38.839824,
     "longitude": 65.7927794
   },
+  "Qena (Egypt)": {
+    "latitude": 26.2408267,
+    "longitude": 32.9084243
+  },
   "Quebec, QC (Canada)": {
     "latitude": 46.8130816,
     "longitude": -71.20745959999999
@@ -3750,6 +3762,10 @@
   "Stuttgart (Germany)": {
     "latitude": 48.7758459,
     "longitude": 9.1829321
+  },
+  "Sudan": {
+    "latitude": 14.5844444,
+    "longitude": 29.4917691
   },
   "Sunny Isles Beach, FL (USA)": {
     "latitude": 25.9426915,
