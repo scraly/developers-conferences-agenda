@@ -4341,3 +4341,30 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-09-12-Infobip Shift Zadar 2027,language:croatian,tech:cpaas,topic:communications
 2027-09-19-StarWest 2027,language:english,tech:technology,topic:conference
 2027-09-23-CMS Conf 2027,language:polish,tech:cms,topic:content-management
+2026-12-14-DevFest Luxor,language:english,tech:cloud,tech:ai,topic:developers,topic:google
+2026-12-15-DevFest Qina,language:english,tech:cloud,tech:ai,topic:developers,topic:google
+2027-01-28-CHAOSScon Europe 2027,language:english,topic:open-source,topic:community,topic:software
+2027-02-27-BSides Monterrey 2027,language:spanish,topic:security,topic:cybersecurity,topic:privacy
+2027-03-15-OpenShellCon Europe,language:english,topic:open-source,topic:cloud-native,topic:linux,tech:kubernetes
+2027-04-09-WordCamp Asia 2027,language:english,tech:wordpress,topic:cms,topic:web,topic:open-source
+2027-05-05-Women in Data Science Puget Sound 2027 Conference,language:english,topic:data,topic:data-science,topic:women-in-tech
+2027-05-26-dotSoftwareFactory,language:french,topic:software,topic:development,topic:engineering
+2027-05-27-WordCamp Europe 2027,language:english,tech:wordpress,topic:cms,topic:web,topic:open-source
+2027-06-02-PyCon Italia 2027,language:italian,tech:python,topic:programming,topic:open-source
+2027-06-05-T-DOSE 2027,language:dutch,topic:technology,topic:developers,topic:innovation
+2027-06-16-Devoxx Poland 2027,language:polish,tech:java,tech:jvm,topic:programming,topic:software
+2027-06-16-Convergence,language:french,topic:science,topic:technology,topic:innovation
+2027-06-18-PyCon Thailand 2027,language:thai,tech:python,topic:programming,topic:open-source
+2027-06-28-DWX,language:german,topic:developers,topic:software,topic:technology
+2027-07-15-Java Forum Stuttgart,language:german,tech:java,topic:programming,topic:software
+2027-09-05-DebConf27,language:english,topic:open-source,topic:debian,topic:linux
+2027-09-07-RustConf 2027,language:english,tech:rust,topic:programming,topic:open-source
+2027-09-13-DjangoCon US 2027,language:english,tech:django,tech:python,topic:web,topic:open-source
+2027-09-17-Texas Linux Fest 2027,language:english,topic:linux,topic:open-source,topic:technology
+2027-09-21-XtremeJ Online Conference,language:english,tech:java,topic:programming,topic:software
+2027-10-04-OCP Global Summit 2027,language:english,topic:open-source,topic:hardware,topic:data-center
+2027-10-12-ROSCon Global 2027,language:english,tech:ros,topic:robotics,topic:open-source
+2027-10-17-All Things Open 2027,language:english,topic:open-source,topic:technology,topic:developers
+2027-10-21-dotAI,language:french,tech:ai,topic:artificial-intelligence,topic:technology
+2027-10-27-BaselOne,language:german,topic:technology,topic:innovation,topic:business
+2027-11-03-Porto Tech Hub,language:portuguese,topic:technology,topic:startups,topic:innovation
