@@ -598,6 +598,7 @@ All the data (past and coming) are available publicly in JSON:
 * 14: [DevFest Luxor](https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-luxor-cloud-tech-amp-ai-powered-by-gdg-cloud-egypt/) - Luxor (Egypt) <a href="https://app.advocu.com/events/6b1578e2b8ad88082c709d9d"><img alt="CFP DevFest Luxor" src="https://img.shields.io/static/v1?label=CFP&message=until%2013-December-2026&color=green"></a>
 * 15: [DevFest Qina](https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-qina-cloud-tech-amp-ai-kickoff-gdg-cloud-egypt/) - Qena (Egypt)
 * 15: [Global AI Nights Sofia 2026](https://globalai.community/e/3bpbrt9d) - Sofia (Bulgaria) <a href="https://sessionize.com/gloabal-ai-nights-sofia/"><img alt="CFP Global AI Nights Sofia 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2027-November-2026&color=red"></a> <a href="https://globalai.community/partners"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
+* 15: [DevFest Nablus 2026](https://gdg.community.dev/events/details/google-gdg-on-campus-an-najah-national-university-nablus-state-of-palestine-presents-devfest-2026-bridging-ai-amp-opportunities/) - Nablus (Palestine)
 * 15: [GDG TECHMAS 2026](https://gdg.community.dev/events/details/google-gdg-qarshi-presents-gdg-techmas-2026-new-year-of-innovation/) - Qarshi (Uzbekistan)
 * 15-16: [QCon AI New York 2026](https://newyork.qcon.ai/?utm_source=eventlisting&utm_medium=referral&utm_campaign=medialisting_qainy26) - Jersey City, NJ (USA) <a href="https://newyork.qcon.ai/sponsors/newyork2026"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 15-25: ["12 Reasons Why" with Tech Experts  - Season 2](https://12reasons.theazway.com) - Online <a href="https://sessionize.com/12-reasons-why-with-tech-experts-co"><img alt="CFP '12 Reasons Why' with Tech Experts  - Season 2" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-November-2026&color=red"></a>
@@ -611,6 +612,7 @@ All the data (past and coming) are available publicly in JSON:
 * 18: [.NET Conf 2026](https://dotnetliguria.net) - Italy <a href="https://sessionize.com/net-conf-2026-by-dotnetliguria/"><img alt="CFP .NET Conf 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2014-December-2026&color=green"></a>
 * 18: [BSides RDU 2026](https://bsidesrdu.org) - Raleigh, NC (USA) <a href="https://sessionize.com/bsides-rdu-2026"><img alt="CFP BSides RDU 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-July-2026&color=red"></a>
 * 18: [DevFest Yenagoa 2026](https://gdg.community.dev/events/details/google-gdg-yenagoa-presents-devfest-yenagoa-2026/) - Yenagoa (Nigeria)
+* 18-25: [GDG DevFest Messina 2026 Special Edition](https://gdg.community.dev/events/details/google-gdg-nebrodi-presents-gdg-devfest-messina-2026-special-edition/) - Messina (Italy) <a href="https://app.advocu.com/events/6b1849d5b8ad88082c71f6d4"><img alt="CFP GDG DevFest Messina 2026 Special Edition" src="https://img.shields.io/static/v1?label=CFP&message=until%2013-December-2026&color=green"></a>
 * 19: [DevFest Cairo 2026](https://gdg.community.dev/events/details/google-gdg-cairo-presents-devfest-cairo-2026/) -  Abdeen (Egypt) <a href="https://app.advocu.com/events/6a5235429780e1cd15fb33a2"><img alt="CFP DevFest Cairo 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2002-October-2026&color=red"></a>
 * 19: [DevFest Bujumbura 2026](https://gdg.community.dev/events/details/google-gdg-bujumbura-presents-devfest-bujumbura-2026/) - Bujumbura (Burundi) <a href="https://sessionize.com/devfest-bujumbura-2026/"><img alt="CFP DevFest Bujumbura 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2005-December-2026&color=red"></a>
 * 19: [Kickstart DevFest 2026](https://gdg.community.dev/events/details/google-gdg-dushanbe-presents-kickstart-devfest-2026-explore-ai-innovations/) - Dushanbe (Tadjikistan)
@@ -999,6 +1001,7 @@ All the data (past and coming) are available publicly in JSON:
 * 10-12: [SQLDay 2027](https://sqlday.pl/en/) - Wrocław (Poland) <a href="https://sqlday.pl/en/"><img alt="CFP SQLDay 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-December-2026&color=green"></a> <a href="https://sqlday.pl/en/sqlday-2027/#sponsor"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 10-14: [JAX Mainz 2027](https://jax.de/mainz/) - Mainz (Germany)
 * 11-12: [AGL All Member Meeting 2027](https://sessionize.com/agl-all-member-meeting-japan-2027/) - Tokyo (Japan) <a href="https://sessionize.com/agl-all-member-meeting-japan-2027/"><img alt="CFP AGL All Member Meeting 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2021-March-2027&color=green"></a>
+* 11-12: [Devopsdays Austin](https://devopsdays.org/events/2027-austin) - Austin, TX (USA)
 * 11-13: [Percona Live Bay Area 2027](http://perconalive.com/) - Mountain View, CA (USA) <a href="https://sessionize.com/percona-live-BayArea-2027/"><img alt="CFP Percona Live Bay Area 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2005-March-2027&color=green"></a> <a href="http://perconalive.com/sponsoring/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 11-14: [PGConf.dev 2027](https://2027.pgconf.dev/) - Montreal (Canada) <a href="https://www.pgevents.ca/events/pgconfdev2027/callforpapers/new/"><img alt="CFP PGConf.dev 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2012-January-2027&color=green"></a>
 * 12: [Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon + PyTorch Conference](https://www.lfopensource.cn/open-nexus-china/) - Shanghai (China)
@@ -1109,6 +1112,7 @@ All the data (past and coming) are available publicly in JSON:
 * 21-22: [Voxxed Days Luxembourg 2027](https://luxembourg.voxxeddays.com/en/) - Luxembourg (Luxembourg)
 * 24: [AWS Community Summit Birmingham 2027](https://www.comsum.co.uk/brum-27) - Birmingham (UK) <a href="https://sessionize.com/aws-community-summit-birmingham-20266087/"><img alt="CFP AWS Community Summit Birmingham 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2029-April-2027&color=green"></a>
 * 24: [AI Conf 2027](https://www.aiconf.it) - Milan (Italy) <a href="https://sessionize.com/ai-conf-2027/"><img alt="CFP AI Conf 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-January-2027&color=green"></a> <a href="https://www.aiconf.it/diventa-sponsor"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
+* 24: [TechSummit 2027 in Amsterdam](https://techsummit.io/amsterdam-2027) - Amsterdam (Netherlands) <a href="https://pretalx.com/techsummit-2027-amsterdam/cfp"><img alt="CFP TechSummit 2027 in Amsterdam" src="https://img.shields.io/static/v1?label=CFP&message=Closed&color=red"></a> <a href="https://techsummit.io/sponsors-and-supporters/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 24-25: [OWASP Global AppSec EU 2027](https://www.owasp.org) - Vienna (Austria) <a href="https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/"><img alt="CFP OWASP Global AppSec EU 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2029-January-2027&color=green"></a>
 * 24: [Conf42 Feature Flags 2027](https://www.conf42.com/featureflags2027) - Online <a href="https://cfp.ninja/e/conf42-featureflags-2027"><img alt="CFP Conf42 Feature Flags 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2027-May-2027&color=green"></a>
 * 28-01/07: [DWX](https://www.developer-world.com/dwx) - Mannheim (Germany)
@@ -1139,6 +1143,7 @@ All the data (past and coming) are available publicly in JSON:
 
 ### September
 
+* 4: [Devopsdays Feira de Santana](https://devopsdays.org/events/2027-feira-de-santana) - Feira de Santana (Brazil)
 * 4-5: [FrOSCon 2027](https://froscon.org/) - Sankt Augustin (Germany)
 * 5-11: [DebConf27](https://wiki.debian.org/DebConf/27) - Asahikawa (Japan)
 * 7-8: [Devopsdays Portland](https://devopsdays.org/events/2027-portland-or) - Portland, OR (USA)
@@ -1172,6 +1177,7 @@ All the data (past and coming) are available publicly in JSON:
 * 18-19: [Artificial Intelligence](https://artificialintelligence.novelticsconferences.com) - Barcelona (Spain)
 * 21: [dotAI](https://www.dotai.io/) - Paris (France) <a href="https://www.dotai.io/cfp2027"><img alt="CFP dotAI" src="https://img.shields.io/static/v1?label=CFP&message=until%2003-May-2027&color=green"></a>
 * 22: [Devopsdays bogota](https://devopsdays.org/events/2027-bogota) - Bogotá (Colombia)
+* 27: [TechSummit 2027 in Berlin](https://techsummit.io/berlin-2027) - Berlin (Germany) <a href="https://pretalx.com/techsummit-2027-berlin/cfp"><img alt="CFP TechSummit 2027 in Berlin" src="https://img.shields.io/static/v1?label=CFP&message=Closed&color=red"></a> <a href="https://techsummit.io/sponsors-and-supporters/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 27-28: [OffensiveCon Tokyo 2027](https://pretalx.com/offensivecon27-tokyo/) - Tokyo (Japan) <a href="https://cfp.offensivecon.jp"><img alt="CFP OffensiveCon Tokyo 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2001-August-2027&color=green"></a>
 * 27-28: [BaselOne](https://baselone.org/) - Basel (Switzerland) <a href="https://baseltech.swiss"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 

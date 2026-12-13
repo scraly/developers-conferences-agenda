@@ -2555,6 +2555,10 @@
     "latitude": 33.4151005,
     "longitude": -111.831455
   },
+  "Messina (Italy)": {
+    "latitude": 38.1937571,
+    "longitude": 15.5542082
+  },
   "Mestre (Italy)": {
     "latitude": 45.4934881,
     "longitude": 12.2463181
@@ -2722,6 +2726,10 @@
   "Móstoles (Spain)": {
     "latitude": 40.3232129,
     "longitude": -3.8676291
+  },
+  "Nablus (Palestine)": {
+    "latitude": 32.2280665,
+    "longitude": 35.2370416
   },
   "Nagpur (India)": {
     "latitude": 21.1498134,
