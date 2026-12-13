@@ -515,7 +515,7 @@ All the data (past and coming) are available publicly in JSON:
 * 7-9: [Open Source Summit Japan 2026](https://events.linuxfoundation.org/open-source-summit-japan/) - Tokyo (Japan)
 * 7-10: [IT-Tage](https://www.it-tage.org) - Frankfurt (Germany) <a href="https://www.ittage.informatik-aktuell.de/index.html"><img alt="CFP IT-Tage" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-April-2026&color=red"></a>
 * 7-10: [ArchConf](https://archconf.com) - Clearwater, FL (USA)
-* 7-11: [APE 2026](https://ai-ape.nl/) - Apenheul (Netherlands) <a href="https://sessionize.com/ape-2026"><img alt="CFP APE 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2012-December-2026&color=green"></a>
+* 7-11: [APE 2026](https://ai-ape.nl/) - Apenheul (Netherlands) <a href="https://sessionize.com/ape-2026"><img alt="CFP APE 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2012-December-2026&color=red"></a>
 * 7-11: [Gitex Global](https://www.gitex.com) - Dubai (United Arab Emirates)
 * 8: [GDG Aix DevFest 2026](https://gdg.community.dev/events/details/google-gdg-aix-en-provence-presents-gdg-aix-devfest-2026-une-nouvelle-edition-provencale/) - Aix-en-Provence (France) <a href="https://app.advocu.com/events/6a1382fcb6e09b3194330fc7"><img alt="CFP GDG Aix DevFest 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-October-2026&color=red"></a>
 * 8: [Advanced Computing User Day 2026](https://www.surf.nl/en/agenda/advanced-computing-user-day) - Amsterdam (Netherlands) <a href="https://pretalx.surf.nl/acud-2026/cfp"><img alt="CFP Advanced Computing User Day 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2028-September-2026&color=red"></a>
@@ -599,6 +599,7 @@ All the data (past and coming) are available publicly in JSON:
 * 15: [DevFest Qina](https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-qina-cloud-tech-amp-ai-kickoff-gdg-cloud-egypt/) - Qena (Egypt)
 * 15: [Global AI Nights Sofia 2026](https://globalai.community/e/3bpbrt9d) - Sofia (Bulgaria) <a href="https://sessionize.com/gloabal-ai-nights-sofia/"><img alt="CFP Global AI Nights Sofia 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2027-November-2026&color=red"></a> <a href="https://globalai.community/partners"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 15: [GDG TECHMAS 2026](https://gdg.community.dev/events/details/google-gdg-qarshi-presents-gdg-techmas-2026-new-year-of-innovation/) - Qarshi (Uzbekistan)
+* 15-16: [QCon AI New York 2026](https://newyork.qcon.ai/?utm_source=eventlisting&utm_medium=referral&utm_campaign=medialisting_qainy26) - Jersey City, NJ (USA) <a href="https://newyork.qcon.ai/sponsors/newyork2026"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 15-25: ["12 Reasons Why" with Tech Experts  - Season 2](https://12reasons.theazway.com) - Online <a href="https://sessionize.com/12-reasons-why-with-tech-experts-co"><img alt="CFP '12 Reasons Why' with Tech Experts  - Season 2" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-November-2026&color=red"></a>
 * 15-31: [Trends in Testing 2026](https://www.imbus.de/konferenzen-und-events/trends-in-testing) - Online <a href="https://pretalx.com/tit2026te/cfp"><img alt="CFP Trends in Testing 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%20301-October-2026&color=red"></a>
 * 17: [aMP Day Luxembourg 2026](https://ampcommunity.online/amp-day-luxembourg-2026/) - Luxembourg (Luxembourg) <a href="https://sessionize.com/amp-day-Luxembourg-2026/"><img alt="CFP aMP Day Luxembourg 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-September-2026&color=red"></a>
@@ -637,6 +638,7 @@ All the data (past and coming) are available publicly in JSON:
 * 31: [Eventos Albacete 2026](https://sessionize.com/eventos-albacete-2026/) - Albacete (Spain) <a href="https://sessionize.com/eventos-albacete-2026/"><img alt="CFP Eventos Albacete 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2015-December-2026&color=green"></a>
 * 31: [ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era](https://twincities-techhub.lovable.app/about) - Online <a href="https://sessionize.com/acm-ieee-wie-twin-cities/"><img alt="CFP ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-December-2026&color=green"></a>
 * 31: [AI-Ready](https://gdg.community.dev/events/details/google-gdg-tripoli-presents-ai-ready-from-campus-to-caree/) - Tripoli (Libya)
+* 31: [FUN OCaml 2026](https://fun-ocaml.com/) - Bangalore (India) <a href="https://fun-ocaml.com/#sponsors"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 
 ## 2027
 
@@ -1067,7 +1069,7 @@ All the data (past and coming) are available publicly in JSON:
 * 2-3: [NTD 2027](https://sessionize.com/ntd-2027/) - Tallinn (Estonia) <a href="https://sessionize.com/ntd-2027/"><img alt="CFP NTD 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-December-2026&color=green"></a>
 * 2-4: [EUCTech Oslo 2027](https://euctech.no/) - Oslo (Norway) <a href="https://sessionize.com/euctech-2027/"><img alt="CFP EUCTech 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2014-May-2027&color=green"></a> <a href="https://euctech.no/#sponsors"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 2-5: [PyCon Italia 2027](https://2027.pycon.it) - Bologna (Italy)
-* 3: [Cloud Native Days France 2027](https://www.cloudnativedays.fr/) - Paris (France)
+* 3: [Cloud Native Days France 2027](https://www.cloudnativedays.fr/) - Paris (France) <a href="https://cloudnativedays.fr/cfp"><img alt="CFP Cloud Native Days France 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2021-January-2027&color=green"></a>
 * 3-4: [Devworld Conference](https://www.devworldconference.com) - Amsterdam (Netherlands)
 * 3-4: [Craft Conference 2027](https://craft-conf.com/2027/) - Budapest (Hungary) <a href="https://craft-conf.com/2027/join-as-a-speaker/"><img alt="CFP Craft Conference 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2030-November-2026&color=red"></a> <a href="https://craft-conf.com/2027/sponsors-partners/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 3-4: [AlpesCraft 2027](https://www.alpescraft.fr/) - Grenoble (France) <a href="https://www.alpescraft.fr/sponsoring/"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
@@ -1100,7 +1102,7 @@ All the data (past and coming) are available publicly in JSON:
 * 16: [AGNTSummit Sydney](https://events.linuxfoundation.org/agntsummit-sydney/) - Sydney (Australia)
 * 16-17: [Data Centre North America](https://datacentrecongress.com/northamerica) - San Jose, CA (USA)
 * 16-18: [Devoxx Poland 2027](https://devoxx.pl/) - Kraków (Poland) <a href="https://devoxxpl27.cfp.dev/"><img alt="CFP devoxx poland 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2028-February-2027&color=green"></a>
-* 16-18: [Convergence](https://www.convergescience.org/) - Montreal (Canada) <a href="https://pretalx.com/convergence-2027/cfp"><img alt="CFP Convergence" src="https://img.shields.io/static/v1?label=CFP&message=Open&color=green"></a> <a href="https://www.convergescience.org/partners"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
+* 16-18: [Convergence](https://www.convergescience.org/) - Montreal (Canada) <a href="https://pretalx.com/convergence-2027/cfp"><img alt="CFP Convergence" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-January-2027&color=green"></a> <a href="https://www.convergescience.org/partners"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 18-19: [PyCon Thailand 2027](https://th.pycon.org) - Bangkok (Thailand)
 * 19-22: [eduWeb Summit 2027](https://www.eduwebsummit.com) - Charleston, SC (USA) <a href="https://sessionize.com/eduwebsummit2027/"><img alt="CFP eduWeb Summit 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2018-December-2026&color=green"></a> <a href="https://www.eduwebsummit.com/general-information/participate-with-eduweb"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 21-25: [VibeKode Munich](https://vibekode.it/munich) - Munich (Germany)
