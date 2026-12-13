@@ -4368,3 +4368,38 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-10-21-dotAI,language:french,tech:ai,topic:ai,topic:technology
 2027-10-27-BaselOne,language:german,topic:technology,topic:software,topic:community
 2027-11-03-Porto Tech Hub,language:english,topic:technology,topic:software,topic:community
+2026-12-15-DevFest Nablus 2026,language:english,tech:google,topic:ai,topic:developer
+2026-12-15-QCon AI New York 2026,language:english,tech:ai,topic:machine-learning,topic:architecture
+2026-12-18-GDG DevFest Messina 2026 Special Edition,language:italian,tech:google,topic:ai,topic:developer
+2026-12-31-FUN OCaml 2026,language:english,tech:ocaml,topic:functional-programming,topic:open-source
+2027-01-21-Conf42 DevOps 2027,language:english,tech:devops,topic:devops,topic:cloud
+2027-02-04-Conf42 FinOps 2027,language:english,tech:finops,topic:cloud-cost,topic:devops
+2027-02-18-Conf42 Software Factory 2027,language:english,tech:devops,topic:software-factory,topic:ci-cd
+2027-02-24-SREday Warsaw 2027 Q1,language:english,tech:sre,topic:site-reliability-engineering,topic:devops
+2027-02-25-PLATFORMday NYC 2027 Q1,language:english,tech:platform-engineering,topic:platform,topic:devops
+2027-02-26-SREday NYC 2027 Q1,language:english,tech:sre,topic:site-reliability-engineering,topic:devops
+2027-03-02-LLMday NYC 2027 Q1,language:english,tech:llm,topic:ai,topic:machine-learning
+2027-03-04-Conf42 Site Reliability Engineering (SRE) 2027,language:english,tech:sre,topic:site-reliability-engineering,topic:devops
+2027-03-18-SREday London 2027 Q1,language:english,tech:sre,topic:site-reliability-engineering,topic:devops
+2027-03-18-Conf42 DevSecOps 2027,language:english,tech:devsecops,topic:security,topic:devops
+2027-04-08-Conf42 Infrastructure as Code 2027,language:english,tech:infrastructure-as-code,topic:devops,topic:cloud
+2027-04-15-PLATFORMday San Francisco 2027 Q2,language:english,tech:platform-engineering,topic:platform,topic:devops
+2027-04-16-SREday San Francisco 2027 Q2,language:english,tech:sre,topic:site-reliability-engineering,topic:devops
+2027-04-22-Conf42 Tokenomics 2027,language:english,tech:web3,topic:tokenomics,topic:crypto
+2027-05-11-Devopsdays Austin,language:english,tech:devops,topic:devops,topic:cloud
+2027-05-13-PLATFORMday London 2027 Q2,language:english,tech:platform-engineering,topic:platform,topic:devops
+2027-05-13-Conf42 Agent DLC 2027,language:english,tech:ai-agents,topic:ai,topic:developer
+2027-05-27-Conf42 Database DevOps 2027,language:english,tech:database,topic:devops,topic:data
+2027-06-10-LLMday NYC 2027 Q2,language:english,tech:llm,topic:ai,topic:machine-learning
+2027-06-10-Conf42 AI Governance 2027,language:english,tech:ai,topic:governance,topic:ethics
+2027-06-24-TechSummit 2027 in Amsterdam,language:english,tech:software,topic:technology,topic:developer
+2027-06-24-Conf42 Feature Flags 2027,language:english,tech:feature-flags,topic:devops,topic:software-development
+2027-08-19-Conf42 Software Supply Chain Security 2027,language:english,tech:security,topic:supply-chain,topic:devsecops
+2027-09-04-Devopsdays Feira de Santana,language:portuguese,tech:devops,topic:devops,topic:cloud
+2027-09-09-Conf42 AI Evals 2027,language:english,tech:ai,topic:evaluation,topic:machine-learning
+2027-09-23-Conf42 AI Agents 2027,language:english,tech:ai-agents,topic:ai,topic:machine-learning
+2027-10-14-Conf42 Context Engineering 2027,language:english,tech:ai,topic:context-engineering,topic:llm
+2027-10-27-TechSummit 2027 in Berlin,language:english,tech:software,topic:technology
+2027-11-18-Conf42 Platform Engineering 2027,language:english,tech:devops,topic:platform-engineering
+2027-12-02-Conf42 Software Delivery 2027,language:english,tech:devops,topic:software-delivery
+2027-12-16-Conf42 Chaos Engineering 2027,language:english,tech:devops,topic:chaos-engineering
