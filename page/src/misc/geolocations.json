@@ -191,6 +191,10 @@
     "latitude": 44.0545668,
     "longitude": 3.9857082
   },
+  "Angamaly (India)": {
+    "latitude": 10.1910284,
+    "longitude": 76.3874109
+  },
   "Anglet (France)": {
     "latitude": 43.4813927,
     "longitude": -1.5149935
@@ -1891,7 +1895,7 @@
     "latitude": 36.6816936,
     "longitude": -6.1377402
   },
-  "Jersey City (USA)": {
+  "Jersey City, NJ (USA)": {
     "latitude": 40.7215682,
     "longitude": -74.047455
   },
@@ -2555,6 +2559,10 @@
     "latitude": 33.4151005,
     "longitude": -111.831455
   },
+  "Messina (Italy)": {
+    "latitude": 38.1937571,
+    "longitude": 15.5542082
+  },
   "Mestre (Italy)": {
     "latitude": 45.4934881,
     "longitude": 12.2463181
@@ -2722,6 +2730,10 @@
   "Móstoles (Spain)": {
     "latitude": 40.3232129,
     "longitude": -3.8676291
+  },
+  "Nablus (Palestine)": {
+    "latitude": 32.2280665,
+    "longitude": 35.2370416
   },
   "Nagpur (India)": {
     "latitude": 21.1498134,
