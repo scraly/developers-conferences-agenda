@@ -1187,6 +1187,7 @@ All the data (past and coming) are available publicly in JSON:
 * 1: [AGNTSummit New York City](https://events.linuxfoundation.org/agntsummit-new-york-city/) - New York, NY (USA)
 * 1: [Arcasiles Community Talks 2027](https://arcasiles.com) - Madrid (Spain) <a href="https://sessionize.com/arcasiles-speaker-matching-program-spain/"><img alt="CFP Arcasiles Community Talks 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2006-November-2027&color=green"></a> <a href="https://arcasiles.com/es/community/partners"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 3: [Porto Tech Hub](https://portotechhub.com/conference-2027/) - Porto (Portugal)
+* 5: [Observability Conference Tokyo 2027](https://o11ycon.jp/) - Tokyo (Japan)
 * 8-11: [KubeCon + CloudNativeCon North America 2027](https://events.linuxfoundation.org/kubecon-cloudnativecon-north-america-2027/) - New Orleans, LA (USA)
 * 9: [AGNTSummit Tokyo](https://events.linuxfoundation.org/agntsummit-tokyo/) - Tokyo (Japan)
 * 10-12: [GopherConAU 2027](https://gophercon.com.au/) - Sydney (Australia)
