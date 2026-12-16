@@ -4416,3 +4416,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-06-14-ETHConf,language:english,tech:ethereum,topic:blockchain
 2027-06-17-DevConf.CZ 2027,language:czech,topic:development,tech:software
 2027-11-05-Observability Conference Tokyo 2027,language:english,topic:observability,tech:monitoring
+2027-01-20-Univention Summit 2027,language:english,tech:linux,topic:enterprise,topic:open-source
+2027-03-13-Cloud Native Rejekts,language:english,tech:kubernetes,topic:cloud-native,topic:open-source
+2027-08-25-KubeCon + CloudNativeCon Japan 2027,language:english,tech:kubernetes,topic:cloud-native,topic:open-source
