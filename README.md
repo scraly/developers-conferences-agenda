@@ -1166,6 +1166,7 @@ All the data (past and coming) are available publicly in JSON:
 * 9: [Escape 2027](https://escconf.com/) - Johannesburg (South Africa) <a href="https://sessionize.com/escape-2027/"><img alt="CFP Escape 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-March-2027&color=green"></a>
 * 9: [Open Nexus India Featuring: AGNTSummit + KubeCon + CloudNativeCon + Open Source Summit + PyTorch Conference](https://events.linuxfoundation.org/open-nexus-india/) - Bengaluru (India)
 * 9: [Conf42 AI Evals 2027](https://www.conf42.com/aievals2027) - Online <a href="https://cfp.ninja/e/conf42-aievals-2027"><img alt="CFP Conf42 AI Evals 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2012-August-2027&color=green"></a>
+* 9: [Agentic Life Sciences Day 2027](https://www.agenticlifesciencesday.com/) - Basel (Switzerland)
 * 12-14: [Infobip Shift Zadar 2027](https://shift.infobip.com/) - Zadar (Croatia) <a href="https://sessionize.com/infobip-shift-zadar-2027/"><img alt="CFP Infobip Shift Zadar 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2025-June-2027&color=green"></a> <a href="https://airtable.com/app4qAVnpHTyYZwmF/shrTF0IjYtOoG5IHM"><img alt="Sponsoring" src="https://img.shields.io/badge/sponsoring-8A2BE2"></a>
 * 13-17: [DjangoCon US 2027](https://2027.djangocon.us) - Riverside, CA (USA)
 * 15-17: [Annual Global Summit on Robotics, AI and Machine Learning](https://vividglobalsummits.com/2027/agsrobot) - Rome (Italy)
@@ -1205,6 +1206,7 @@ All the data (past and coming) are available publicly in JSON:
 * 9: [AGNTSummit Tokyo](https://events.linuxfoundation.org/agntsummit-tokyo/) - Tokyo (Japan)
 * 10-12: [GopherConAU 2027](https://gophercon.com.au/) - Sydney (Australia)
 * 17: [AGNTSummit Nairobi](https://events.linuxfoundation.org/agntsummit-nairobi/) - Nairobi (Kenya)
+* 17-18: [Agentic Engineering Days Zurich 2027](https://www.agenticdays.com/) - Zurich (Switzerland)
 * 18: [Conf42 Platform Engineering 2027](https://www.conf42.com/platform2027) - Online <a href="https://cfp.ninja/e/conf42-platform-2027"><img alt="CFP Conf42 Platform Engineering 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2021-October-2027&color=green"></a>
 * 20: [Open Source Summit Europe 2027](https://events.linuxfoundation.org/open-source-summit-europe-2027/) - Glasgow (UK)
 
