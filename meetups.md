@@ -95,6 +95,10 @@ Map: https://umap.openstreetmap.fr/en/map/meetups-france_1231721#6/47.078/3.296
 
 * [AI Builders Amsterdam](https://aibuilders.club) - Amsterdam <img alt="Category" src="https://img.shields.io/static/v1?label=Category&message=AI&color=gray" />
 
+## Poland
+
+* [WordUp Gdynia](https://wpgdynia.pl/) - Gdynia <img alt="Category" src="https://img.shields.io/static/v1?label=Category&message=Wordpress&color=purple" />
+
 ## Portugal
 
 * [AI Builders Lisbon](https://aibuilders.club) - Lisbon <img alt="Category" src="https://img.shields.io/static/v1?label=Category&message=AI&color=gray" />
