@@ -1103,6 +1103,10 @@
     "latitude": 46.796198,
     "longitude": 9.8236892
   },
+  "Dayton, OH (USA)": {
+    "latitude": 39.7589478,
+    "longitude": -84.1916069
+  },
   "Dead Sea (Jordan)": {
     "latitude": 31.6406337,
     "longitude": 35.5746844
@@ -1162,6 +1166,10 @@
   "Doha (Qatar)": {
     "latitude": 25.2856329,
     "longitude": 51.5264162
+  },
+  "Dos Hermanas (Spain)": {
+    "latitude": 37.283689,
+    "longitude": -5.9226718
   },
   "Dosso (Niger)": {
     "latitude": 13.0496369,
