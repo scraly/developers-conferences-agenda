@@ -4419,3 +4419,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-01-20-Univention Summit 2027,language:english,tech:linux,topic:enterprise,topic:open-source
 2027-03-13-Cloud Native Rejekts,language:english,tech:kubernetes,topic:cloud-native,topic:open-source
 2027-08-25-KubeCon + CloudNativeCon Japan 2027,language:english,tech:kubernetes,topic:cloud-native,topic:open-source
+2027-07-05-Riviera DEV,language:french,tech:software,topic:development
+2027-09-09-Agentic Life Sciences Day 2027,language:english,tech:ai,topic:life-sciences,topic:agentic
+2027-11-17-Agentic Engineering Days Zurich 2027,language:english,tech:ai,topic:engineering,topic:agentic
