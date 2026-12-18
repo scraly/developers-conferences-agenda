@@ -4424,3 +4424,31 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-11-17-Agentic Engineering Days Zurich 2027,language:english,tech:ai,topic:engineering,topic:agentic
 2027-06-07-CascadiaJS,topic:web,topic:ai,topic:javascript,tech:web,tech:ai-agents,tech:networking
 2027-04-15-2027 Applied Machine Learning Conference,topic:agentic-ai,topic:data,topic:data-science,topic:machine-learning,topic:scientific-computing,topic:ai
+2027-02-13-KCD Pune,language:english,tech:kubernetes,topic:cloud-native,topic:containers,topic:open-source
+2027-02-19-KCD Florida,language:english,tech:kubernetes,topic:cloud-native,topic:containers,topic:open-source
+2027-02-19-Global Power Platform Bootcamp 2027,language:spanish,tech:microsoft-power-platform,topic:low-code,topic:business-automation
+2027-02-19-Global Power Platform & Agent Bootcamp Online 2027,language:english,tech:microsoft-power-platform,topic:low-code,topic:ai,topic:agents
+2027-03-20-KCD Beijing,language:chinese,tech:kubernetes,topic:cloud-native,topic:containers,topic:open-source
+2027-03-25-KCD Bangkok,language:english,tech:kubernetes,topic:cloud-native,topic:containers,topic:open-source
+2027-04-08-PyTorch Conference Europe 2027,language:english,tech:pytorch,topic:machine-learning,topic:deep-learning,topic:open-source
+2027-04-13-KCD Washington DC,language:english,tech:kubernetes,topic:cloud-native,topic:containers,topic:open-source
+2027-04-16-KCD Cairo 2027,language:english,tech:kubernetes,topic:cloud-native,topic:containers,topic:open-source
+2027-04-17-KCD Hyderabad 2027,language:english,tech:kubernetes,topic:cloud-native,topic:containers,topic:open-source
+2027-04-20-Directions Community Spanish BC Day 2027,language:spanish,tech:microsoft-power-platform,topic:low-code,topic:business-automation
+2027-04-24-KCD Guadalajara,language:spanish,tech:kubernetes,topic:cloud-native,topic:containers,topic:open-source
+2027-05-13-Security BSides Budapest 2027,language:english,topic:security,topic:cybersecurity,topic:offensive-security
+2027-05-14-Ekoparty Security Conference 2027,language:english,topic:security,topic:cybersecurity,topic:offensive-security
+2027-05-15-BSidesDayton 2027,language:english,topic:security,topic:cybersecurity,topic:offensive-security
+2027-06-07-AI Native DevCon 2027,language:english,tech:ai,topic:development,topic:software
+2027-06-09-DevTalks 2027,language:english,topic:development,topic:software,topic:engineering
+2027-06-15-BC TechDays 2027,language:english,tech:microsoft,topic:business,topic:cloud
+2027-06-16-AGNTSummit Sydney 2027,language:english,tech:ai,topic:agents,topic:development
+2027-06-16-ISA OT Cybersecurity Summit,language:english,topic:cybersecurity,topic:operational-technology,topic:industrial-automation
+2027-06-21-PlatformCon Virtual Online 2027,language:english,tech:platform-engineering,topic:platform,topic:devops
+2027-06-22-PlatformCon Live Day London 2027,language:english,tech:platform-engineering,topic:platform,topic:devops
+2027-06-24-PlatformCon Live Day New York 2027,language:english,tech:platform-engineering,topic:platform,topic:devops
+2027-07-14-WeAreDevelopers World Congress 2027,language:english,topic:development,topic:software,topic:engineering
+2027-08-03-Association for Software Testing - CAST 2027,language:english,topic:testing,topic:quality-assurance,topic:software-testing
+2027-09-16-MCTTP Munich Cyber Tactics, Techniques & Procedures 2027,language:english,topic:cybersecurity,topic:threat-intelligence,topic:offensive-security
+2027-09-28-WeAreDevelopers World Congress 2027,language:english,topic:development,topic:software,topic:engineering
+2027-09-29-Cyber Security For Critical Assets #CS4CA,language:english,topic:cybersecurity,topic:critical-infrastructure,topic:critical-assets
