@@ -1,0 +1,2614 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:DCA
+BEGIN:VEVENT
+UID:Univention Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261220
+LOCATION:Bremen (Germany)
+SUMMARY:Univention Summit 2027
+URL:https://pretalx.com/univention-summit-2027/cfp
+DESCRIPTION:CFP Opened Until: 20-December-2026\nCFP Link: https://pretalx.c
+ om/univention-summit-2027/cfp\nEvent: https://www.univention-summit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:OpenEmbedded Workshop 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261220
+LOCATION:Brussels (Belgium)
+SUMMARY:OpenEmbedded Workshop 2027
+URL:https://pretalx.com/openembedded-workshop-2027/cfp
+DESCRIPTION:CFP Opened Until: 20-December-2026\nCFP Link: https://pretalx.c
+ om/openembedded-workshop-2027/cfp\nEvent: https://pretalx.com/openembedded-
+ workshop-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:Codemotion Roma 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261220
+LOCATION:Rome (Italy)
+SUMMARY:Codemotion Roma 2027
+URL:https://sessionize.com/codemotion-roma-2027
+DESCRIPTION:CFP Opened Until: 20-December-2026\nCFP Link: https://sessioniz
+ e.com/codemotion-roma-2027\nEvent: https://conferences.codemotion.com/roma/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides San Diego 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261220
+LOCATION:San Diego, CA (USA)
+SUMMARY:BSides San Diego 2027
+URL:https://sessionize.com/bsides-san-diego-2027/
+DESCRIPTION:CFP Opened Until: 20-December-2026\nCFP Link: https://sessioniz
+ e.com/bsides-san-diego-2027/\nEvent: https://www.bsidessd.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSidesSF 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261220
+LOCATION:San Francisco, CA (USA)
+SUMMARY:BSidesSF 2027
+URL:https://pretalx.com/bsidessf-2027/cfp
+DESCRIPTION:CFP Opened Until: 20-December-2026\nCFP Link: https://pretalx.c
+ om/bsidessf-2027/cfp\nEvent: https://www.bsidessf.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:SUGCON Europe 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261220
+LOCATION:Alicante (Spain)
+SUMMARY:SUGCON Europe 2027
+URL:https://sessionize.com/sugcon-europe-2027
+DESCRIPTION:CFP Opened Until: 20-December-2026\nCFP Link: https://sessioniz
+ e.com/sugcon-europe-2027\nEvent: https://europe.sugcon.events
+END:VEVENT
+BEGIN:VEVENT
+UID:PyCon DE 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261220
+LOCATION:Heidelberg (Germany)
+SUMMARY:PyCon DE 2027
+URL:https://pretalx.com/pyconde-2027/cfp
+DESCRIPTION:CFP Opened Until: 20-December-2026\nCFP Link: https://pretalx.c
+ om/pyconde-2027/cfp\nEvent: https://2027.pycon.de
+END:VEVENT
+BEGIN:VEVENT
+UID:DataGrillen 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261220
+LOCATION:Lingen (Germany)
+SUMMARY:DataGrillen 2027
+URL:https://sessionize.com/datagrillen-2027/
+DESCRIPTION:CFP Opened Until: 20-December-2026\nCFP Link: https://sessioniz
+ e.com/datagrillen-2027/\nEvent: https://datagrillen.com
+END:VEVENT
+BEGIN:VEVENT
+UID:AI & Copilot Summit 01.-02. Juni 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261221
+LOCATION:Online
+SUMMARY:AI & Copilot Summit 01.-02. Juni 2027
+URL:https://sessionize.com/ai-copilot-summit-01-02-juni-2027
+DESCRIPTION:CFP Opened Until: 21-December-2026\nCFP Link: https://sessioniz
+ e.com/ai-copilot-summit-01-02-juni-2027\nEvent: https://events.m365-summits
+ .de/AICopilotSummit0102Juni2027
+END:VEVENT
+BEGIN:VEVENT
+UID:PyData Venice Day 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261222
+LOCATION:Mestre (Italy)
+SUMMARY:PyData Venice Day 2027
+URL:https://sessionize.com/pydata-venice-day/
+DESCRIPTION:CFP Opened Until: 22-December-2026\nCFP Link: https://sessioniz
+ e.com/pydata-venice-day/\nEvent: https://venice.pydata.org/pydata-venice-da
+ y-27/
+END:VEVENT
+BEGIN:VEVENT
+UID:PlanetNix 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261223
+LOCATION:Pasadena, CA (USA)
+SUMMARY:PlanetNix 2027
+URL:https://sessionize.com/planet-nix-2027/
+DESCRIPTION:CFP Opened Until: 23-December-2026\nCFP Link: https://sessioniz
+ e.com/planet-nix-2027/\nEvent: https://planetnix.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 DevOps 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261224
+LOCATION:Online
+SUMMARY:Conf42 DevOps 2027
+URL:https://cfp.ninja/e/conf42-devops-2027
+DESCRIPTION:CFP Opened Until: 24-December-2026\nCFP Link: https://cfp.ninja
+ /e/conf42-devops-2027\nEvent: https://www.conf42.com/devops2027
+END:VEVENT
+BEGIN:VEVENT
+UID:DevFest 2026: Physical AI@dca-2026
+DTSTAMP:20261219T115525
+DTSTART:20261230
+LOCATION:Beer-Sheva (Israel)
+SUMMARY:DevFest 2026: Physical AI
+URL:https://app.advocu.com/events/69f8c1fdb1612f04884dd4d5
+DESCRIPTION:CFP Opened Until: 30-December-2026\nCFP Link: https://app.advoc
+ u.com/events/69f8c1fdb1612f04884dd4d5\nEvent: https://gdg.community.dev/eve
+ nts/details/google-gdg-rehovot-presents-devfest-2026-physical-ai/
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform & Agent Bootcamp NDAC Online 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261230
+LOCATION:Online
+SUMMARY:Global Power Platform & Agent Bootcamp NDAC Online 2027
+URL:https://sessionize.com/global-power-platform-ndac/
+DESCRIPTION:CFP Opened Until: 30-December-2026\nCFP Link: https://sessioniz
+ e.com/global-power-platform-ndac/\nEvent: https://ndac.community/
+END:VEVENT
+BEGIN:VEVENT
+UID:Cloud Native Perú 2026@dca-2026
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Lima (Peru)
+SUMMARY:Cloud Native Perú 2026
+URL:https://sessionize.com/cloud-native-peru/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/cloud-native-peru/\nEvent: https://cloud-native.pe
+END:VEVENT
+BEGIN:VEVENT
+UID:Debezium Community Showcase@dca-2026
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Online
+SUMMARY:Debezium Community Showcase
+URL:https://sessionize.com/debezium-community-showcase/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/debezium-community-showcase/\nEvent: https://debezium.io
+END:VEVENT
+BEGIN:VEVENT
+UID:ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era
+ @dca-2026
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Online
+SUMMARY:ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI
+  Era
+URL:https://sessionize.com/acm-ieee-wie-twin-cities/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/acm-ieee-wie-twin-cities/\nEvent: https://twincities-techhub.lovable.
+ app/about
+END:VEVENT
+BEGIN:VEVENT
+UID:M365 Community Day St. Louis 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:St. Louis, MO (USA)
+SUMMARY:M365 Community Day St. Louis 2027
+URL:https://sessionize.com/m365-community-day-st-louis-2027/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/m365-community-day-st-louis-2027/\nEvent: https://sessionize.com/m365
+ -community-day-st-louis-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides Rocket City 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Huntsville, AL (USA)
+SUMMARY:BSides Rocket City 2027
+URL:https://sessionize.com/bsides-rocket-city2007/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/bsides-rocket-city2007/\nEvent: https://bsidesrocketcity.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:Social Developers Conference 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Hamburg (Germany)
+SUMMARY:Social Developers Conference 2027
+URL:https://sessionize.com/social-developers-conference-2027/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/social-developers-conference-2027/\nEvent: https://socialdeveloperscl
+ ub.de
+END:VEVENT
+BEGIN:VEVENT
+UID:BSidesOK 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Glenpool, OK (USA)
+SUMMARY:BSidesOK 2027
+URL:https://sessionize.com/bsidesok-2027/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/bsidesok-2027/\nEvent: https://sessionize.com/bsidesok-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides Prague Czechia 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Prague (Czechia)
+SUMMARY:BSides Prague Czechia 2027
+URL:https://cfp.bsidesprg.cz/2027/submit/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://cfp.bside
+ sprg.cz/2027/submit/\nEvent: https://bsidesprg.cz
+END:VEVENT
+BEGIN:VEVENT
+UID:DevOpsDays Zurich 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Winterthur (Switzerland)
+SUMMARY:DevOpsDays Zurich 2027
+URL:https://sessionize.com/devopsdays-zurich-2027/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/devopsdays-zurich-2027/\nEvent: https://www.devopsdays.ch
+END:VEVENT
+BEGIN:VEVENT
+UID:CityAI by CityJS Conference@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:London (UK)
+SUMMARY:CityAI by CityJS Conference
+URL:https://sessionize.com/cityai2027/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/cityai2027/\nEvent: https://london.cityaiconf.org
+END:VEVENT
+BEGIN:VEVENT
+UID:Women in Tech Conference 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Málaga (Spain)
+SUMMARY:Women in Tech Conference 2027
+URL:https://sessionize.com/women-in-tech-malaga-conference-2027/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/women-in-tech-malaga-conference-2027/\nEvent: https://womenintechmala
+ ga.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:SQLDay 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Wrocław (Poland)
+SUMMARY:SQLDay 2027
+URL:https://sqlday.pl/en/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sqlday.pl
+ /en/\nEvent: https://sqlday.pl/en/
+END:VEVENT
+BEGIN:VEVENT
+UID:NTD 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Tallinn (Estonia)
+SUMMARY:NTD 2027
+URL:https://sessionize.com/ntd-2027/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/ntd-2027/\nEvent: https://sessionize.com/ntd-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:Data Saturday 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20261231
+LOCATION:Zagreb (Croatia)
+SUMMARY:Data Saturday 2027
+URL:https://sessionize.com/data-saturday-croatia-2027/
+DESCRIPTION:CFP Opened Until: 31-December-2026\nCFP Link: https://sessioniz
+ e.com/data-saturday-croatia-2027/\nEvent: https://datasaturdays.com/Event/2
+ 0260613-datasaturday0075
+END:VEVENT
+BEGIN:VEVENT
+UID:DevFest Rīga 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270101
+LOCATION:Riga (Latvia)
+SUMMARY:DevFest Rīga 2027
+URL:https://app.advocu.com/events/6af5696ba12308ce93c3e833
+DESCRIPTION:CFP Opened Until: 01-January-2027\nCFP Link: https://app.advocu
+ .com/events/6af5696ba12308ce93c3e833\nEvent: https://gdg.community.dev/even
+ ts/details/google-gdg-riga-presents-devfest-riga-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:AtlSecCon 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270101
+LOCATION:Halifax, NS (Canada)
+SUMMARY:AtlSecCon 2027
+URL:https://sessionize.com/atlseccon-2027/
+DESCRIPTION:CFP Opened Until: 01-January-2027\nCFP Link: https://sessionize
+ .com/atlseccon-2027/\nEvent: https://www.atlseccon.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Directions North America 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270101
+LOCATION:New Orleans, LA (USA)
+SUMMARY:Directions North America 2027
+URL:https://sessionize.com/directions-north-america-2027/
+DESCRIPTION:CFP Opened Until: 01-January-2027\nCFP Link: https://sessionize
+ .com/directions-north-america-2027/\nEvent: https://directionsna.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:DevOpsDays Raleigh 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270101
+LOCATION:Raleigh, NC (USA)
+SUMMARY:DevOpsDays Raleigh 2027
+URL:https://devopsdays.org/events/2027-raleigh/propose/
+DESCRIPTION:CFP Opened Until: 01-January-2027\nCFP Link: https://devopsdays
+ .org/events/2027-raleigh/propose/\nEvent: https://devopsdays.org/events/202
+ 7-raleigh
+END:VEVENT
+BEGIN:VEVENT
+UID:Power Summit@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270101
+LOCATION:Online
+SUMMARY:Power Summit
+URL:https://sessionize.com/power-summit-14-15-juli-2026-copy/
+DESCRIPTION:CFP Opened Until: 01-January-2027\nCFP Link: https://sessionize
+ .com/power-summit-14-15-juli-2026-copy/\nEvent: https://events.m365-summits
+ .de/PowerSummit1415Juli2026#/
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform & Agent Bootcamp Polish Edition Online 2027@dca-2
+ 027
+DTSTAMP:20261219T115525
+DTSTART:20270103
+LOCATION:Online
+SUMMARY:Global Power Platform & Agent Bootcamp Polish Edition Online 2027
+URL:https://sessionize.com/gppb2027pl/
+DESCRIPTION:CFP Opened Until: 03-January-2027\nCFP Link: https://sessionize
+ .com/gppb2027pl/\nEvent: https://events.teams.microsoft.com/event/12b6322d-
+ fa03-4f5d-8da2-6082a7bef4c0@c35399f0-5ea9-4b99-b28c-2e01481c1b07
+END:VEVENT
+BEGIN:VEVENT
+UID:Cloud Native Rejekts@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270103
+LOCATION:Barcelona (Spain)
+SUMMARY:Cloud Native Rejekts
+URL:https://sessionize.com/cloud-native-rejekts-eu-2027/
+DESCRIPTION:CFP Opened Until: 03-January-2027\nCFP Link: https://sessionize
+ .com/cloud-native-rejekts-eu-2027/\nEvent: https://cloud-native.rejekts.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:POSETTE: An Event for Postgres 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270103
+LOCATION:Online
+SUMMARY:POSETTE: An Event for Postgres 2027
+URL:https://sessionize.com/posette2027
+DESCRIPTION:CFP Opened Until: 03-January-2027\nCFP Link: https://sessionize
+ .com/posette2027\nEvent: https://posetteconf.com/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides OT UK 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270103
+LOCATION:Manchester (UK)
+SUMMARY:BSides OT UK 2027
+URL:https://pretalx.com/bsides-ot-uk-2027/cfp
+DESCRIPTION:CFP Opened Until: 03-January-2027\nCFP Link: https://pretalx.co
+ m/bsides-ot-uk-2027/cfp\nEvent: https://bsidesot.uk/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides Kristiansand 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270103
+LOCATION:Kristiansand (Norway)
+SUMMARY:BSides Kristiansand 2027
+URL:https://sessionize.com/bsides-kristiansand-2027/
+DESCRIPTION:CFP Opened Until: 03-January-2027\nCFP Link: https://sessionize
+ .com/bsides-kristiansand-2027/\nEvent: https://bsideskrs.no/
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform & Agent Bootcamp 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270104
+LOCATION:Sofia (Bulgaria)
+SUMMARY:Global Power Platform & Agent Bootcamp 2027
+URL:https://sessionize.com/global-power-platform-agent-bootcamp/
+DESCRIPTION:CFP Opened Until: 04-January-2027\nCFP Link: https://sessionize
+ .com/global-power-platform-agent-bootcamp/\nEvent: https://GPPB-Bulgaria-20
+ 27.eventbrite.com
+END:VEVENT
+BEGIN:VEVENT
+UID:AI Context New York 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270104
+LOCATION:New York, NY (USA)
+SUMMARY:AI Context New York 2027
+URL:https://sessionize.com/ai-context-ny-co/
+DESCRIPTION:CFP Opened Until: 04-January-2027\nCFP Link: https://sessionize
+ .com/ai-context-ny-co/\nEvent: https://www.aicontextseries.com/new-york
+END:VEVENT
+BEGIN:VEVENT
+UID:React Summit Asia 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270104
+LOCATION:Singapore (Singapore)
+SUMMARY:React Summit Asia 2027
+URL:https://gitnation.com/events/react-summit-asia/cfp
+DESCRIPTION:CFP Opened Until: 04-January-2027\nCFP Link: https://gitnation.
+ com/events/react-summit-asia/cfp\nEvent: https://reactsummit.asia/
+END:VEVENT
+BEGIN:VEVENT
+UID:CISC 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270105
+LOCATION:Angamaly (India)
+SUMMARY:CISC 2027
+URL:https://cisc2027.vercel.app/#cfp
+DESCRIPTION:CFP Opened Until: 05-January-2027\nCFP Link: https://cisc2027.v
+ ercel.app/#cfp\nEvent: https://cisc2027.vercel.app/
+END:VEVENT
+BEGIN:VEVENT
+UID:Agile Niort@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270106
+LOCATION:Niort (France)
+SUMMARY:Agile Niort
+URL:https://sessionize.com/agile-niort-2027
+DESCRIPTION:CFP Opened Until: 06-January-2027\nCFP Link: https://sessionize
+ .com/agile-niort-2027\nEvent: https://agileniort.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:Scenic City Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270106
+LOCATION:Chattanooga, TN (USA)
+SUMMARY:Scenic City Summit 2027
+URL:https://sessionize.com/SCS2027/
+DESCRIPTION:CFP Opened Until: 06-January-2027\nCFP Link: https://sessionize
+ .com/SCS2027/\nEvent: http://www.sceniccitysummit.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 FinOps 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270107
+LOCATION:Online
+SUMMARY:Conf42 FinOps 2027
+URL:https://cfp.ninja/e/conf42-finops-2027
+DESCRIPTION:CFP Opened Until: 07-January-2027\nCFP Link: https://cfp.ninja/
+ e/conf42-finops-2027\nEvent: https://www.conf42.com/finops2027
+END:VEVENT
+BEGIN:VEVENT
+UID:DevFest Stockholm@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270108
+LOCATION:Stockholm (Sweden)
+SUMMARY:DevFest Stockholm
+URL:https://app.advocu.com/public/gde/events/6af20a16ac782e9f31fbf4d8
+DESCRIPTION:CFP Opened Until: 08-January-2027\nCFP Link: https://app.advocu
+ .com/public/gde/events/6af20a16ac782e9f31fbf4d8\nEvent: https://www.devfest
+ -stockholm.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides Monterrey 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270108
+LOCATION:Monterrey (Mexico)
+SUMMARY:BSides Monterrey 2027
+URL:https://sessionize.com/bsidesmty-2027/
+DESCRIPTION:CFP Opened Until: 08-January-2027\nCFP Link: https://sessionize
+ .com/bsidesmty-2027/\nEvent: https://bsidesmty.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Nordic PGDay 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270108
+LOCATION:Stockholm (Sweden)
+SUMMARY:Nordic PGDay 2027
+URL:https://2027.nordicpgday.org/cfp
+DESCRIPTION:CFP Opened Until: 08-January-2027\nCFP Link: https://2027.nordi
+ cpgday.org/cfp\nEvent: https://2027.nordicpgday.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:Workplace Ninjas 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270108
+LOCATION:Oslo (Norway)
+SUMMARY:Workplace Ninjas 2027
+URL:https://sessionize.com/workplace-ninjas-norway-2027/
+DESCRIPTION:CFP Opened Until: 08-January-2027\nCFP Link: https://sessionize
+ .com/workplace-ninjas-norway-2027/\nEvent: https://wpninjas.no
+END:VEVENT
+BEGIN:VEVENT
+UID:JNation@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270108
+LOCATION:Coimbra (Portugal)
+SUMMARY:JNation
+URL:https://sessionize.com/jnation-2027/
+DESCRIPTION:CFP Opened Until: 08-January-2027\nCFP Link: https://sessionize
+ .com/jnation-2027/\nEvent: https://jnation.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:DevTalks 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270108
+LOCATION:Bucharest (Romania)
+SUMMARY:DevTalks 2027
+URL:https://sessionize.com/devtalks-romania-2027/
+DESCRIPTION:CFP Opened Until: 08-January-2027\nCFP Link: https://sessionize
+ .com/devtalks-romania-2027/\nEvent: https://www.devtalks.ro/
+END:VEVENT
+BEGIN:VEVENT
+UID:TechMang27 Professional Edition 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270109
+LOCATION:Mangaluru (India)
+SUMMARY:TechMang27 Professional Edition 2027
+URL:https://sessionize.com/techmang27-professional-edition/
+DESCRIPTION:CFP Opened Until: 09-January-2027\nCFP Link: https://sessionize
+ .com/techmang27-professional-edition/\nEvent: https://hackersmang.org
+END:VEVENT
+BEGIN:VEVENT
+UID:CypherCon 10 (2027)@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270109
+LOCATION:Milwaukee, WI (USA)
+SUMMARY:CypherCon 10 (2027)
+URL:https://sessionize.com/CypherCon2027
+DESCRIPTION:CFP Opened Until: 09-January-2027\nCFP Link: https://sessionize
+ .com/CypherCon2027\nEvent: https://cyphercon.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Wintertech '27@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Aosta (Italy)
+SUMMARY:Wintertech '27
+URL:https://sessionize.com/wintertech-27
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://sessionize
+ .com/wintertech-27\nEvent: https://wintertech.it
+END:VEVENT
+BEGIN:VEVENT
+UID:Hamburg Python Pizza@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Hamburg (Germany)
+SUMMARY:Hamburg Python Pizza
+URL:https://docs.google.com/forms/d/e/1FAIpQLSdTdYXdgDPnmpgZYU-Z3xK4VWmMwbH
+ JCBNHd5xB2CRxIyCxTw/viewform
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://docs.googl
+ e.com/forms/d/e/1FAIpQLSdTdYXdgDPnmpgZYU-Z3xK4VWmMwbHJCBNHd5xB2CRxIyCxTw/vi
+ ewform\nEvent: https://hamburg.python.pizza/
+END:VEVENT
+BEGIN:VEVENT
+UID:Agile France 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Paris (France)
+SUMMARY:Agile France 2027
+URL:https://sessionize.com/agile-france-2027/
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://sessionize
+ .com/agile-france-2027/\nEvent: https://2027.conf.agile-france.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:pgDay Paris 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Paris (France)
+SUMMARY:pgDay Paris 2027
+URL:https://2027.pgday.paris/callforpapers/
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://2027.pgday
+ .paris/callforpapers/\nEvent: https://2027.pgday.paris/
+END:VEVENT
+BEGIN:VEVENT
+UID:Web Day 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Milan (Italy)
+SUMMARY:Web Day 2027
+URL:https://sessionize.com/web-day-2027/
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://sessionize
+ .com/web-day-2027/\nEvent: https://www.webdayconf.it
+END:VEVENT
+BEGIN:VEVENT
+UID:Salon Data & IA Lyon 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Lyon (France)
+SUMMARY:Salon Data & IA Lyon 2027
+URL:https://sessionize.com/salon-data-lyon-2027
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://sessionize
+ .com/salon-data-lyon-2027\nEvent: https://salondata.fr
+END:VEVENT
+BEGIN:VEVENT
+UID:Devoxx France 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Paris (France)
+SUMMARY:Devoxx France 2027
+URL:https://www.devoxx.fr/presenter
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://www.devoxx
+ .fr/presenter\nEvent: https://www.devoxx.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon + PyT
+ orch Conference@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Shanghai (China)
+SUMMARY:Open Nexus China Featuring: AGNTSummit + KubeCon + CloudNativeCon +
+  PyTorch Conference
+URL:https://sessionize.com/open-nexus-china-2027/
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://sessionize
+ .com/open-nexus-china-2027/\nEvent: https://www.lfopensource.cn/open-nexus-
+ china/
+END:VEVENT
+BEGIN:VEVENT
+UID:RustWeek 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Utrecht (Netherlands)
+SUMMARY:RustWeek 2027
+URL:https://sessionize.com/rustweek-2027/
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://sessionize
+ .com/rustweek-2027/\nEvent: https://2027.rustweek.org
+END:VEVENT
+BEGIN:VEVENT
+UID:CascadiaJS@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270110
+LOCATION:Seattle, WA (USA)
+SUMMARY:CascadiaJS
+URL:https://cfp.cascadiajs.com/
+DESCRIPTION:CFP Opened Until: 10-January-2027\nCFP Link: https://cfp.cascad
+ iajs.com/\nEvent: https://cascadiajs.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Twilio SIGNAL 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270111
+LOCATION:San Francisco, CA (USA)
+SUMMARY:Twilio SIGNAL 2027
+URL:https://appv2.sessionboard.com/submit/signal-san-francisco-2027/7d7d972
+ d-4dbf-4f09-977f-1011600a0443
+DESCRIPTION:CFP Opened Until: 11-January-2027\nCFP Link: https://appv2.sess
+ ionboard.com/submit/signal-san-francisco-2027/7d7d972d-4dbf-4f09-977f-10116
+ 00a0443\nEvent: https://signal.twilio.com/signal27/cfp
+END:VEVENT
+BEGIN:VEVENT
+UID:PGConf.DE 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270111
+LOCATION:Essen (Germany)
+SUMMARY:PGConf.DE 2027
+URL:https://2027.pgconf.de/call-for-papers/
+DESCRIPTION:CFP Opened Until: 11-January-2027\nCFP Link: https://2027.pgcon
+ f.de/call-for-papers/\nEvent: https://2027.pgconf.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:GrafanaCON 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270111
+LOCATION:New York, NY (USA)
+SUMMARY:GrafanaCON 2027
+URL:https://pretalx.com/grafanacon-2027/cfp
+DESCRIPTION:CFP Opened Until: 11-January-2027\nCFP Link: https://pretalx.co
+ m/grafanacon-2027/cfp\nEvent: https://grafana.com/events/grafanacon/
+END:VEVENT
+BEGIN:VEVENT
+UID:University:Future Festival 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270111
+LOCATION:Berlin (Germany)
+SUMMARY:University:Future Festival 2027
+URL:https://sessionize.com/universityfuture-festival-2027-arts/
+DESCRIPTION:CFP Opened Until: 11-January-2027\nCFP Link: https://sessionize
+ .com/universityfuture-festival-2027-arts/\nEvent: https://festival.hfd.digi
+ tal/
+END:VEVENT
+BEGIN:VEVENT
+UID:PG DATA 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270111
+LOCATION:Chicago, IL (USA)
+SUMMARY:PG DATA 2027
+URL:https://sessionize.com/pg-data-2027/
+DESCRIPTION:CFP Opened Until: 11-January-2027\nCFP Link: https://sessionize
+ .com/pg-data-2027/\nEvent: https://2027.pg-data.org
+END:VEVENT
+BEGIN:VEVENT
+UID:AI Coding Summit Asia@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270112
+LOCATION:Singapore (Singapore)
+SUMMARY:AI Coding Summit Asia
+URL:https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp
+DESCRIPTION:CFP Opened Until: 12-January-2027\nCFP Link: https://gitnation.
+ com/events/ai-coding-summit-singapore-2027/cfp\nEvent: https://aicodingsumm
+ it.com/asia
+END:VEVENT
+BEGIN:VEVENT
+UID:PGConf.dev 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270112
+LOCATION:Montreal (Canada)
+SUMMARY:PGConf.dev 2027
+URL:https://www.pgevents.ca/events/pgconfdev2027/callforpapers/new/
+DESCRIPTION:CFP Opened Until: 12-January-2027\nCFP Link: https://www.pgeven
+ ts.ca/events/pgconfdev2027/callforpapers/new/\nEvent: https://2027.pgconf.d
+ ev/
+END:VEVENT
+BEGIN:VEVENT
+UID:PyCon Lithuania 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270113
+LOCATION:Vilnius (Lithuania)
+SUMMARY:PyCon Lithuania 2027
+URL:https://pycon.lt/2027/cfp
+DESCRIPTION:CFP Opened Until: 13-January-2027\nCFP Link: https://pycon.lt/2
+ 027/cfp\nEvent: https://pycon.lt/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:European Power Platform Conference 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270113
+LOCATION:Dublin (Ireland)
+SUMMARY:European Power Platform Conference 2027
+URL:https://sessionize.com/eppc27/
+DESCRIPTION:CFP Opened Until: 13-January-2027\nCFP Link: https://sessionize
+ .com/eppc27/\nEvent: https://espc.tech/conference/eppc-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:East of England Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270114
+LOCATION:Norwich (UK)
+SUMMARY:East of England Summit 2027
+URL:https://sessionize.com/east-of-england-summit-2027/
+DESCRIPTION:CFP Opened Until: 14-January-2027\nCFP Link: https://sessionize
+ .com/east-of-england-summit-2027/\nEvent: https://www.eoes.co.uk
+END:VEVENT
+BEGIN:VEVENT
+UID:Experience Global Power Platform & Agent Bootcamp 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:Kongens Lyngby (Denmark)
+SUMMARY:Experience Global Power Platform & Agent Bootcamp 2027
+URL:https://sessionize.com/GPPB-2027-Copenhagen-Denmark/
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://sessionize
+ .com/GPPB-2027-Copenhagen-Denmark/\nEvent: https://www.powerplatformbootcam
+ p.com/2027/location-detail/?id=fe7be890-a9b8-f111-aad2-000d3ae9a84f&city=Co
+ penhagen
+END:VEVENT
+BEGIN:VEVENT
+UID:AWS Women's Community Summit@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:San Francisco, CA (USA)
+SUMMARY:AWS Women's Community Summit
+URL:https://sessionize.com/aws-san-francisco-womens-summit
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://sessionize
+ .com/aws-san-francisco-womens-summit\nEvent: https://awsbayarea.com/communi
+ ty-day/2027-womens-summit/
+END:VEVENT
+BEGIN:VEVENT
+UID:Day of Data - Richmond 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:Richmond, VA (USA)
+SUMMARY:Day of Data - Richmond 2027
+URL:https://sessionize.com/dayofdata-rva-2027/
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://sessionize
+ .com/dayofdata-rva-2027/\nEvent: https://dayofdata.org/richmond
+END:VEVENT
+BEGIN:VEVENT
+UID:OWASP BASC 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:Boston, MA (USA)
+SUMMARY:OWASP BASC 2027
+URL:https://sessionize.com/owasp-basc-2027/
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://sessionize
+ .com/owasp-basc-2027/\nEvent: https://basconf.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:PGDay Boston 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:Boston, MA (USA)
+SUMMARY:PGDay Boston 2027
+URL:https://2027.pgdayboston.org/call-for-papers/
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://2027.pgday
+ boston.org/call-for-papers/\nEvent: https://2027.pgdayboston.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:Southwest Food Security and Technology Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:Las Cruces, NM (USA)
+SUMMARY:Southwest Food Security and Technology Summit 2027
+URL:https://sessionize.com/southwest-food-security-and-technology-s/
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://sessionize
+ .com/southwest-food-security-and-technology-s/\nEvent: https://swnomsec.org
+END:VEVENT
+BEGIN:VEVENT
+UID:CityJS 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:London (UK)
+SUMMARY:CityJS 2027
+URL:https://sessionize.com/cityai2027/
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://sessionize
+ .com/cityai2027/\nEvent: https://london.cityjsconf.org
+END:VEVENT
+BEGIN:VEVENT
+UID:LinuxFest Northwest 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:Bellingham, WA (USA)
+SUMMARY:LinuxFest Northwest 2027
+URL:https://sessionize.com/linuxfest-northwest-2027/
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://sessionize
+ .com/linuxfest-northwest-2027/\nEvent: https://linuxfestnorthwest.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:MinuteCon@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:Boston, MA (USA)
+SUMMARY:MinuteCon
+URL:https://sessionize.com/minutecon
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://sessionize
+ .com/minutecon\nEvent: https://minutecon.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:JuliaCon 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270115
+LOCATION:Tallinn (Estonia)
+SUMMARY:JuliaCon 2027
+URL:https://pretalx.com/juliacon-2027/cfp
+DESCRIPTION:CFP Opened Until: 15-January-2027\nCFP Link: https://pretalx.co
+ m/juliacon-2027/cfp\nEvent: https://juliacon.org/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:DataCraft 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270116
+LOCATION:Tel Aviv (Israel)
+SUMMARY:DataCraft 2027
+URL:https://sessionize.com/datacraft-2027/
+DESCRIPTION:CFP Opened Until: 16-January-2027\nCFP Link: https://sessionize
+ .com/datacraft-2027/\nEvent: https://datacraft.build/
+END:VEVENT
+BEGIN:VEVENT
+UID:DDD North 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270117
+LOCATION:Hull (UK)
+SUMMARY:DDD North 2027
+URL:https://sessionize.com/ddd-north-2026-copy
+DESCRIPTION:CFP Opened Until: 17-January-2027\nCFP Link: https://sessionize
+ .com/ddd-north-2026-copy\nEvent: https://www.dddnorth.co.uk
+END:VEVENT
+BEGIN:VEVENT
+UID:HPSF Conference 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270117
+LOCATION:Montreal (Canada)
+SUMMARY:HPSF Conference 2027
+URL:https://sessionize.com/hpsf-conference-2027/
+DESCRIPTION:CFP Opened Until: 17-January-2027\nCFP Link: https://sessionize
+ .com/hpsf-conference-2027/\nEvent: https://events.linuxfoundation.org/hpsf-
+ conference/
+END:VEVENT
+BEGIN:VEVENT
+UID:2027 Applied Machine Learning Conference@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270117
+LOCATION:Charlottesville, VA (USA)
+SUMMARY:2027 Applied Machine Learning Conference
+URL:https://appliedml.us/2027/cfp
+DESCRIPTION:CFP Opened Until: 17-January-2027\nCFP Link: https://appliedml.
+ us/2027/cfp\nEvent: https://appliedml.us
+END:VEVENT
+BEGIN:VEVENT
+UID:PyCon CZ 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270117
+LOCATION:Pilsen (Czechia)
+SUMMARY:PyCon CZ 2027
+URL:https://cz.pycon.org/2027/cfp/
+DESCRIPTION:CFP Opened Until: 17-January-2027\nCFP Link: https://cz.pycon.o
+ rg/2027/cfp/\nEvent: https://cz.pycon.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:Codemotion Madrid 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270117
+LOCATION:Madrid (Spain)
+SUMMARY:Codemotion Madrid 2027
+URL:https://sessionize.com/codemotion-madrid-2027/
+DESCRIPTION:CFP Opened Until: 17-January-2027\nCFP Link: https://sessionize
+ .com/codemotion-madrid-2027/\nEvent: https://conferences.codemotion.com/mad
+ rid/
+END:VEVENT
+BEGIN:VEVENT
+UID:Security BSides Dublin 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270117
+LOCATION:Dublin (Ireland)
+SUMMARY:Security BSides Dublin 2027
+URL:https://sessionize.com/security-bsides-dublin-2027
+DESCRIPTION:CFP Opened Until: 17-January-2027\nCFP Link: https://sessionize
+ .com/security-bsides-dublin-2027\nEvent: https://www.bsidesdub.ie
+END:VEVENT
+BEGIN:VEVENT
+UID:Domain-Driven Design Europe and Data Mesh Live 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270117
+LOCATION:Amsterdam (Netherlands)
+SUMMARY:Domain-Driven Design Europe and Data Mesh Live 2027
+URL:https://sessionize.com/aardling27/
+DESCRIPTION:CFP Opened Until: 17-January-2027\nCFP Link: https://sessionize
+ .com/aardling27/\nEvent: https://dddeurope.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Global AI Bootcamp 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270118
+LOCATION:Castelló de la Plana (Spain)
+SUMMARY:Global AI Bootcamp 2027
+URL:https://sessionize.com/global-ai-bootcamp-castellon-2027/
+DESCRIPTION:CFP Opened Until: 18-January-2027\nCFP Link: https://sessionize
+ .com/global-ai-bootcamp-castellon-2027/\nEvent: https://www.globalaicastell
+ on.es/
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform Bootcamp Castelló de la Plana 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270118
+LOCATION:Castelló de la Plana (Spain)
+SUMMARY:Global Power Platform Bootcamp Castelló de la Plana 2027
+URL:https://sessionize.com/global-power-platform-bootcamp-castellon-2027/
+DESCRIPTION:CFP Opened Until: 18-January-2027\nCFP Link: https://sessionize
+ .com/global-power-platform-bootcamp-castellon-2027/\nEvent: https://www.pow
+ erplatformcastellon.es/
+END:VEVENT
+BEGIN:VEVENT
+UID:AGNTCon + MCPCon 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270118
+LOCATION:San Francisco, CA (USA)
+SUMMARY:AGNTCon + MCPCon 2027
+URL:https://sessionize.com/agntcon-mcpcon-north-america-2027/
+DESCRIPTION:CFP Opened Until: 18-January-2027\nCFP Link: https://sessionize
+ .com/agntcon-mcpcon-north-america-2027/\nEvent: https://events.linuxfoundat
+ ion.org/agntcon-mcpcon-north-america/
+END:VEVENT
+BEGIN:VEVENT
+UID:Mobile Makers 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270118
+LOCATION:Paris (France)
+SUMMARY:Mobile Makers 2027
+URL:https://mobilemakers.fr/cfp
+DESCRIPTION:CFP Opened Until: 18-January-2027\nCFP Link: https://mobilemake
+ rs.fr/cfp\nEvent: https://mobilemakers.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:Write the Docs Portland 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270118
+LOCATION:Portland, OR (USA)
+SUMMARY:Write the Docs Portland 2027
+URL:https://pretalx.com/wtd-portland-2027/cfp
+DESCRIPTION:CFP Opened Until: 18-January-2027\nCFP Link: https://pretalx.co
+ m/wtd-portland-2027/cfp\nEvent: https://www.writethedocs.org/conf/portland/
+ 2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Women in Data Science Puget Sound 2027 Conference@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270118
+LOCATION:Washington, DC (USA)
+SUMMARY:Women in Data Science Puget Sound 2027 Conference
+URL:https://pretalx.com/widsps2027/cfp
+DESCRIPTION:CFP Opened Until: 18-January-2027\nCFP Link: https://pretalx.co
+ m/widsps2027/cfp\nEvent: https://widspugetsound.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:DevOpsDays Atlanta 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270119
+LOCATION:Atlanta, GA (USA)
+SUMMARY:DevOpsDays Atlanta 2027
+URL:https://talks.devopsdays.org/devopsdays-atlanta-2027/cfp
+DESCRIPTION:CFP Opened Until: 19-January-2027\nCFP Link: https://talks.devo
+ psdays.org/devopsdays-atlanta-2027/cfp\nEvent: https://devopsdays.org/event
+ s/2027-atlanta
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform & Agent Bootcamp Madrid 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270120
+LOCATION:Madrid (Spain)
+SUMMARY:Global Power Platform & Agent Bootcamp Madrid 2027
+URL:https://sessionize.com/global-power-platform-bootcamp-madrid-2027
+DESCRIPTION:CFP Opened Until: 20-January-2027\nCFP Link: https://sessionize
+ .com/global-power-platform-bootcamp-madrid-2027\nEvent: https://www.meetup.
+ com/es-ES/Power-Platform-Madrid/
+END:VEVENT
+BEGIN:VEVENT
+UID:Homebrew Con 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270120
+LOCATION:Milwaukee, WI (USA)
+SUMMARY:Homebrew Con 2027
+URL:https://sessionize.com/aha-homebrew-con-2027/
+DESCRIPTION:CFP Opened Until: 20-January-2027\nCFP Link: https://sessionize
+ .com/aha-homebrew-con-2027/\nEvent: https://homebrewcon.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Software Factory 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270121
+LOCATION:Online
+SUMMARY:Conf42 Software Factory 2027
+URL:https://cfp.ninja/e/conf42-softwarefactory-2027
+DESCRIPTION:CFP Opened Until: 21-January-2027\nCFP Link: https://cfp.ninja/
+ e/conf42-softwarefactory-2027\nEvent: https://www.conf42.com/softwarefactor
+ y2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Power Platform Bootcamp Valencia 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270121
+LOCATION:Valencia (Spain)
+SUMMARY:Power Platform Bootcamp Valencia 2027
+URL:https://sessionize.com/powerplatform-bootcamp-valencia-2027
+DESCRIPTION:CFP Opened Until: 21-January-2027\nCFP Link: https://sessionize
+ .com/powerplatform-bootcamp-valencia-2027\nEvent: https://www.powerplatform
+ bootcamp.com/2027/location-detail/?id=73d3eaec-5bc1-f111-aad2-000d3ae9a84f&
+ city=Valencia
+END:VEVENT
+BEGIN:VEVENT
+UID:Cloud Native Days France 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270121
+LOCATION:Paris (France)
+SUMMARY:Cloud Native Days France 2027
+URL:https://cloudnativedays.fr/cfp
+DESCRIPTION:CFP Opened Until: 21-January-2027\nCFP Link: https://cloudnativ
+ edays.fr/cfp\nEvent: https://www.cloudnativedays.fr/
+END:VEVENT
+BEGIN:VEVENT
+UID:MakeIT AI 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270122
+LOCATION:Portorož (Slovenia)
+SUMMARY:MakeIT AI 2027
+URL:https://sessionize.com/makeit-ai-jcon-2027
+DESCRIPTION:CFP Opened Until: 22-January-2027\nCFP Link: https://sessionize
+ .com/makeit-ai-jcon-2027\nEvent: https://makeit.si/
+END:VEVENT
+BEGIN:VEVENT
+UID:DevFest Birmingham 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270123
+LOCATION:Birmingham (UK)
+SUMMARY:DevFest Birmingham 2027
+URL:https://app.advocu.com/events/6adb23252cc193a61d3372f3
+DESCRIPTION:CFP Opened Until: 23-January-2027\nCFP Link: https://app.advocu
+ .com/events/6adb23252cc193a61d3372f3\nEvent: https://app.advocu.com/events/
+ 6adb23252cc193a61d3372f3
+END:VEVENT
+BEGIN:VEVENT
+UID:BSidesZagreb 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270123
+LOCATION:Zagreb (Croatia)
+SUMMARY:BSidesZagreb 2027
+URL:https://sessionize.com/bsideszagreb-2027/
+DESCRIPTION:CFP Opened Until: 23-January-2027\nCFP Link: https://sessionize
+ .com/bsideszagreb-2027/\nEvent: https://www.bsideszagreb.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:MiXiT 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270123
+LOCATION:Lyon (France)
+SUMMARY:MiXiT 2027
+URL:https://sessionize.com/mixit-2027
+DESCRIPTION:CFP Opened Until: 23-January-2027\nCFP Link: https://sessionize
+ .com/mixit-2027\nEvent: https://mixitconf.org
+END:VEVENT
+BEGIN:VEVENT
+UID:Nerdearla Chile 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270124
+LOCATION:Santiago (Chile)
+SUMMARY:Nerdearla Chile 2027
+URL:https://sessionize.com/n27cl
+DESCRIPTION:CFP Opened Until: 24-January-2027\nCFP Link: https://sessionize
+ .com/n27cl\nEvent: https://nerdearla.com/chile/
+END:VEVENT
+BEGIN:VEVENT
+UID:Platmosphere 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270124
+LOCATION:Milan (Italy)
+SUMMARY:Platmosphere 2027
+URL:https://sessionize.com/platmosphere-chapter-2027-beyond-the-loop/
+DESCRIPTION:CFP Opened Until: 24-January-2027\nCFP Link: https://sessionize
+ .com/platmosphere-chapter-2027-beyond-the-loop/\nEvent: https://platmospher
+ e.com
+END:VEVENT
+BEGIN:VEVENT
+UID:STC Squared Conference 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270125
+LOCATION:Springfield, IL (USA)
+SUMMARY:STC Squared Conference 2027
+URL:https://sessionize.com/stc-squared-conference-2027/
+DESCRIPTION:CFP Opened Until: 25-January-2027\nCFP Link: https://sessionize
+ .com/stc-squared-conference-2027/\nEvent: https://sgftechcouncil.com/square
+ d
+END:VEVENT
+BEGIN:VEVENT
+UID:Les Rencontres du PMI 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270125
+LOCATION:Paris (France)
+SUMMARY:Les Rencontres du PMI 2027
+URL:https://sessionize.com/les-rencontres-du-pmi-2027/
+DESCRIPTION:CFP Opened Until: 25-January-2027\nCFP Link: https://sessionize
+ .com/les-rencontres-du-pmi-2027/\nEvent: https://lesrencontresdupmi.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:SREday Warsaw 2027 Q1@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270127
+LOCATION:Warsaw (Poland)
+SUMMARY:SREday Warsaw 2027 Q1
+URL:https://cfp.ninja/e/sreday-2027-warsaw-q1
+DESCRIPTION:CFP Opened Until: 27-January-2027\nCFP Link: https://cfp.ninja/
+ e/sreday-2027-warsaw-q1\nEvent: https://sreday.com/2027-warsaw-q1/
+END:VEVENT
+BEGIN:VEVENT
+UID:PLATFORMday NYC 2027 Q1@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270128
+LOCATION:New York, NY (USA)
+SUMMARY:PLATFORMday NYC 2027 Q1
+URL:https://cfp.ninja/e/platformday-2027-nyc-q1
+DESCRIPTION:CFP Opened Until: 28-January-2027\nCFP Link: https://cfp.ninja/
+ e/platformday-2027-nyc-q1\nEvent: https://platformday.com/2027-nyc-q1/
+END:VEVENT
+BEGIN:VEVENT
+UID:SREday NYC 2027 Q1@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270129
+LOCATION:New York, NY (USA)
+SUMMARY:SREday NYC 2027 Q1
+URL:https://cfp.ninja/e/sreday-2027-nyc-q1
+DESCRIPTION:CFP Opened Until: 29-January-2027\nCFP Link: https://cfp.ninja/
+ e/sreday-2027-nyc-q1\nEvent: https://sreday.com/2027-nyc-q1/
+END:VEVENT
+BEGIN:VEVENT
+UID:GeeCON@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270129
+LOCATION:Krakow (Poland)
+SUMMARY:GeeCON
+URL:https://cfp.geecon.org/
+DESCRIPTION:CFP Opened Until: 29-January-2027\nCFP Link: https://cfp.geecon
+ .org/\nEvent: https://2027.geecon.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:AASHE Canada Forum 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270129
+LOCATION:Calgary (Canada)
+SUMMARY:AASHE Canada Forum 2027
+URL:https://sessionize.com/aashe-canada-forum-2027/
+DESCRIPTION:CFP Opened Until: 29-January-2027\nCFP Link: https://sessionize
+ .com/aashe-canada-forum-2027/\nEvent: https://www.aashe.org/canada-forum
+END:VEVENT
+BEGIN:VEVENT
+UID:dotSoftwareFactory@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270129
+LOCATION:Paris (France)
+SUMMARY:dotSoftwareFactory
+URL:https://www.dotsoftwarefactory.com/callforpapers
+DESCRIPTION:CFP Opened Until: 29-January-2027\nCFP Link: https://www.dotsof
+ twarefactory.com/callforpapers\nEvent: https://www.dotsoftwarefactory.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:NG Baguette Conf 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270129
+LOCATION:Paris (France)
+SUMMARY:NG Baguette Conf 2027
+URL:https://conference-hall.io/ng-baguette-conf-2027
+DESCRIPTION:CFP Opened Until: 29-January-2027\nCFP Link: https://conference
+ -hall.io/ng-baguette-conf-2027\nEvent: https://ngbaguette.angulardevs.fr/en
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:AI in Production@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270129
+LOCATION:Newcastle upon Tyne (UK)
+SUMMARY:AI in Production
+URL:https://ai-in-production.jumpingrivers.com/#abstracts
+DESCRIPTION:CFP Opened Until: 29-January-2027\nCFP Link: https://ai-in-prod
+ uction.jumpingrivers.com/#abstracts\nEvent: https://ai-in-production.jumpin
+ grivers.com
+END:VEVENT
+BEGIN:VEVENT
+UID:OWASP Global AppSec EU 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270129
+LOCATION:Vienna (Austria)
+SUMMARY:OWASP Global AppSec EU 2027
+URL:https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/
+DESCRIPTION:CFP Opened Until: 29-January-2027\nCFP Link: https://sessionize
+ .com/owasp-global-appsec-eu-2027-cfp-vienn/\nEvent: https://www.owasp.org
+END:VEVENT
+BEGIN:VEVENT
+UID:Azure AI Connect Online 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270130
+LOCATION:Online
+SUMMARY:Azure AI Connect Online 2027
+URL:https://sessionize.com/azure-ai-connect-2027/
+DESCRIPTION:CFP Opened Until: 30-January-2027\nCFP Link: https://sessionize
+ .com/azure-ai-connect-2027/\nEvent: https://www.ai-athens.gr
+END:VEVENT
+BEGIN:VEVENT
+UID:Melbourne Data Saturday 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270130
+LOCATION:Melbourne (Australia)
+SUMMARY:Melbourne Data Saturday 2027
+URL:https://sessionize.com/melbourne-data-saturday-2027/
+DESCRIPTION:CFP Opened Until: 30-January-2027\nCFP Link: https://sessionize
+ .com/melbourne-data-saturday-2027/\nEvent: https://datasaturdays.com/Dashbo
+ ard
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform Bootcamp 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Pune (India)
+SUMMARY:Global Power Platform Bootcamp 2027
+URL:https://sessionize.com/gppb-pune-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/gppb-pune-2027/\nEvent: https://www.powerplatformbootcamp.com/2027/loc
+ ation-detail/?id=dddd2cfd-c5bc-f111-aad2-000d3ae9a84f&city=Pune
+END:VEVENT
+BEGIN:VEVENT
+UID:Coderioja-2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Logroño (Spain)
+SUMMARY:Coderioja-2027
+URL:https://sessionize.com/coderioja-2027
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/coderioja-2027\nEvent: https://www.coderioja.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:BizApps LATAM Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Medellín (Colombia)
+SUMMARY:BizApps LATAM Summit 2027
+URL:https://sessionize.com/bizappslatamsummit-27/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/bizappslatamsummit-27/\nEvent: https://bizappslatamsummit.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Global AI Bootcamp 2027 Valencia@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Valencia (Spain)
+SUMMARY:Global AI Bootcamp 2027 Valencia
+URL:https://sessionize.com/global-ai-bootcamp-2027-valencia
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/global-ai-bootcamp-2027-valencia\nEvent: https://globalai.community/e/
+ 4gqz0wm2
+END:VEVENT
+BEGIN:VEVENT
+UID:West Michigan M365 Community Day 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Grand Rapids, MI (USA)
+SUMMARY:West Michigan M365 Community Day 2027
+URL:https://sessionize.com/west-michigan-m365-community-day-2026-c/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/west-michigan-m365-community-day-2026-c/\nEvent: https://sessionize.co
+ m/west-michigan-m365-community-day-2026-c/
+END:VEVENT
+BEGIN:VEVENT
+UID:Security BSides Sofia 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Sofia (Bulgaria)
+SUMMARY:Security BSides Sofia 2027
+URL:https://sessionize.com/security-bsides-sofia-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/security-bsides-sofia-2027/\nEvent: https://securitybsides.bg/
+END:VEVENT
+BEGIN:VEVENT
+UID:BsidesSGF 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Springfield, IL (USA)
+SUMMARY:BsidesSGF 2027
+URL:https://sessionize.com/sgf-bsides/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/sgf-bsides/\nEvent: https://bsidessgf.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Data Saturday #93 Brisbane 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Brisbane (Australia)
+SUMMARY:Data Saturday #93 Brisbane 2027
+URL:https://sessionize.com/data-saturday-93-brisbane-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/data-saturday-93-brisbane-2027/\nEvent: https://sessionize.com/data-sa
+ turday-93-brisbane-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:ISPE Nordic Quality Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Göteborg (Sweden)
+SUMMARY:ISPE Nordic Quality Summit 2027
+URL:https://sessionize.com/ispe-nordic-quality-summit-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/ispe-nordic-quality-summit-2027/\nEvent: https://ispe.org/conferences/
+ ispe-nordic-affiliate-quality-summit-and-workshop-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides Groningen 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Groningen (Netherlands)
+SUMMARY:BSides Groningen 2027
+URL:https://sessionize.com/bsides-groningen-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/bsides-groningen-2027/\nEvent: https://bsidesgrunn.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Azure 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Lisbon (Portugal)
+SUMMARY:Global Azure 2027
+URL:https://sessionize.com/global-azure-portugal-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/global-azure-portugal-2027/\nEvent: https://globalazure.pt/
+END:VEVENT
+BEGIN:VEVENT
+UID:Postgres Conference 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:San Jose, CA (USA)
+SUMMARY:Postgres Conference 2027
+URL:https://postgresconf.org/conferences/2027/program/proposals/new
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://postgresco
+ nf.org/conferences/2027/program/proposals/new\nEvent: https://postgresconf.
+ org/conferences/2027
+END:VEVENT
+BEGIN:VEVENT
+UID:KCD Texas 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Austin, TX (USA)
+SUMMARY:KCD Texas 2027
+URL:https://kcdtexas.org/2027/cfp/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://kcdtexas.o
+ rg/2027/cfp/\nEvent: https://kcdtexas.org/2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSidesCharm 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Baltimore, MD (USA)
+SUMMARY:BSidesCharm 2027
+URL:https://pretalx.com/bsidescharm2027/submit/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://pretalx.co
+ m/bsidescharm2027/submit/\nEvent: https://bsidescharm.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSidesCharm2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Baltimore, MD (USA)
+SUMMARY:BSidesCharm2027
+URL:https://pretalx.com/bsidescharm2027/cfp
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://pretalx.co
+ m/bsidescharm2027/cfp\nEvent: https://bsidescharm.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:Replay 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:San Francisco, CA (USA)
+SUMMARY:Replay 2027
+URL:https://sessionize.com/replay-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/replay-2027/\nEvent: https://replay.temporal.io
+END:VEVENT
+BEGIN:VEVENT
+UID:Data Point Prague Czechia 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Prague (Czechia)
+SUMMARY:Data Point Prague Czechia 2027
+URL:https://sessionize.com/data-point-prague-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/data-point-prague-2027/\nEvent: https://datapointprague.com
+END:VEVENT
+BEGIN:VEVENT
+UID:DevOpsDays Nashville 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Murfreesboro, TN (USA)
+SUMMARY:DevOpsDays Nashville 2027
+URL:https://sessionize.com/devopsdays-nashville-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/devopsdays-nashville-2027/\nEvent: https://dodnashville.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Data Conference Switzerland 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Zurich (Switzerland)
+SUMMARY:Data Conference Switzerland 2027
+URL:https://sessionize.com/data-conference-switzerland-2027
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/data-conference-switzerland-2027\nEvent: https://data-conference.ch/
+END:VEVENT
+BEGIN:VEVENT
+UID:OW2con'27@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Châtillon (France)
+SUMMARY:OW2con'27
+URL:https://pretalx.com/ow2con-2027/cfp
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://pretalx.co
+ m/ow2con-2027/cfp\nEvent: https://www.ow2con.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:Convergence@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Montreal (Canada)
+SUMMARY:Convergence
+URL:https://pretalx.com/convergence-2027/cfp
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://pretalx.co
+ m/convergence-2027/cfp\nEvent: https://www.convergescience.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:AI Conf 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Milan (Italy)
+SUMMARY:AI Conf 2027
+URL:https://sessionize.com/ai-conf-2027/
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://sessionize
+ .com/ai-conf-2027/\nEvent: https://www.aiconf.it
+END:VEVENT
+BEGIN:VEVENT
+UID:StarWest 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270131
+LOCATION:Anaheim, CA (USA)
+SUMMARY:StarWest 2027
+URL:https://starwestconf.com/speak-starwest
+DESCRIPTION:CFP Opened Until: 31-January-2027\nCFP Link: https://starwestco
+ nf.com/speak-starwest\nEvent: https://starwestconf.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Adopting Bitcoin Cape Town 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270201
+LOCATION:Cape Town (South Africa)
+SUMMARY:Adopting Bitcoin Cape Town 2027
+URL:https://pretalx.com/abct27/cfp
+DESCRIPTION:CFP Opened Until: 01-February-2027\nCFP Link: https://pretalx.c
+ om/abct27/cfp\nEvent: https://pretalx.com/abct27/
+END:VEVENT
+BEGIN:VEVENT
+UID:Open Source AI Workshops 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270201
+LOCATION:Fribourg (Switzerland)
+SUMMARY:Open Source AI Workshops 2027
+URL:https://pretalx.com/open-source-ai-workshops-2027/cfp
+DESCRIPTION:CFP Opened Until: 01-February-2027\nCFP Link: https://pretalx.c
+ om/open-source-ai-workshops-2027/cfp\nEvent: https://pretalx.com/open-sourc
+ e-ai-workshops-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:Embedded Open Source Summit North America@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270201
+LOCATION:Vancouver, BC (Canada)
+SUMMARY:Embedded Open Source Summit North America
+URL:https://events.linuxfoundation.org/embedded-open-source-summit-north-am
+ erica/program/cfp/
+DESCRIPTION:CFP Opened Until: 01-February-2027\nCFP Link: https://events.li
+ nuxfoundation.org/embedded-open-source-summit-north-america/program/cfp/\nE
+ vent: https://events.linuxfoundation.org/embedded-open-source-summit-north-
+ america/
+END:VEVENT
+BEGIN:VEVENT
+UID:Open Education Day 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270201
+LOCATION:Bern (Switzerland)
+SUMMARY:Open Education Day 2027
+URL:https://pretalx.com/open-education-day-2027/cfp
+DESCRIPTION:CFP Opened Until: 01-February-2027\nCFP Link: https://pretalx.c
+ om/open-education-day-2027/cfp\nEvent: https://openeducationday.ch/
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform Bootcamp 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270202
+LOCATION:Buenos Aires (Argentina)
+SUMMARY:Global Power Platform Bootcamp 2027
+URL:https://sessionize.com/power-platform-bootcamp-buenos-aires-2027/
+DESCRIPTION:CFP Opened Until: 02-February-2027\nCFP Link: https://sessioniz
+ e.com/power-platform-bootcamp-buenos-aires-2027/\nEvent: https://www.powerp
+ latformbootcamp.com/2027/location-detail/?id=0ae1dc2b-3ac5-f011-aa43-000d3a
+ f39bfd&city=Buenos+Aires
+END:VEVENT
+BEGIN:VEVENT
+UID:LLMday NYC 2027 Q1@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270202
+LOCATION:New York, NY (USA)
+SUMMARY:LLMday NYC 2027 Q1
+URL:https://cfp.ninja/e/llmday-2027-nyc-q1
+DESCRIPTION:CFP Opened Until: 02-February-2027\nCFP Link: https://cfp.ninja
+ /e/llmday-2027-nyc-q1\nEvent: https://llmday.com/2027-nyc-q1/
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Site Reliability Engineering (SRE) 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270204
+LOCATION:Online
+SUMMARY:Conf42 Site Reliability Engineering (SRE) 2027
+URL:https://cfp.ninja/e/conf42-sre-2027
+DESCRIPTION:CFP Opened Until: 04-February-2027\nCFP Link: https://cfp.ninja
+ /e/conf42-sre-2027\nEvent: https://www.conf42.com/sre2027
+END:VEVENT
+BEGIN:VEVENT
+UID:HalfStack Phoenix@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270205
+LOCATION:Gilbert, AZ (USA)
+SUMMARY:HalfStack Phoenix
+URL:https://halfstackconf.com/cfp
+DESCRIPTION:CFP Opened Until: 05-February-2027\nCFP Link: https://halfstack
+ conf.com/cfp\nEvent: https://halfstackconf.com/phoenix
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform and Agentic AI Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270205
+LOCATION:Aba (Nigeria)
+SUMMARY:Global Power Platform and Agentic AI Summit 2027
+URL:https://sessionize.com/global-power-platform-bootcamp-2027-aba/
+DESCRIPTION:CFP Opened Until: 05-February-2027\nCFP Link: https://sessioniz
+ e.com/global-power-platform-bootcamp-2027-aba/\nEvent: https://www.powerais
+ ummit.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Spring I/O@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270205
+LOCATION:Valencia (Spain)
+SUMMARY:Spring I/O
+URL:https://sessionize.com/spring-io-2027/
+DESCRIPTION:CFP Opened Until: 05-February-2027\nCFP Link: https://sessioniz
+ e.com/spring-io-2027/\nEvent: https://springio.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:PIVOTcon 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270205
+LOCATION:Malaga (Spain)
+SUMMARY:PIVOTcon 2027
+URL:https://pretalx.com/pivotcon27/cfp
+DESCRIPTION:CFP Opened Until: 05-February-2027\nCFP Link: https://pretalx.c
+ om/pivotcon27/cfp\nEvent: https://pivotcon.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSidesSLC 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270205
+LOCATION:Sandy, UT (USA)
+SUMMARY:BSidesSLC 2027
+URL:https://sessionize.com/bsidesslc-2027/
+DESCRIPTION:CFP Opened Until: 05-February-2027\nCFP Link: https://sessioniz
+ e.com/bsidesslc-2027/\nEvent: https://www.bsidesslc.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:Devopsdays Baltimore@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270205
+LOCATION:Baltimore, MD (USA)
+SUMMARY:Devopsdays Baltimore
+URL:https://talks.devopsdays.org/devopsdays-baltimore-2027/cfp
+DESCRIPTION:CFP Opened Until: 05-February-2027\nCFP Link: https://talks.dev
+ opsdays.org/devopsdays-baltimore-2027/cfp\nEvent: https://devopsdays.org/ev
+ ents/2027-baltimore
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform Bootcamp Alicante 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270207
+LOCATION:Alicante (Spain)
+SUMMARY:Global Power Platform Bootcamp Alicante 2027
+URL:https://sessionize.com/global-power-platform-bootcamp-alicante-2027/
+DESCRIPTION:CFP Opened Until: 07-February-2027\nCFP Link: https://sessioniz
+ e.com/global-power-platform-bootcamp-alicante-2027/\nEvent: https://globalp
+ owerplatformbootcamp2027alicante.eventbrite.es
+END:VEVENT
+BEGIN:VEVENT
+UID:Databricks Skåne Meetup 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270207
+LOCATION:Malmo (Sweden)
+SUMMARY:Databricks Skåne Meetup 2027
+URL:https://sessionize.com/databricks-skane-meetup-feb-2027/
+DESCRIPTION:CFP Opened Until: 07-February-2027\nCFP Link: https://sessioniz
+ e.com/databricks-skane-meetup-feb-2027/\nEvent: https://usergroups.databric
+ ks.com/skane-databricks-user-group/
+END:VEVENT
+BEGIN:VEVENT
+UID:AWS Community Day Australia Online 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270207
+LOCATION:Online
+SUMMARY:AWS Community Day Australia Online 2027
+URL:https://sessionize.com/acdau-2027-online/
+DESCRIPTION:CFP Opened Until: 07-February-2027\nCFP Link: https://sessioniz
+ e.com/acdau-2027-online/\nEvent: https://awscommunitydayaus.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:PyTorch Conference Europe 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270207
+LOCATION:Amsterdam (Netherlands)
+SUMMARY:PyTorch Conference Europe 2027
+URL:https://sessionize.com/pytorch-conference-europe-2027-posters/
+DESCRIPTION:CFP Opened Until: 07-February-2027\nCFP Link: https://sessioniz
+ e.com/pytorch-conference-europe-2027-posters/\nEvent: https://events.linuxf
+ oundation.org/pytorch-conference-europe/
+END:VEVENT
+BEGIN:VEVENT
+UID:Devopsdays Geneva@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270207
+LOCATION:Geneva (Switzerland)
+SUMMARY:Devopsdays Geneva
+URL:https://devopsdays-geneva.ch/cfp_submit.php
+DESCRIPTION:CFP Opened Until: 07-February-2027\nCFP Link: https://devopsday
+ s-geneva.ch/cfp_submit.php\nEvent: https://devopsdays.org/events/2027-genev
+ a
+END:VEVENT
+BEGIN:VEVENT
+UID:PlatformCon Virtual Online 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270207
+LOCATION:Online
+SUMMARY:PlatformCon Virtual Online 2027
+URL:https://sessionize.com/platformcon-virtual-2027/
+DESCRIPTION:CFP Opened Until: 07-February-2027\nCFP Link: https://sessioniz
+ e.com/platformcon-virtual-2027/\nEvent: https://platformcon.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:PlatformCon Live Day London 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270207
+LOCATION:London (UK)
+SUMMARY:PlatformCon Live Day London 2027
+URL:https://sessionize.com/platformcon-live-day-london-2027/
+DESCRIPTION:CFP Opened Until: 07-February-2027\nCFP Link: https://sessioniz
+ e.com/platformcon-live-day-london-2027/\nEvent: https://platformcon.com/lon
+ don
+END:VEVENT
+BEGIN:VEVENT
+UID:PlatformCon Live Day New York 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270207
+LOCATION:New York, NY (USA)
+SUMMARY:PlatformCon Live Day New York 2027
+URL:https://sessionize.com/platformcon-new-york-2027/
+DESCRIPTION:CFP Opened Until: 07-February-2027\nCFP Link: https://sessioniz
+ e.com/platformcon-new-york-2027/\nEvent: https://platformcon.com/new-york
+END:VEVENT
+BEGIN:VEVENT
+UID:Open Data Hub Day 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270208
+LOCATION:Bolzano (Italy)
+SUMMARY:Open Data Hub Day 2027
+URL:https://pretalx.com/open-data-hub-day-2027/cfp
+DESCRIPTION:CFP Opened Until: 08-February-2027\nCFP Link: https://pretalx.c
+ om/open-data-hub-day-2027/cfp\nEvent: https://opendatahub.com/events/day27/
+END:VEVENT
+BEGIN:VEVENT
+UID:Codegarden 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270208
+LOCATION:Copenhagen (Denmark)
+SUMMARY:Codegarden 2027
+URL:https://sessionize.com/codegarden-2027/
+DESCRIPTION:CFP Opened Until: 08-February-2027\nCFP Link: https://sessioniz
+ e.com/codegarden-2027/\nEvent: https://codegarden.umbraco.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Power Platform & Agent Bootcamp Online 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270212
+LOCATION:Online
+SUMMARY:Global Power Platform & Agent Bootcamp Online 2027
+URL:https://sessionize.com/gppb-2027-caba/
+DESCRIPTION:CFP Opened Until: 12-February-2027\nCFP Link: https://sessioniz
+ e.com/gppb-2027-caba/\nEvent: https://luma.com/hv0armcm
+END:VEVENT
+BEGIN:VEVENT
+UID:Span Cyber Security Arena 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270214
+LOCATION:Poreč (Croatia)
+SUMMARY:Span Cyber Security Arena 2027
+URL:https://sessionize.com/span-cyber-security-arena-2027/
+DESCRIPTION:CFP Opened Until: 14-February-2027\nCFP Link: https://sessioniz
+ e.com/span-cyber-security-arena-2027/\nEvent: https://spanarena.eu
+END:VEVENT
+BEGIN:VEVENT
+UID:foss-north 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270215
+LOCATION:Göteborg (Sweden)
+SUMMARY:foss-north 2027
+URL:https://foss-north.se/events/2027/callforpapers/
+DESCRIPTION:CFP Opened Until: 15-February-2027\nCFP Link: https://foss-nort
+ h.se/events/2027/callforpapers/\nEvent: https://foss-north.se/2027/index.ht
+ ml
+END:VEVENT
+BEGIN:VEVENT
+UID:KCD Helsinki 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270215
+LOCATION:Helsinki (Finland)
+SUMMARY:KCD Helsinki 2027
+URL:https://kcdhelsinki.fi/cfp
+DESCRIPTION:CFP Opened Until: 15-February-2027\nCFP Link: https://kcdhelsin
+ ki.fi/cfp\nEvent: https://kcdhelsinki.fi/
+END:VEVENT
+BEGIN:VEVENT
+UID:jPrime@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270215
+LOCATION:Sofia (Bulgaria)
+SUMMARY:jPrime
+URL:https://jprime.io/cfp
+DESCRIPTION:CFP Opened Until: 15-February-2027\nCFP Link: https://jprime.io
+ /cfp\nEvent: https://jprime.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:Cloud Native Days Romania 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270215
+LOCATION:Bucharest (Romania)
+SUMMARY:Cloud Native Days Romania 2027
+URL:https://sessionize.com/cloud-native-days-romania-2027
+DESCRIPTION:CFP Opened Until: 15-February-2027\nCFP Link: https://sessioniz
+ e.com/cloud-native-days-romania-2027\nEvent: https://www.cloudnativedays.ro
+ /
+END:VEVENT
+BEGIN:VEVENT
+UID:The hidden costs of AI and the price of dependence 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270215
+LOCATION:Paris (France)
+SUMMARY:The hidden costs of AI and the price of dependence 2027
+URL:https://sessionize.com/hidden-costs-of-ai-2027/
+DESCRIPTION:CFP Opened Until: 15-February-2027\nCFP Link: https://sessioniz
+ e.com/hidden-costs-of-ai-2027/\nEvent: https://groupement-numerique.fr/road
+ -to-geneva
+END:VEVENT
+BEGIN:VEVENT
+UID:ISA OT Cybersecurity Summit@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270215
+LOCATION:Athens (Greece)
+SUMMARY:ISA OT Cybersecurity Summit
+URL:https://otcs.isa.org/call-for-speakers
+DESCRIPTION:CFP Opened Until: 15-February-2027\nCFP Link: https://otcs.isa.
+ org/call-for-speakers\nEvent: https://otcs.isa.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:Association for Software Testing - CAST 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270215
+LOCATION:Grand Rapids, MI (USA)
+SUMMARY:Association for Software Testing - CAST 2027
+URL:https://sessionize.com/cast-2027/
+DESCRIPTION:CFP Opened Until: 15-February-2027\nCFP Link: https://sessioniz
+ e.com/cast-2027/\nEvent: https://sessionize.com/cast-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:PyCon Austria 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270216
+LOCATION:Eisenstadt (Austria)
+SUMMARY:PyCon Austria 2027
+URL:https://pads.c3w.at/form/#/2/form/view/FN3sb4BjxkdA09ss-xhQfh2OO4hvXUBu
+ zwaOoGUJdTw/
+DESCRIPTION:CFP Opened Until: 16-February-2027\nCFP Link: https://pads.c3w.
+ at/form/#/2/form/view/FN3sb4BjxkdA09ss-xhQfh2OO4hvXUBuzwaOoGUJdTw/\nEvent: 
+ https://pycon.at
+END:VEVENT
+BEGIN:VEVENT
+UID:Innovate QA 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270217
+LOCATION:Bellevue, WA (USA)
+SUMMARY:Innovate QA 2027
+URL:https://sessionize.com/innovate-qa-2027/
+DESCRIPTION:CFP Opened Until: 17-February-2027\nCFP Link: https://sessioniz
+ e.com/innovate-qa-2027/\nEvent: https://innovateqaevents.com
+END:VEVENT
+BEGIN:VEVENT
+UID:SREday London 2027 Q1@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270218
+LOCATION:London (UK)
+SUMMARY:SREday London 2027 Q1
+URL:https://cfp.ninja/e/sreday-2027-london-q1
+DESCRIPTION:CFP Opened Until: 18-February-2027\nCFP Link: https://cfp.ninja
+ /e/sreday-2027-london-q1\nEvent: https://sreday.com/2027-london-q1/
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 DevSecOps 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270218
+LOCATION:Online
+SUMMARY:Conf42 DevSecOps 2027
+URL:https://cfp.ninja/e/conf42-devsecops-2027
+DESCRIPTION:CFP Opened Until: 18-February-2027\nCFP Link: https://cfp.ninja
+ /e/conf42-devsecops-2027\nEvent: https://www.conf42.com/devsecops2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Tech Tactics in Education Spring 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270219
+LOCATION:Online
+SUMMARY:Tech Tactics in Education Spring 2027
+URL:https://sessionize.com/tech-tactics-in-education-spring-2027
+DESCRIPTION:CFP Opened Until: 19-February-2027\nCFP Link: https://sessioniz
+ e.com/tech-tactics-in-education-spring-2027\nEvent: https://techtacticsined
+ ucation.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Umedev 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270220
+LOCATION:Ume (Sweden)
+SUMMARY:Umedev 2027
+URL:https://sessionize.com/umedev-2027/
+DESCRIPTION:CFP Opened Until: 20-February-2027\nCFP Link: https://sessioniz
+ e.com/umedev-2027/\nEvent: https://umedev.org
+END:VEVENT
+BEGIN:VEVENT
+UID:Security BSides Budapest 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270220
+LOCATION:Budapest (Hungary)
+SUMMARY:Security BSides Budapest 2027
+URL:https://bsidesbud.com/security-bsides-budapest-2027-call-for-papers/
+DESCRIPTION:CFP Opened Until: 20-February-2027\nCFP Link: https://bsidesbud
+ .com/security-bsides-budapest-2027-call-for-papers/\nEvent: https://bsidesb
+ ud.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Berlin Buzzwords 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270221
+LOCATION:Berlin (Germany)
+SUMMARY:Berlin Buzzwords 2027
+URL:https://pretalx.com/bbuzz27/cfp
+DESCRIPTION:CFP Opened Until: 21-February-2027\nCFP Link: https://pretalx.c
+ om/bbuzz27/cfp\nEvent: https://berlinbuzzwords.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:DevConf.CZ 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270221
+LOCATION:Brno (Czechia)
+SUMMARY:DevConf.CZ 2027
+URL:https://pretalx.devconf.info/devconf-cz-2027/cfp
+DESCRIPTION:CFP Opened Until: 21-February-2027\nCFP Link: https://pretalx.d
+ evconf.info/devconf-cz-2027/cfp\nEvent: https://www.devconf.info/cz/
+END:VEVENT
+BEGIN:VEVENT
+UID:Global Azure CollabDays 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270227
+LOCATION:Quinto di Treviso (Italy)
+SUMMARY:Global Azure CollabDays 2027
+URL:https://sessionize.com/global-azure-collabdays/
+DESCRIPTION:CFP Opened Until: 27-February-2027\nCFP Link: https://sessioniz
+ e.com/global-azure-collabdays/\nEvent: https://veneto.globalazure.it
+END:VEVENT
+BEGIN:VEVENT
+UID:Directions Community Spanish BC Day 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270227
+LOCATION:Dos Hermanas (Spain)
+SUMMARY:Directions Community Spanish BC Day 2027
+URL:https://sessionize.com/directions-community-spanish-bc-day-2027/
+DESCRIPTION:CFP Opened Until: 27-February-2027\nCFP Link: https://sessioniz
+ e.com/directions-community-spanish-bc-day-2027/\nEvent: https://www.directi
+ onsforpartners.com/spanish-bc-day-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:CYB3R DAYS Czechia 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270227
+LOCATION:Prague (Czechia)
+SUMMARY:CYB3R DAYS Czechia 2027
+URL:https://sessionize.com/cyb3r-days-2027/
+DESCRIPTION:CFP Opened Until: 27-February-2027\nCFP Link: https://sessioniz
+ e.com/cyb3r-days-2027/\nEvent: https://www.cyb3r-days.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Optimized AI Conference 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Atlanta, GA (USA)
+SUMMARY:Optimized AI Conference 2027
+URL:https://sessionize.com/OAIConference-2027/
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://sessioniz
+ e.com/OAIConference-2027/\nEvent: https://www.oaiconference.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Orlando Code Camp 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Sanford, FL (USA)
+SUMMARY:Orlando Code Camp 2027
+URL:https://sessionize.com/orlando-code-camp-2027
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://sessioniz
+ e.com/orlando-code-camp-2027\nEvent: https://orlandocodecamp.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Gophercamp Czechia 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Brno (Czechia)
+SUMMARY:Gophercamp Czechia 2027
+URL:https://sessionize.com/gophercamp27/
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://sessioniz
+ e.com/gophercamp27/\nEvent: https://gophercamp.cz/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides Porto 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Porto (Portugal)
+SUMMARY:BSides Porto 2027
+URL:https://sessionize.com/bsides-porto-2027/
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://sessioniz
+ e.com/bsides-porto-2027/\nEvent: https://bsidesporto.org
+END:VEVENT
+BEGIN:VEVENT
+UID:Azure Bootcamp Switzerland 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Bern (Switzerland)
+SUMMARY:Azure Bootcamp Switzerland 2027
+URL:https://sessionize.com/azure-bootcamp-switzerland-2027/
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://sessioniz
+ e.com/azure-bootcamp-switzerland-2027/\nEvent: https://azurebootcamp.ch
+END:VEVENT
+BEGIN:VEVENT
+UID:Cloud Native Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Munich (Germany)
+SUMMARY:Cloud Native Summit 2027
+URL:https://sessionize.com/cloud-native-summit-2027/
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://sessioniz
+ e.com/cloud-native-summit-2027/\nEvent: https://cloudnativesummit.de/
+END:VEVENT
+BEGIN:VEVENT
+UID:Devoxx Poland 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Kraków (Poland)
+SUMMARY:Devoxx Poland 2027
+URL:https://devoxxpl27.cfp.dev/
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://devoxxpl2
+ 7.cfp.dev/\nEvent: https://devoxx.pl/
+END:VEVENT
+BEGIN:VEVENT
+UID:Sunny Tech 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Montpellier (France)
+SUMMARY:Sunny Tech 2027
+URL:https://conference-hall.io/sunny-tech-2027
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://conferenc
+ e-hall.io/sunny-tech-2027\nEvent: https://sunny-tech.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:WeAreDevelopers World Congress 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Berlin (Germany)
+SUMMARY:WeAreDevelopers World Congress 2027
+URL:https://sessionize.com/wearedevelopers-world-congress-2027-eu/
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://sessioniz
+ e.com/wearedevelopers-world-congress-2027-eu/\nEvent: https://worldcongress
+ .dev
+END:VEVENT
+BEGIN:VEVENT
+UID:RenderATL 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270228
+LOCATION:Atlanta, GA (USA)
+SUMMARY:RenderATL 2027
+URL:https://sessionize.com/renderatl-2027/
+DESCRIPTION:CFP Opened Until: 28-February-2027\nCFP Link: https://sessioniz
+ e.com/renderatl-2027/\nEvent: https://www.renderatl.com
+END:VEVENT
+BEGIN:VEVENT
+UID:AI Coding Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270301
+LOCATION:Amsterdam (Netherlands)
+SUMMARY:AI Coding Summit 2027
+URL:https://gitnation.com/events/ai-coding-summit-amsterdam-2027/cfp
+DESCRIPTION:CFP Opened Until: 01-March-2027\nCFP Link: https://gitnation.co
+ m/events/ai-coding-summit-amsterdam-2027/cfp\nEvent: https://aicodingsummit
+ .com/amsterdam/
+END:VEVENT
+BEGIN:VEVENT
+UID:OffensiveCon 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270301
+LOCATION:Berlin (Germany)
+SUMMARY:OffensiveCon 2027
+URL:https://cfp.offensivecon.org
+DESCRIPTION:CFP Opened Until: 01-March-2027\nCFP Link: https://cfp.offensiv
+ econ.org\nEvent: https://pretalx.com/offensivecon27/
+END:VEVENT
+BEGIN:VEVENT
+UID:AGNTSummit Sydney 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270303
+LOCATION:Sydney (Australia)
+SUMMARY:AGNTSummit Sydney 2027
+URL:https://sessionize.com/agntsummit-sydney-2027/
+DESCRIPTION:CFP Opened Until: 03-March-2027\nCFP Link: https://sessionize.c
+ om/agntsummit-sydney-2027/\nEvent: https://events.linuxfoundation.org/agnts
+ ummit-sydney/
+END:VEVENT
+BEGIN:VEVENT
+UID:Percona Live Bay Area 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270305
+LOCATION:Mountain View, CA (USA)
+SUMMARY:Percona Live Bay Area 2027
+URL:https://sessionize.com/percona-live-BayArea-2027/
+DESCRIPTION:CFP Opened Until: 05-March-2027\nCFP Link: https://sessionize.c
+ om/percona-live-BayArea-2027/\nEvent: http://perconalive.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Ekoparty Security Conference 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270305
+LOCATION:Fort Lauderdale, FL (USA)
+SUMMARY:Ekoparty Security Conference 2027
+URL:https://sessionize.com/ekoparty-security-conference-miami-2027/
+DESCRIPTION:CFP Opened Until: 05-March-2027\nCFP Link: https://sessionize.c
+ om/ekoparty-security-conference-miami-2027/\nEvent: https://www.ekoparty.or
+ g/miami
+END:VEVENT
+BEGIN:VEVENT
+UID:SREday Katowice 2027 Q2@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270309
+LOCATION:Katowice (Poland)
+SUMMARY:SREday Katowice 2027 Q2
+URL:https://cfp.ninja/e/sreday-2027-katowice-q2
+DESCRIPTION:CFP Opened Until: 09-March-2027\nCFP Link: https://cfp.ninja/e/
+ sreday-2027-katowice-q2\nEvent: https://sreday.com/2027-katowice-q2/
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Infrastructure as Code 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270311
+LOCATION:Online
+SUMMARY:Conf42 Infrastructure as Code 2027
+URL:https://cfp.ninja/e/conf42-iac-2027
+DESCRIPTION:CFP Opened Until: 11-March-2027\nCFP Link: https://cfp.ninja/e/
+ conf42-iac-2027\nEvent: https://www.conf42.com/iac2027
+END:VEVENT
+BEGIN:VEVENT
+UID:ELC Conference@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270317
+LOCATION:Prague (Czechia)
+SUMMARY:ELC Conference
+URL:https://www.elc-conference.io/cfp/
+DESCRIPTION:CFP Opened Until: 17-March-2027\nCFP Link: https://www.elc-conf
+ erence.io/cfp/\nEvent: https://www.elc-conference.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:Cloudland 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270317
+LOCATION:Soltau (Germany)
+SUMMARY:Cloudland 2027
+URL:https://sessionize.com/cloudland-2027/
+DESCRIPTION:CFP Opened Until: 17-March-2027\nCFP Link: https://sessionize.c
+ om/cloudland-2027/\nEvent: https://www.cloudland.org
+END:VEVENT
+BEGIN:VEVENT
+UID:PLATFORMday San Francisco 2027 Q2@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270318
+LOCATION:San Francisco, CA (USA)
+SUMMARY:PLATFORMday San Francisco 2027 Q2
+URL:https://cfp.ninja/e/platformday-2027-san-francisco-q2
+DESCRIPTION:CFP Opened Until: 18-March-2027\nCFP Link: https://cfp.ninja/e/
+ platformday-2027-san-francisco-q2\nEvent: https://platformday.com/2027-san-
+ francisco-q2/
+END:VEVENT
+BEGIN:VEVENT
+UID:SREday San Francisco 2027 Q2@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270319
+LOCATION:San Francisco, CA (USA)
+SUMMARY:SREday San Francisco 2027 Q2
+URL:https://cfp.ninja/e/sreday-2027-san-francisco-q2
+DESCRIPTION:CFP Opened Until: 19-March-2027\nCFP Link: https://cfp.ninja/e/
+ sreday-2027-san-francisco-q2\nEvent: https://sreday.com/2027-san-francisco-
+ q2/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSidesDayton 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270320
+LOCATION:Dayton, OH (USA)
+SUMMARY:BSidesDayton 2027
+URL:https://bsidesdayton.com/submissions/
+DESCRIPTION:CFP Opened Until: 20-March-2027\nCFP Link: https://bsidesdayton
+ .com/submissions/\nEvent: https://bsidesdayton.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Tech Lead Conference 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270320
+LOCATION:Amsterdam (Netherlands)
+SUMMARY:Tech Lead Conference 2027
+URL:https://gitnation.com/events/techlead-conf-amsterdam-2027-adopting-ai-i
+ n-orgs/cfp
+DESCRIPTION:CFP Opened Until: 20-March-2027\nCFP Link: https://gitnation.co
+ m/events/techlead-conf-amsterdam-2027-adopting-ai-in-orgs/cfp\nEvent: https
+ ://techleadconf.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:AGL All Member Meeting 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270321
+LOCATION:Tokyo (Japan)
+SUMMARY:AGL All Member Meeting 2027
+URL:https://sessionize.com/agl-all-member-meeting-japan-2027/
+DESCRIPTION:CFP Opened Until: 21-March-2027\nCFP Link: https://sessionize.c
+ om/agl-all-member-meeting-japan-2027/\nEvent: https://sessionize.com/agl-al
+ l-member-meeting-japan-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:Planview Connect 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270324
+LOCATION:San Diego, CA (USA)
+SUMMARY:Planview Connect 2027
+URL:https://sessionize.com/planview-connect-2027
+DESCRIPTION:CFP Opened Until: 24-March-2027\nCFP Link: https://sessionize.c
+ om/planview-connect-2027\nEvent: https://www.planviewconnect.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Tokenomics 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270325
+LOCATION:Online
+SUMMARY:Conf42 Tokenomics 2027
+URL:https://cfp.ninja/e/conf42-tokenomics-2027
+DESCRIPTION:CFP Opened Until: 25-March-2027\nCFP Link: https://cfp.ninja/e/
+ conf42-tokenomics-2027\nEvent: https://www.conf42.com/tokenomics2027
+END:VEVENT
+BEGIN:VEVENT
+UID:TechReady 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270328
+LOCATION:Nantes (France)
+SUMMARY:TechReady 2027
+URL:https://conference-hall.io/techready-2027
+DESCRIPTION:CFP Opened Until: 28-March-2027\nCFP Link: https://conference-h
+ all.io/techready-2027\nEvent: https://techready.live/
+END:VEVENT
+BEGIN:VEVENT
+UID:Genesys AI 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270331
+LOCATION:Chicago, IL (USA)
+SUMMARY:Genesys AI 2027
+URL:https://sessionize.com/genesys-ai/
+DESCRIPTION:CFP Opened Until: 31-March-2027\nCFP Link: https://sessionize.c
+ om/genesys-ai/\nEvent: https://luma.com/uuand2iz
+END:VEVENT
+BEGIN:VEVENT
+UID:Boise Code Camp 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270331
+LOCATION:Boise, ID (USA)
+SUMMARY:Boise Code Camp 2027
+URL:https://sessionize.com/bcc2027/
+DESCRIPTION:CFP Opened Until: 31-March-2027\nCFP Link: https://sessionize.c
+ om/bcc2027/\nEvent: https://www.boisecodecamp.com
+END:VEVENT
+BEGIN:VEVENT
+UID:Day of Data 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270331
+LOCATION:Jacksonville, FL (USA)
+SUMMARY:Day of Data 2027
+URL:https://sessionize.com/day-of-data-jacksonville-2027/
+DESCRIPTION:CFP Opened Until: 31-March-2027\nCFP Link: https://sessionize.c
+ om/day-of-data-jacksonville-2027/\nEvent: https://dayofdata.org/jax
+END:VEVENT
+BEGIN:VEVENT
+UID:Escape 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270331
+LOCATION:Johannesburg (South Africa)
+SUMMARY:Escape 2027
+URL:https://sessionize.com/escape-2027/
+DESCRIPTION:CFP Opened Until: 31-March-2027\nCFP Link: https://sessionize.c
+ om/escape-2027/\nEvent: https://escconf.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:SecretCon 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270403
+LOCATION:Saint Paul, MN (USA)
+SUMMARY:SecretCon 2027
+URL:https://sessionize.com/secretcon-5-2027/
+DESCRIPTION:CFP Opened Until: 03-April-2027\nCFP Link: https://sessionize.c
+ om/secretcon-5-2027/\nEvent: https://secretcon.com
+END:VEVENT
+BEGIN:VEVENT
+UID:BC TechDays 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270405
+LOCATION:Antwerp (Belgium)
+SUMMARY:BC TechDays 2027
+URL:https://sessionize.com/bctechdays2027/
+DESCRIPTION:CFP Opened Until: 05-April-2027\nCFP Link: https://sessionize.c
+ om/bctechdays2027/\nEvent: https://bctechdays.com
+END:VEVENT
+BEGIN:VEVENT
+UID:PLATFORMday London 2027 Q2@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270415
+LOCATION:London (UK)
+SUMMARY:PLATFORMday London 2027 Q2
+URL:https://cfp.ninja/e/platformday-2027-london-q2
+DESCRIPTION:CFP Opened Until: 15-April-2027\nCFP Link: https://cfp.ninja/e/
+ platformday-2027-london-q2\nEvent: https://platformday.com/2027-london-q2/
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Agent DLC 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270415
+LOCATION:Online
+SUMMARY:Conf42 Agent DLC 2027
+URL:https://cfp.ninja/e/conf42-agentdlc-2027
+DESCRIPTION:CFP Opened Until: 15-April-2027\nCFP Link: https://cfp.ninja/e/
+ conf42-agentdlc-2027\nEvent: https://www.conf42.com/agentdlc2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Security BSides CDMX 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270417
+LOCATION:Mexico City (Mexico)
+SUMMARY:Security BSides CDMX 2027
+URL:https://sessionize.com/bsidescdmx27/
+DESCRIPTION:CFP Opened Until: 17-April-2027\nCFP Link: https://sessionize.c
+ om/bsidescdmx27/\nEvent: https://bsidescdmx.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:MCTTP Munich Cyber Tactics, Techniques & Procedures 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270418
+LOCATION:Munich (Germany)
+SUMMARY:MCTTP Munich Cyber Tactics, Techniques & Procedures 2027
+URL:https://sessionize.com/mcttp2027/
+DESCRIPTION:CFP Opened Until: 18-April-2027\nCFP Link: https://sessionize.c
+ om/mcttp2027/\nEvent: https://www.mcttp.de
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Database DevOps 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270429
+LOCATION:Online
+SUMMARY:Conf42 Database DevOps 2027
+URL:https://cfp.ninja/e/conf42-dbd-2027
+DESCRIPTION:CFP Opened Until: 29-April-2027\nCFP Link: https://cfp.ninja/e/
+ conf42-dbd-2027\nEvent: https://www.conf42.com/dbd2027
+END:VEVENT
+BEGIN:VEVENT
+UID:AWS Community Summit Birmingham 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270429
+LOCATION:Birmingham (UK)
+SUMMARY:AWS Community Summit Birmingham 2027
+URL:https://sessionize.com/aws-community-summit-birmingham-20266087/
+DESCRIPTION:CFP Opened Until: 29-April-2027\nCFP Link: https://sessionize.c
+ om/aws-community-summit-birmingham-20266087/\nEvent: https://www.comsum.co.
+ uk/brum-27
+END:VEVENT
+BEGIN:VEVENT
+UID:CMS Conf 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270429
+LOCATION:Gdynia (Poland)
+SUMMARY:CMS Conf 2027
+URL:https://sessionize.com/cms-conf-2027/
+DESCRIPTION:CFP Opened Until: 29-April-2027\nCFP Link: https://sessionize.c
+ om/cms-conf-2027/\nEvent: https://cmsconf.com
+END:VEVENT
+BEGIN:VEVENT
+UID:AI Native DevCon 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270430
+LOCATION:London (UK)
+SUMMARY:AI Native DevCon 2027
+URL:https://sessionize.com/ai-native-devcon-ldn-2027/
+DESCRIPTION:CFP Opened Until: 30-April-2027\nCFP Link: https://sessionize.c
+ om/ai-native-devcon-ldn-2027/\nEvent: https://aidevcon.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:WeAreDevelopers World Congress 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270430
+LOCATION:San Jose, CA (USA)
+SUMMARY:WeAreDevelopers World Congress 2027
+URL:https://sessionize.com/wearedevelopers-world-congress-2027-no/
+DESCRIPTION:CFP Opened Until: 30-April-2027\nCFP Link: https://sessionize.c
+ om/wearedevelopers-world-congress-2027-no/\nEvent: https://wearedevelopers.
+ us
+END:VEVENT
+BEGIN:VEVENT
+UID:dotAI@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270503
+LOCATION:Paris (France)
+SUMMARY:dotAI
+URL:https://www.dotai.io/cfp2027
+DESCRIPTION:CFP Opened Until: 03-May-2027\nCFP Link: https://www.dotai.io/c
+ fp2027\nEvent: https://www.dotai.io/
+END:VEVENT
+BEGIN:VEVENT
+UID:LLMday NYC 2027 Q2@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270513
+LOCATION:New York, NY (USA)
+SUMMARY:LLMday NYC 2027 Q2
+URL:https://cfp.ninja/e/llmday-2027-nyc-q2
+DESCRIPTION:CFP Opened Until: 13-May-2027\nCFP Link: https://cfp.ninja/e/ll
+ mday-2027-nyc-q2\nEvent: https://llmday.com/2027-nyc-q2/
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 AI Governance 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270513
+LOCATION:Online
+SUMMARY:Conf42 AI Governance 2027
+URL:https://cfp.ninja/e/conf42-aigovernance-2027
+DESCRIPTION:CFP Opened Until: 13-May-2027\nCFP Link: https://cfp.ninja/e/co
+ nf42-aigovernance-2027\nEvent: https://www.conf42.com/aigovernance2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Normandie.ai 2026@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270513
+LOCATION:Rouen (France)
+SUMMARY:Normandie.ai 2026
+URL:https://conference-hall.io/normandie-ai-2026
+DESCRIPTION:CFP Opened Until: 13-May-2027\nCFP Link: https://conference-hal
+ l.io/normandie-ai-2026\nEvent: https://normandie.ai
+END:VEVENT
+BEGIN:VEVENT
+UID:EUCTech Oslo 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270514
+LOCATION:Oslo (Norway)
+SUMMARY:EUCTech Oslo 2027
+URL:https://sessionize.com/euctech-2027/
+DESCRIPTION:CFP Opened Until: 14-May-2027\nCFP Link: https://sessionize.com
+ /euctech-2027/\nEvent: https://euctech.no/
+END:VEVENT
+BEGIN:VEVENT
+UID:Milan0day 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270520
+LOCATION:Milan (Italy)
+SUMMARY:Milan0day 2027
+URL:https://sessionize.com/milan0day-27/
+DESCRIPTION:CFP Opened Until: 20-May-2027\nCFP Link: https://sessionize.com
+ /milan0day-27/\nEvent: https://k1nd4sus.it/events/milan0day2026
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Feature Flags 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270527
+LOCATION:Online
+SUMMARY:Conf42 Feature Flags 2027
+URL:https://cfp.ninja/e/conf42-featureflags-2027
+DESCRIPTION:CFP Opened Until: 27-May-2027\nCFP Link: https://cfp.ninja/e/co
+ nf42-featureflags-2027\nEvent: https://www.conf42.com/featureflags2027
+END:VEVENT
+BEGIN:VEVENT
+UID:DynamicsCon Regional Midwest 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270531
+LOCATION:Columbus, OH (USA)
+SUMMARY:DynamicsCon Regional Midwest 2027
+URL:https://sessionize.com/dynamicscon-regional-midwest-USA/
+DESCRIPTION:CFP Opened Until: 31-May-2027\nCFP Link: https://sessionize.com
+ /dynamicscon-regional-midwest-USA/\nEvent: https://www.eventbrite.com/e/200
+ 0484907209?aff=oddtdtcreator
+END:VEVENT
+BEGIN:VEVENT
+UID:Infobip Shift Zadar 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270625
+LOCATION:Zadar (Croatia)
+SUMMARY:Infobip Shift Zadar 2027
+URL:https://sessionize.com/infobip-shift-zadar-2027/
+DESCRIPTION:CFP Opened Until: 25-June-2027\nCFP Link: https://sessionize.co
+ m/infobip-shift-zadar-2027/\nEvent: https://shift.infobip.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:BSides Kraków 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270630
+LOCATION:Kraków (Poland)
+SUMMARY:BSides Kraków 2027
+URL:https://sessionize.com/bsides-krakow-2027/
+DESCRIPTION:CFP Opened Until: 30-June-2027\nCFP Link: https://sessionize.co
+ m/bsides-krakow-2027/\nEvent: https://bsideskrakow.pl
+END:VEVENT
+BEGIN:VEVENT
+UID:AWS Community Summit 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270630
+LOCATION:Manchester (UK)
+SUMMARY:AWS Community Summit 2027
+URL:https://sessionize.com/aws-community-summit-manchester-20265638/
+DESCRIPTION:CFP Opened Until: 30-June-2027\nCFP Link: https://sessionize.co
+ m/aws-community-summit-manchester-20265638/\nEvent: https://www.comsum.co.u
+ k
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Software Supply Chain Security 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270722
+LOCATION:Online
+SUMMARY:Conf42 Software Supply Chain Security 2027
+URL:https://cfp.ninja/e/conf42-supplychain-2027
+DESCRIPTION:CFP Opened Until: 22-July-2027\nCFP Link: https://cfp.ninja/e/c
+ onf42-supplychain-2027\nEvent: https://www.conf42.com/supplychain2027
+END:VEVENT
+BEGIN:VEVENT
+UID:OffensiveCon Tokyo 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270801
+LOCATION:Tokyo (Japan)
+SUMMARY:OffensiveCon Tokyo 2027
+URL:https://cfp.offensivecon.jp
+DESCRIPTION:CFP Opened Until: 01-August-2027\nCFP Link: https://cfp.offensi
+ vecon.jp\nEvent: https://pretalx.com/offensivecon27-tokyo/
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 AI Evals 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270812
+LOCATION:Online
+SUMMARY:Conf42 AI Evals 2027
+URL:https://cfp.ninja/e/conf42-aievals-2027
+DESCRIPTION:CFP Opened Until: 12-August-2027\nCFP Link: https://cfp.ninja/e
+ /conf42-aievals-2027\nEvent: https://www.conf42.com/aievals2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 AI Agents 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270826
+LOCATION:Online
+SUMMARY:Conf42 AI Agents 2027
+URL:https://cfp.ninja/e/conf42-agents-2027
+DESCRIPTION:CFP Opened Until: 26-August-2027\nCFP Link: https://cfp.ninja/e
+ /conf42-agents-2027\nEvent: https://www.conf42.com/agents2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Context Engineering 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20270916
+LOCATION:Online
+SUMMARY:Conf42 Context Engineering 2027
+URL:https://cfp.ninja/e/conf42-context-2027
+DESCRIPTION:CFP Opened Until: 16-September-2027\nCFP Link: https://cfp.ninj
+ a/e/conf42-context-2027\nEvent: https://www.conf42.com/context2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Cloud & Code Oost 2026@dca-2026
+DTSTAMP:20261219T115525
+DTSTART:20270922
+LOCATION:Doetinchem (Netherlands)
+SUMMARY:Cloud & Code Oost 2026
+URL:https://sessionize.com/cloudcodeoost/
+DESCRIPTION:CFP Opened Until: 22-September-2027\nCFP Link: https://sessioni
+ ze.com/cloudcodeoost/\nEvent: https://cloudcodeoost.nl
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Platform Engineering 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20271021
+LOCATION:Online
+SUMMARY:Conf42 Platform Engineering 2027
+URL:https://cfp.ninja/e/conf42-platform-2027
+DESCRIPTION:CFP Opened Until: 21-October-2027\nCFP Link: https://cfp.ninja/
+ e/conf42-platform-2027\nEvent: https://www.conf42.com/platform2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Software Delivery 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20271104
+LOCATION:Online
+SUMMARY:Conf42 Software Delivery 2027
+URL:https://cfp.ninja/e/conf42-softwaredelivery-2027
+DESCRIPTION:CFP Opened Until: 04-November-2027\nCFP Link: https://cfp.ninja
+ /e/conf42-softwaredelivery-2027\nEvent: https://www.conf42.com/softwaredeli
+ very2027
+END:VEVENT
+BEGIN:VEVENT
+UID:Arcasiles Community Talks 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20271106
+LOCATION:Madrid (Spain)
+SUMMARY:Arcasiles Community Talks 2027
+URL:https://sessionize.com/arcasiles-speaker-matching-program-spain/
+DESCRIPTION:CFP Opened Until: 06-November-2027\nCFP Link: https://sessioniz
+ e.com/arcasiles-speaker-matching-program-spain/\nEvent: https://arcasiles.c
+ om
+END:VEVENT
+BEGIN:VEVENT
+UID:Conf42 Chaos Engineering 2027@dca-2027
+DTSTAMP:20261219T115525
+DTSTART:20271118
+LOCATION:Online
+SUMMARY:Conf42 Chaos Engineering 2027
+URL:https://cfp.ninja/e/conf42-chaos-2027
+DESCRIPTION:CFP Opened Until: 18-November-2027\nCFP Link: https://cfp.ninja
+ /e/conf42-chaos-2027\nEvent: https://www.conf42.com/chaos2027
+END:VEVENT
+END:VCALENDAR
