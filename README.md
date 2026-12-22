@@ -1103,7 +1103,7 @@ All the data (past and coming) are available publicly in JSON:
 
 ### June
 
-* 1-2: [AI & Copilot Summit 01.-02. Juni 2027](https://events.m365-summits.de/AICopilotSummit0102Juni2027) - Online <a href="https://sessionize.com/ai-copilot-summit-01-02-juni-2027"><img alt="CFP AI & Copilot Summit 01.-02. Juni 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2021-December-2026&color=green"></a>
+* 1-2: [AI & Copilot Summit 01.-02. Juni 2027](https://events.m365-summits.de/AICopilotSummit0102Juni2027) - Online <a href="https://sessionize.com/ai-copilot-summit-01-02-juni-2027"><img alt="CFP AI & Copilot Summit 01.-02. Juni 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2021-December-2026&color=red"></a>
 * 1-4: [OSSFE 2027](https://ossfe.org/) - Madison, WI (USA) <a href="https://pretalx.com/ossfe2027/cfp"><img alt="CFP OSSFE 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2011-November-2026&color=red"></a>
 * 2: [SSTIC](https://www.sstic.org) - Rennes (France)
 * 2-3: [NTD 2027](https://sessionize.com/ntd-2027/) - Tallinn (Estonia) <a href="https://sessionize.com/ntd-2027/"><img alt="CFP NTD 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2031-December-2026&color=green"></a>
