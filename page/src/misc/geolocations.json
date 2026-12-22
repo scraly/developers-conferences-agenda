@@ -799,6 +799,10 @@
     "latitude": 36.7014631,
     "longitude": -118.755997
   },
+  "Cambridge (UK)": {
+    "latitude": 52.1975846,
+    "longitude": 0.1391537
+  },
   "Cambridge, ON (Canada)": {
     "latitude": 43.3616211,
     "longitude": -80.3144276
@@ -1758,6 +1762,10 @@
   "Hyderabad (India)": {
     "latitude": 17.406498,
     "longitude": 78.47724389999999
+  },
+  "Hürth (Germany)": {
+    "latitude": 50.8807379,
+    "longitude": 6.876568
   },
   "Iai (Romania)": {
     "latitude": 44.3761639,
@@ -2903,6 +2911,10 @@
     "latitude": 55.40375599999999,
     "longitude": 10.40237
   },
+  "Odijk (Netherlands)": {
+    "latitude": 52.0493994,
+    "longitude": 5.2345455
+  },
   "Ogbomoso (Nigeria)": {
     "latitude": 8.133,
     "longitude": 4.25
@@ -3915,6 +3927,10 @@
     "latitude": 39.7809893,
     "longitude": 30.5140549
   },
+  "The Hague (Netherlands)": {
+    "latitude": 52.0799838,
+    "longitude": 4.3113461
+  },
   "The Hague Marriott Hotel (Netherlands)": {
     "latitude": 52.0898995,
     "longitude": 4.282433973327428
@@ -4170,6 +4186,10 @@
   "Washington, DC (USA)": {
     "latitude": 38.8950368,
     "longitude": -77.0365427
+  },
+  "Weesp (Netherlands)": {
+    "latitude": 52.3072593,
+    "longitude": 5.0420822
   },
   "Weiden (Germany)": {
     "latitude": 49.8068258,
