@@ -4459,3 +4459,52 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-05-22-Open Education Day 2027,language:english,topic:education,topic:open-education
 2027-07-06-DevBcn — Barcelona Developers Conference,topic:agentic-ai,topic:agent-systems,topic:agentic-coding,tech:java,tech:typescript,topic:cloud
 2027-05-12-Wome'nTech,language:italian,tech:software,topic:women-in-tech,topic:technology,topic:innovation
+2027-01-23-Microsoft Ignite //localhost:Bangkok,language:english,tech:microsoft,topic:cloud,topic:ai
+2027-01-28-HUMAN / MACHINE 2027,language:english,tech:ai,topic:robotics,topic:automation
+2027-02-17-C3S 2027 - Cyber Security & Sovereignty Summit,language:german,tech:cybersecurity,topic:sovereignty,topic:security
+2027-02-24-Cyber Resilience & Recovery Summit 2027,language:english,tech:cybersecurity,topic:resilience,topic:ransomware
+2027-03-12-Day of Data Atlanta 2027,language:english,tech:data,topic:data
+2027-03-19-BCS Software Testing Conference 2027,language:english,tech:software-testing,topic:quality
+2027-03-30-TestMass 2027,language:dutch,tech:software-testing,topic:quality
+2027-04-02-Nashville Microsoft AI Community Day 2027,language:english,tech:microsoft,topic:ai,topic:community
+2027-04-08-Software Quality Summit Toronto 2027,language:english,tech:software,topic:quality
+2027-04-15-Software Quality Summit Johannesburg 2027,language:english,tech:software,topic:quality
+2027-04-15-Software Quality Summit Denver 2027,language:english,tech:software,topic:quality
+2027-04-16-Tech Passion Day 2027,language:danish,tech:software,topic:innovation
+2027-04-20-Digital Trust Forum 2027,language:dutch,tech:cybersecurity,topic:trust,topic:security
+2027-04-21-QA&TEST Safety & Cybersecurity 2027,language:spanish,tech:software-testing,topic:cybersecurity,topic:safety
+2027-04-24-Atlanta Cloud + AI Conference 2027,language:english,tech:cloud,topic:ai
+2027-05-15-Dutch Clojure Days 2027,language:dutch,tech:clojure,topic:programming
+2027-05-15-P.I.W.O. Poznań Free Software Fest 2027,language:polish,tech:free-software,topic:open-source
+2027-05-18-Next Block Expo 2027,language:polish,tech:blockchain,topic:web3
+2027-05-19-Qualicon 2027,language:english,tech:game-development,topic:quality
+2027-05-24-CONFidence 2027,language:polish,tech:software,topic:confidence
+2027-06-02-AgenticCon Berlin 2027,language:english,tech:ai,topic:agentic,topic:automation
+2027-06-11-QA or the Highway 2027,language:english,tech:software-testing,topic:quality
+2027-06-23-TechRiders Summit 2027,language:german,tech:software,topic:innovation
+2027-06-23-Nebraska.Code() 2027,language:english,tech:programming,topic:software
+2027-07-20-QRS 2027 - Software Quality, Reliability, and Security,language:french,tech:software,topic:quality,topic:reliability,topic:security
+2027-08-26-Regional Scrum Gathering Cape Town 2027,language:english,tech:agile,topic:scrum
+2027-09-03-QS Barcamp 2027,language:german,tech:software,topic:quality,topic:security
+2027-09-07-SOFTECAsia 2027,language:english,tech:software,topic:innovation
+2027-09-07-ISSTA 2027,language:english,tech:software-testing,topic:research
+2027-09-09-Testear.la 2027,language:spanish,tech:software-testing,topic:quality
+2027-09-15-Agile Cambridge 2027,language:english,tech:agile,topic:agile
+2027-09-15-AGNTCon + MCPCon Europe 2027,language:english,tech:ai,topic:agents,topic:mcp
+2027-09-21-Laracon 2027,language:english,tech:php,topic:laravel
+2027-10-01-t3 CTO Summit Berlin 2027,language:english,tech:cloud,topic:cto,topic:technology-leadership
+2027-10-06-Tesena Fest 2027,language:english,tech:software-development,topic:software-development
+2027-10-12-HUSTEF 2027,language:english,tech:software-development,topic:software-development
+2027-10-14-Testing Talks Conference Melbourne 2027,language:english,tech:testing,topic:testing
+2027-10-17-JavaCro,language:english,tech:java,topic:java
+2027-10-19-TestCon Europe 2027,language:english,tech:testing,topic:testing
+2027-10-20-QA&TEST Embedded 2027,language:english,tech:embedded,topic:testing
+2027-10-21-TestIstanbul 2027,language:english,tech:testing,topic:testing
+2027-11-10-Singapore FinTech Festival 2027,language:english,tech:fintech,topic:fintech
+2027-11-16-Azure Summit 2027,language:german,tech:azure,topic:cloud
+2027-11-18-Software-QS-Tag 2027,language:german,tech:quality-assurance,topic:software-quality
+2027-11-22-Agile Testing Days 2027,language:english,tech:testing,topic:agile
+2027-11-23-Big Data Conference Europe 2027,language:english,tech:big-data,topic:data
+2027-11-30-Oh My Hack 2027,language:english,tech:security,topic:hackathon
+2027-12-07-Dynamics Summit December 2027,language:german,tech:dynamics,topic:erp
+2027-12-09-CloudBrew 2027,language:english,tech:cloud,topic:cloud
