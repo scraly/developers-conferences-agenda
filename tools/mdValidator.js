@@ -1,4 +1,5 @@
 const fs=require('fs');
+const { findSimilarEvents } = require('./duplicateEvents');
 
 const ROOT= "../"
 const MAIN_INPUT = ROOT+"README.md"
@@ -168,6 +169,15 @@ for (const [eventIdentifier, events] of duplicateEvents) {
     for (const event of events) {
         console.warn(`${event.fileName}:${event.lineNum} ${event.content}`)
     }
+}
+
+const similarEvents = findSimilarEvents(confLines)
+console.warn(`found ${similarEvents.length} possible duplicate events (same name and place, overlapping dates)`)
+for (const events of similarEvents) {
+    for (const event of events) {
+        console.warn(`${event.fileName}:${event.lineNum} ${event.content}`)
+    }
+    console.warn("")
 }
 
 const warnings = confLines.filter(line => {
