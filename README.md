@@ -647,7 +647,7 @@ All the data (past and coming) are available publicly in JSON:
 * 19-20: [Governance & Security Summit 19.-20. Januar 2027](https://events.m365-summits.de/GovernanceSecuritySummit1920Januar2027) - Online <a href="https://sessionize.com/governance-security-summit-19-20-j"><img alt="CFP Governance & Security Summit 19.-20. Januar 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2020-August-2026&color=red"></a>
 * 20-21: [Univention Summit 2027](https://www.univention-summit.com/) - Bremen (Germany) <a href="https://pretalx.com/univention-summit-2027/cfp"><img alt="CFP Univention Summit 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2020-December-2026&color=red"></a>
 * 21-26: [JChampions Conference](https://jchampionsconf.com) - Online
-* 21: [Conf42 DevOps 2027](https://www.conf42.com/devops2027) - Online <a href="https://cfp.ninja/e/conf42-devops-2027"><img alt="CFP Conf42 DevOps 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2024-December-2026&color=green"></a>
+* 21: [Conf42 DevOps 2027](https://www.conf42.com/devops2027) - Online <a href="https://cfp.ninja/e/conf42-devops-2027"><img alt="CFP Conf42 DevOps 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2024-December-2026&color=red"></a>
 * 22: [KCD Panama 2027](https://community2.cncf.io/events/details/cncf-kcd-panama-presents-kcd-panama-2026/) - Panama City (Panama)
 * 22-23: [Bitbash 2027](https://www.bitbash.nl/) - Veenendaal (Netherlands) <a href="https://sessionize.com/bitbash-2027"><img alt="CFP Bitbash" src="https://img.shields.io/static/v1?label=CFP&message=until%2015-September-2026&color=red"></a>
 * 22-23: [PyCon CI 2027](https://pycon.ci/) - Abidjan (Ivory Coast)
