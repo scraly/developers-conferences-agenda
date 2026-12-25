@@ -3,7 +3,7 @@ import 'styles/ListView.css';
 
 import {useYearEvents} from 'app.hooks';
 import { useFilters } from 'app.hooks';
-import {getMonthName, getMonthNames, getTranslatedMonthName} from 'utils';
+import {getMonthName, getMonthNames, getTranslatedMonthName, getUTCMonth} from 'utils';
 import ShortDate from 'components/ShortDate/ShortDate';
 import FavoriteButton from 'components/FavoriteButton/FavoriteButton';
 import TagBadges from 'components/TagBadges/TagBadges';
@@ -47,9 +47,9 @@ const ListView = () => {
     if (filters.sort === 'attendees') {
       monthKey = 'attendees';
     } else if (filters.sort === 'cfp' && cur.cfp?.untilDate) {
-      monthKey = getMonthName(new Date(cur.cfp.untilDate).getMonth());
+      monthKey = getMonthName(getUTCMonth(cur.cfp.untilDate));
     } else {
-      monthKey = getMonthName(new Date(cur.date[0]).getMonth());
+      monthKey = getMonthName(getUTCMonth(cur.date[0]));
     }
 
     if (!acc[monthKey]) {
@@ -59,7 +59,7 @@ const ListView = () => {
 
     // Only add to next month if it's not CFP sort and has multiple dates
     if (filters.sort !== 'cfp' && filters.sort !== 'attendees' && cur.date.length > 1) {
-      const nextMonth = getMonthName(new Date(cur.date[1]).getMonth());
+      const nextMonth = getMonthName(getUTCMonth(cur.date[1]));
       if (monthKey !== nextMonth) {
         if (!acc[nextMonth]) {
           acc[nextMonth] = [];
