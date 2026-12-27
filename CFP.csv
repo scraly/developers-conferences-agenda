@@ -177,7 +177,6 @@ event_id,duration1,duration2,duration3,duration4,duration5,duration6
 2026-05-18-Cloud Native Days Romania,talk:5,talk:30,workshop:90
 2026-05-18-Cloud Native Days Italy,talk:5,talk:25
 2026-05-18-Budapest Data+AI Forum 2026,talk:80
-2026-05-19-Ai-fokus,talk:40,talk:45
 2026-05-19-AgentCon Berlin,talk:45,workshop:90
 2026-05-19-AI fokus 2026,talk:40,talk:45
 2026-05-20-KotlinConf 2026,talk:45
@@ -604,7 +603,6 @@ event_id,duration1,duration2,duration3,duration4,duration5,duration6
 2026-09-16-The AI-Native Workplace Summit 2026,talk:15
 2026-09-17-Agent Conf 2026,talk:20
 2026-09-17-API Platform Conference 2026,talk:40
-2026-09-17-BSides YXE,talk:30
 2026-09-17-Podcast Movement New York City,talk:30
 2026-09-19-Day of Data SLC 2026,talk:15,talk:45,talk:60
 2026-09-21-Nordic Summit 2026,talk:20,talk:45,talk:90,workshop:90,workshop:240
@@ -664,7 +662,6 @@ event_id,duration1,duration2,duration3,duration4,duration5,duration6
 2026-11-15-Live! 360 Tech Con Orlando 2026,talk:20,talk:75
 2026-11-17-aMP Day Lyon 2026,talk:45,workshop:95
 2026-11-17-VisugXL 2026,talk:60
-2026-11-18-Nerdearla México 2026,talk:25,workshop:60
 2026-11-19-DevFest Toulouse 2026,talk:15,talk:45,workshop:15
 2026-11-19-Cloud Native Denmark 2026,talk:5,talk:35
 2026-11-19-Swift Bharat 2026,talk:20,talk:40
@@ -700,7 +697,6 @@ event_id,duration1,duration2,duration3,duration4,duration5,duration6
 2027-02-02-Swetugg Stockholm 2027,talk:50
 2027-02-10-ContainerDays & AI Context London 2027,talk:15,talk:30,workshop:60
 2027-03-23-Devfest Strasbourg,talk:40,workshop:120
-2027-04-15-React Summit Asia,talk:7,talk:20
 2026-03-10-CTO Craft Con: London,talk:10,talk:30
 2026-04-20-TokioConf,talk:30
 2026-10-31-GitHub Copilot Dev Days Newcastle 2026,talk:25,talk:60
@@ -737,9 +733,7 @@ event_id,duration1,duration2,duration3,duration4,duration5,duration6
 2027-02-26-BOB 2027,talk:5,talk:40,talk:45,workshop:90
 2027-03-09-FOSSGIS-Konferenz 2027,talk:20,talk:45,workshop:90,workshop:180
 2027-03-20-PyCascades,talk:25
-2027-04-07-BSides Prague,talk:5,talk:60,workshop:60
 2027-04-16-PyTexas 2027,talk:25,talk:180,workshop:180
-2027-04-30-Mobile Makers,talk:20,talk:40
 2026-10-14-AWS Community Day South Florida,talk:30,talk:60
 2026-10-14-Python Brazil 2026,talk:210,talk:420
 2026-10-17-DevOpsDays Juiz de Fora 2026,talk:25,talk:30,talk:40,talk:50
@@ -843,7 +837,6 @@ event_id,duration1,duration2,duration3,duration4,duration5,duration6
 2026-12-31-ACM-IEEE WIE Twin Cities | Enterprise Systems & Platforms in the AI Era,talk:15,talk:45,talk:60
 2027-04-20-PyCon DE 2027,workshop:90
 2027-05-13-Open Data Hub Day 2027,talk:15
-2027-05-21-OffensiveCon27,talk:30
 2027-05-25-OW2con'27,talk:20
 2026-11-23-GDG Palermo - Last commit of the year 2026,talk:30
 2026-11-28-Sustainability in IT The Conversation Continues 2026,talk:15,talk:45
@@ -874,7 +867,6 @@ event_id,duration1,duration2,duration3,duration4,duration5,duration6
 2027-07-16-Homebrew Con 2027,talk:60
 2027-07-22-Scenic City Summit 2027,talk:45,talk:90
 2027-08-02-Visual Studio Live! & Artificial Intelligence Live! 2027,talk:75
-2027-10-27-OffensiveCon27 - Tokyo,talk:60
 2026-10-15-X-Ops Conference Dubai,talk:420
 2026-11-19-X-Ops Conference Madrid,talk:420
 2026-11-21-DevFest Yaoundé 2026,talk:15
