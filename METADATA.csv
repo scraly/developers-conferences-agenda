@@ -21,7 +21,6 @@ event_id,attendees
 2026-06-18-KubeCon + CloudNativeCon India 2026,attendees:4000,recording:https://www.youtube.com/playlist?list=PLj6h78yzYM2PmaTdAzefPqjawTlop1lgG
 2026-07-29-KubeCon + CloudNativeCon Japan 2026,attendees:2000,recording:[All talks](https://www.youtube.com/playlist?list=PLH1zduub3WrE) | [Keynotes](https://www.youtube.com/playlist?list=PLOZCGaPFoeIM)
 2026-09-08-KubeCon + CloudNativeCon + OpenInfra Summit + PyTorch Conference China,attendees:1000,recording:[PyTorch Foundation playlist](https://www.youtube.com/playlist?list=PLM5uYJlqsLIw) | [CNCF playlist](https://www.youtube.com/playlist?list=PLGcxfZT6qI-w)
-2026-10-26-KubeCon + CloudNativeCon NA 2026,attendees:10000
 2026-07-08-WeAreDevelopers World Congress 2026 - Europe,attendees:15000,recording:[Session pages with recording links](https://www.wearedevelopers.com/events/world-congress-2026-europe/sessions) | [It's a Great Time to be a Builder](https://www.wearedevelopers.com/videos/100042-it-s-a-great-time-to-be-a-builder-leveraging-ai-for-good)
 2026-09-23-WeAreDevelopers World Congress 2026 - North America,attendees:10000,recording:[Official event archive](https://www.wearedevelopers.com/videos/world-congress-2026-north-america) | [Official YouTube playlist](https://www.youtube.com/playlist?list=PLa4765rkkpw0)
 2026-10-05-Devoxx Belgium,attendees:3000,recording:https://www.youtube.com/playlist?list=PLKlmOVksNGoE
@@ -102,13 +101,10 @@ event_id,attendees
 2026-10-28-Mozilla Festival 2026,attendees:2500
 2026-10-06-FrontKon 2026,attendees:900
 2026-11-03-Humanoid Robots Summit North America 2026,attendees:500
-2026-09-09-European Humanoid Robots Summit 2026,attendees:1000
 2027-04-07-Devoxx France 2027,attendees:4500
 2026-10-22-Cloud Native Days Poland 2026,attendees:200
 2026-11-27-DevFest Belgium,attendees:150
 2026-08-27-SoCraTes 2026,attendees:250
-2026-06-25-Agile Tour Toulouse 2026,attendees:350
-2026-05-19-Green Code Challenge 2026,attendees:120
 2026-06-09-France API 2026,attendees:600
 2026-07-22-DevRelCon New York 2026,attendees:300
 2026-10-29-BDX I/O 2026,attendees:1000,recording:[Edited talks](https://www.youtube.com/playlist?list=PLN03NIvP8Mp8) | [Grand Amphi — Jour 1](https://www.youtube.com/watch?v=S8sMNXbT60s) | [Grand Amphi — Jour 2](https://www.youtube.com/watch?v=jqrdU4sO490) | [Amphi A — Jour 1](https://www.youtube.com/watch?v=69G6-OL93Tk) | [Amphi A — Jour 2](https://www.youtube.com/watch?v=1PCQbp3elsk) | [Amphi B — Jour 1](https://www.youtube.com/watch?v=O4sTDTsV400) | [Amphi D — Jour 2](https://www.youtube.com/watch?v=FCSm9bVgO7U) | [Amphi E — Jour 1](https://www.youtube.com/watch?v=O-dtrVUj6OY)
@@ -147,7 +143,6 @@ event_id,attendees
 2027-04-25-STAREAST 2027,attendees:1000
 2027-06-06-AI Con USA 2027,attendees:600
 2026-11-16-API Conference Berlin 2026,attendees:500
-2026-10-28-SoJava 2026,attendees:150
 2027-04-27-PHP Tek,attendees:200
 2026-10-14-The Autonomous Production Ops Summit 2026 | NeuBird AI,attendees:200
 2026-08-27-Cost Alongside Quality: Proving the ROI of Your Coding Agents and AI Apps,attendees:200
@@ -163,10 +158,8 @@ event_id,attendees
 2026-11-13-GreHack,attendees:300,recording:https://www.youtube.com/watch?v=h4m3k9KZVTk
 2027-06-02-SSTIC,attendees:500
 2026-11-20-Odoo Hackathon #6,attendees:72
-2026-10-29-Hackfest,attendees:500
 2026-09-23-GoSec,attendees:500
 2026-09-19-Bsides Montreal,attendees:300
-2027-07-14-WeAreDevelopers World Congress 2027 - Europe,attendees:15000
 2026-10-27-A Case for Community: Open Source Events with GatherPress,attendees:100
 2026-10-09-Forum ouvert automne 2026 - Software Crafters Lyon,attendees:50
 2026-09-23-AI X QA Leadership Summit - Autumn 2026 Edition,attendees:5000
