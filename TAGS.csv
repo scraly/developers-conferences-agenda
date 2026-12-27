@@ -3489,10 +3489,8 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-11-13-Update Conference Prague 2026,tech:software,topic:development,language:english
 2026-11-20-Nerdearla México 2026,tech:python,topic:data,language:spanish
 2026-11-21-BoyaConf 2026,tech:software,topic:development,language:spanish
-2026-12-19-SciPy India,tech:python,topic:data,language:english
 2027-02-03-TechEx Global,tech:software,topic:development,language:english
 2027-04-05-dev/nexus,tech:java,topic:development,language:english
-2027-07-14-WeAreDevelopers World Congress 2027 - Europe,tech:software,topic:development,language:english
 2026-09-09-DevOps 2.0,tech:devops,topic:cloud,topic:automation,language:english
 2026-09-24-Edgecase 2026,tech:software-engineering,topic:architecture,topic:developer-tools,language:english
 2026-10-09-Forum ouvert automne 2026 - Software Crafters Lyon,tech:software-craft,topic:programming,topic:community,language:french
@@ -3519,7 +3517,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-10-31-Data and AI Community Day - Johannesburg 31 October 2026,language:english,tech:ai,topic:data-science,topic:cloud
 2026-11-09-Gerrit User Summit,language:english,tech:git,topic:version-control,topic:open-source
 2026-11-13-NZ Business Applications Summit 2026,language:english,tech:microsoft,topic:business-applications,topic:power-platform
-2026-12-10-IT-Tage,language:german,tech:it,topic:technology,topic:innovation
 2027-01-09-AI Conf Asia,language:english,tech:ai,topic:artificial-intelligence,topic:asia
 2027-03-02-Mountain Camp,language:english,tech:drupal,topic:cms,topic:web-development
 2027-03-12-JSWorld Conference,language:english,tech:javascript,topic:web-development,topic:frontend
@@ -3537,7 +3534,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-03-09-Voxxed Days Zurich,language:english,tech:java,topic:programming,topic:conference
 2027-08-10-Devopsdays Chicago,language:english,tech:devops,topic:cloud,topic:conference
 2026-10-03-WordCamp Rajasthan,language:english,tech:wordpress,topic:open-source,topic:web-development
-2026-10-20-PGconf.EU,language:english,tech:postgresql,topic:databases,topic:open-source
 2026-10-27-SEV0,language:english,tech:security,topic:cloud,topic:infrastructure
 2026-11-18-Community Over Code Sydney 2026,language:english,tech:apache,topic:open-source,topic:community
 2026-11-18-Community Over Code Sydney,language:english,tech:apache,topic:open-source,topic:community
@@ -3587,8 +3583,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-03-19-JSWorld Conference,language:english,tech:javascript,topic:web-development,topic:conferences
 2027-03-23-ParisTestconf,language:english,tech:testing,topic:quality-assurance,topic:software-testing
 2027-03-23-Devfest Strasbourg,language:french,tech:google,topic:developer-events,topic:tech-conferences
-2027-05-20-Devopsdays Nashville,language:english,tech:devops,topic:cloud,topic:automation
-2027-05-25-WeTest Athens,language:greek,tech:testing,topic:quality-assurance,topic:software-testing
 2027-05-26-WebExpo,language:czech,tech:web,topic:development,topic:conferences
 2027-09-25-Devopsdays Cairo,language:english,tech:devops,topic:cloud,topic:automation
 2026-10-14-FLOCK '26: The Autonomous Ops Summit,language:english,tech:cloud,topic:devops,topic:autonomous-systems
@@ -3621,7 +3615,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-03-16-Dutch PHP Conference,language:dutch,tech:php,topic:development,topic:conference
 2027-03-16-Dutch AI Conference,language:english,tech:ai,topic:data,topic:ml
 2027-03-20-Day of Data - Richmond 2027,language:english,tech:data,topic:analytics
-2027-04-12-HPSF Conference,language:english,tech:linux,topic:open-source
 2027-04-27-Linux Storage, Filesystem, MM & BPF Summit,language:english,tech:linux,topic:storage
 2027-04-30-MinuteCon,language:english,tech:devops,topic:cloud
 2027-05-10-Connect+ 2027,language:english,tech:hrtech,topic:business
@@ -3758,7 +3751,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-04-03-BSidesSF 2027,language:english,tech:security,topic:cybersecurity
 2027-04-05-BSidesOK 2027,language:english,tech:security,topic:cybersecurity
 2027-04-06-Apac Microsoft Fabric + Microsoft SQL Community Conference 2027,language:english,tech:microsoft-fabric,tech:sql,topic:data
-2027-04-07-BSides Prague,language:english,tech:security,topic:cybersecurity
 2027-04-08-Swiss Testing Day 2027,language:english,tech:testing,topic:quality-assurance
 2027-04-08-KEYCLOAK DevDay 2027,language:english,tech:keycloak,topic:identity,topic:open-source
 2027-04-08-AtlSecCon 2027,language:english,tech:security,topic:cybersecurity
@@ -3836,7 +3828,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-12-05-DevFest 2026 Cluj-Napoca,language:english
 2026-12-05-Oxford DevFest 2026,language:english
 2026-12-05-DevFest Asaba 2026,language:english
-2026-12-05-DevFest Yola 2026,language:english
 2026-12-05-DevFest Aba 2026,language:english
 2026-12-05-Devfest Gusau 2026,language:english
 2026-12-05-DevFest New Cairo '26,language:english
@@ -3860,7 +3851,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-12-19-DevFest Bursa 2026,language:english
 2026-12-19-DevFest Kigali 2026,language:english
 2026-12-26-GDG Aqaba,language:english
-2026-12-26-GDG Addis DevFest ’26,language:english
 2026-12-26-GDG Addis DevFest'26,language:english
 2026-12-31-Eventos Albacete 2026,language:spanish
 2027-01-23-DevFest London 2026,language:english
