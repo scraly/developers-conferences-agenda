@@ -32,7 +32,6 @@ event_id,attendees
 2026-10-01-WAX 2026,attendees:600,recording:https://youtube.com/playlist?list=PLL2NPnDVUzPI
 2026-11-04-DevCon 2026,attendees:2500
 2026-12-07-Open Source Summit Japan 2026,attendees:900
-2026-12-09-droidcon London,attendees:1000
 2026-06-16-droidcon USA,attendees:900,recording:https://www.youtube.com/playlist?list=PLdaRmR_VzSLU
 2026-06-17-VivaTech,attendees:180000,recording:https://www.youtube.com/playlist?list=PLFku28ckG18IpfNMelGpKxj_PacWgEd9l
 2026-06-18-Tech'Work,attendees:200
@@ -71,11 +70,9 @@ event_id,attendees
 2026-09-24-PlatformCon Paris,attendees:600,recording:[Opening keynote](https://www.youtube.com/watch?v=oz_pt8JlJiY)
 2026-03-13-Infra structure Basse,attendees:50
 2026-10-30-Cloud Nord 2026,attendees:350
-2026-12-09-DevOps REX,attendees:700
 2026-10-12-Dev With AI,attendees:400
 2026-12-10-KCD Provence,attendees:600
 2026-03-24-La Duck Conf,attendees:500,recording:https://www.youtube.com/playlist?list=PLXlbmbYadKH4bFiVhW9-VEG6pC7rOyBic
-2026-11-13-DevOpsDays Barcelona,attendees:200
 2026-11-19-DevFest Toulouse 2026,attendees:1200
 2026-10-26-Cloud Native Days Norway,attendees:500
 2026-05-12-AI SRE Summit 2026,attendees:2000,recording:https://www.youtube.com/playlist?list=PLKOn7Ks4S01kOZyTp7DyF-gcNmsWnZZR6
@@ -181,7 +178,6 @@ event_id,attendees
 2027-02-05-HalfStack Phoenix,attendees:160
 2026-10-08-How to turn agent traces and evals into EU AI Act evidence,attendees:1000
 2026-10-20-The Matrix Conference 2026,attendees:300,recording:[Official YouTube playlist](https://www.youtube.com/playlist?list=PLFDUAtPqCX98) | [CCC English archive](https://app.media.ccc.de/c/matrix-conf-2026/matrix-conf-2026-eng)
-2026-10-20-Matrix Conference 2026,attendees:300
 2027-03-23-Devfest Strasbourg,attendees:1000
 2026-11-17-LLMDay + Data TLV,attendees:200
 2027-05-05-Re:Build,attendees:705
@@ -190,7 +186,6 @@ event_id,attendees
 2026-12-12-DevFest George Town 2026,attendees:450
 2026-11-22-Reality Check - Delhi Edition,attendees:120
 2027-02-23-AlpOSS 2027,attendees:500
-2027-06-14-GopherCon Europe 2027,attendees:350
 2026-10-27-Mozilla Barcelona Meetup,attendees:40
 2027-03-01-BASTA! Spring 2027,attendees:500
 2027-05-10-JAX Mainz 2027,attendees:500
@@ -366,7 +361,6 @@ event_id,attendees
 2025-05-19-NDC Oslo 2025,recording:https://www.youtube.com/playlist?list=PL03Lrmd9CiGdP_Yjd953p22i96gPiVnGe
 2025-05-20-Codemotion Madrid 2025,recording:https://www.youtube.com/playlist?list=PLq2-o3pBTowdyZqZx6rendgxDXP4R36au
 2025-05-20-DevOpsDays Baltimore 2025,recording:https://www.youtube.com/playlist?list=PLXhg5bZDUB3UUCARaOloyg2ZPr5NwF90C
-2025-05-21-Spring I/O,recording:https://www.youtube.com/playlist?list=PLe6FX2SlkJdQ8jcbDZSFJWG7CPXMWi_yf
 2025-05-21-KotlinConf 2025,recording:https://www.youtube.com/playlist?list=PLlFc5cFwUnmz2P7lOnSLBBULWXGv-sJWz
 2025-05-21-DevDays Europe,recording:https://www.youtube.com/playlist?list=PLqYhGsQ9iSErhQwBdXoMbUIGJCCup4lb-
 2025-05-21-Spring I/O 2025,recording:https://www.youtube.com/playlist?list=PLe6FX2SlkJdQ8jcbDZSFJWG7CPXMWi_yf
@@ -595,7 +589,6 @@ event_id,attendees
 2025-11-02-AWS Community Day Hong Kong 2025,recording:https://www.youtube.com/playlist?list=PLiBz-ZUoqF2Yl5V8q-VfXoPxVgFrPpr2e
 2025-11-02-RustLab 2025,recording:[Day 2 (03/11/2025)](https://www.youtube.com/playlist?list=PLkgYzo_ZZ7KDaPiB8FPR4ng38KjtrhbrB) | [Day 3 (04/11/2025)](https://www.youtube.com/playlist?list=PLkgYzo_ZZ7KB6dT9hZLzZAUoyFrOKpsyd)
 2025-11-03-Ray Summit 2025,recording:https://www.youtube.com/playlist?list=PLzTswPQNepXllnU0C36WtkC0dqkAoDulh
-2025-11-03-JupyterCon 2025,recording:https://www.youtube.com/playlist?list=PL_1BH3ug7n1LbTQg67bUAK5qEBB3LVgbT
 2025-11-03-R/Pharma 2025,recording:https://www.youtube.com/playlist?list=PLMtxz1fUYA5DUAq-nZ9Aj36VFqNCK56T8
 2025-11-04-OpenSearchCon Korea,recording:https://www.youtube.com/playlist?list=PLzgr9zSpws16DPeI08ZXYQI2zz-EuJfyA
 2025-11-04-OpenSSF Community Day Korea,recording:https://www.youtube.com/playlist?list=PLVl2hFL_zAh-GO3eK46O57Vt_qGS2pJsB
@@ -655,7 +648,6 @@ event_id,attendees
 2025-11-18-NG Poland,recording:https://www.youtube.com/playlist?list=PLYJFRoKhU5SNl6quzy0w-nIq4nhIg5EX4
 2025-11-18-React Summit US,recording:https://www.youtube.com/playlist?list=PLNBNS7NRGKMFO_c5e2Nol5kF7lFHkege8
 2025-11-18-Open Source Monitoring Conference,recording:https://www.youtube.com/playlist?list=PLeoxx10paaAmDTVYvjmnLTZnXzLJTgyen
-2025-11-18-JSNation US,recording:https://www.youtube.com/playlist?list=PLfIM4SvaiIyydQ35AarALfHw1wILJx9_m
 2025-11-18-Big Data Conference Europe,recording:https://www.youtube.com/playlist?list=PLqYhGsQ9iSEq65Ya_lHw_pKfGGj9xU4bl
 2025-11-18-Microsoft Ignite 2025,recording:https://www.youtube.com/playlist?list=PLQXpv_NQsPIDXiR9PcpggZ34mzko_-12C
 2025-11-19-gRPConf India,recording:https://www.youtube.com/playlist?list=PLj6h78yzYM2OOnz42lQadTCSYTwWpixAI
@@ -733,7 +725,6 @@ event_id,attendees
 2026-02-28-SECCON Open Conference 14,recording:https://youtube.com/playlist?list=PL8EZB49XjAP6Hd_z9SG_hDOzY21CMPJVn
 2026-02-21-WordCamp Port Harcourt 2026,recording:https://www.youtube.com/playlist?list=PLfzVTVxw6LBeQ2toB7xIGXKH3t0e4qy-x
 2026-02-24-ProductCon London 2026,recording:https://youtu.be/Vst5miQ0xA4
-2026-02-24-The Linux Foundation Member Summit,recording:https://www.youtube.com/playlist?list=PLe0RSvsPP0OY
 2026-02-28-KubeFest 2026,recording:https://www.youtube.com/watch?v=7Wr18DneBa0
 2026-03-02-Laracon EU,recording:https://www.youtube.com/playlist?list=PLJ-dCbJnj3ls
 2026-03-02-NDC Security,recording:https://www.youtube.com/playlist?list=PL03Lrmd9CiGdciZ4thY_jinE4IbSzLCc8
@@ -759,8 +750,6 @@ event_id,attendees
 2026-03-12-SREday London 2026 Q1,recording:https://www.youtube.com/playlist?list=PLP913T0NeiOY
 2026-03-12-T3chfest,recording:https://www.youtube.com/playlist?list=PLqgZDFdwyB8bTJIx9j-oQbCgmWxptwP1y
 2026-03-12-Vuejs Amsterdam,recording:https://www.youtube.com/playlist?list=PLCxzy-hmQq9FXSiPXPy60R5D7QrrkjOra
-2026-03-14-Conf42 Site Reliability Engineering (SRE) 2026,recording:https://www.youtube.com/playlist?list=PLIuxSyKxlQrBHJy4EUSvaBe0-wtyjtbaa
-2026-03-16-AI Conference,recording:https://www.youtube.com/playlist?list=PLZHnYvH1qtOYKcOvqqLtmfpLntjXc4LqT
 2026-03-16-FOSS Backstage,recording:https://www.youtube.com/playlist?list=PLq-odUc2x7i_CkIlwiKrIKXLdmQgFxhCL
 2026-03-16-HPSF Conference,recording:https://www.youtube.com/playlist?list=PLRKq_yxxHw29oZTboj6fmdYhQMWHUaj4u
 2026-03-16-QCon London,recording:https://qconlondon.com/schedule/mar2026
@@ -823,7 +812,6 @@ event_id,attendees
 2026-04-13-VulnCon 2026,recording:https://www.youtube.com/playlist?list=PLCaCxpa_JH7g
 2026-04-14-Copilot Community Conference Europe 2026,recording:[All sessions](https://www.youtube.com/playlist?list=PLqltgxuKDmc07QlWmLC438Y-9hEi0dYQr) | [Agent Track](https://www.youtube.com/playlist?list=PLqltgxuKDmc11mfmPK5Yx_5oWqdrxRCiQ) | [User Track](https://www.youtube.com/playlist?list=PLqltgxuKDmc0pkSlFekW8eoXNqb0ZsiYo) | [Adoption Track](https://www.youtube.com/playlist?list=PLqltgxuKDmc0rYK4G0vFyTxUGjYEAwT28)
 2026-04-14-DevOpsDays Tokyo 2026,recording:https://www.youtube.com/playlist?list=PL-bvtmk0kdw466OP6-7lEyh2lDed1OI_V
-2026-04-14-SREday San Francisco 2026 Q2,recording:https://www.youtube.com/playlist?list=PLCtzHheAYuz4
 2026-04-15-AI in The New Era,recording:https://www.youtube.com/playlist?list=PLJrXFjVmJk9o
 2026-04-15-DjangoCon Europe 2026,recording:https://www.youtube.com/playlist?list=PLZV2vUxca48w
 2026-04-16-Nerdearla Chile,recording:https://www.youtube.com/playlist?list=PLTTdzfRyGY1uH8K-eDSIdds-qI5GzrjcU
@@ -872,8 +860,6 @@ event_id,attendees
 2026-04-18-Fork it! - Tunisia,recording:https://www.youtube.com/playlist?list=PLnfCgE11xujuLoDFmFnAei5wgH-Un-tWC
 2026-04-18-Global Azure Torino 2026,recording:https://www.youtube.com/playlist?list=PL9omBSNBNBtlWot3rYDBeqJUmVDeSQ9yo
 2026-04-18-KCD Guadalajara 2026,recording:https://www.youtube.com/playlist?list=PL_36tcNvEQeIZG650097wk-ToPOB-1G4F
-2026-04-19-Conf42 Cloud Native 2026,recording:https://www.youtube.com/playlist?list=PLIuxSyKxlQrAk91tnHP48BKjDFW9jzf1V
-2026-04-19-SREday Seattle 2026 Q2,recording:https://www.youtube.com/playlist?list=PL2CAJ_jforK5D2pFxAjp-H1U728dXI8Kb
 2026-04-20-Codemotion Madrid,recording:https://www.youtube.com/playlist?list=PLq2-o3pBTowe1wPOp0y5gGrHV8ZpH5Wj-
 2026-04-20-GrafanaCon,recording:https://www.youtube.com/playlist?list=PLDGkOdUX1UjoSfz1IRj5c0xetw8tl8iin
 2026-04-20-SUSECON 2026,recording:https://www.youtube.com/playlist?list=PL6sYHytyKN2-Rf8DXqB5eNE70BN3Bgy9W
@@ -906,7 +892,6 @@ event_id,attendees
 2026-05-05-GOSIM Paris 2026,recording:[Main event](https://www.youtube.com/playlist?list=PLx2fLm_Sb4FGHKLx9OpwQXefjHaS_Wpos) | [Individual guest presentations](https://www.youtube.com/playlist?list=PLx2fLm_Sb4FHwZqr1Ltbo8qSgjGoz3n5p) | [Open AGI Forum](https://www.youtube.com/playlist?list=PLx2fLm_Sb4FHUsiWLPY8V4qe_vH70Hz5k)
 2026-05-05-NDC Toronto,recording:https://www.youtube.com/playlist?list=PLIOV11cZAeQ8
 2026-05-05-Replay 2026 |Temporal,recording:[YouTube playlist](https://www.youtube.com/playlist?list=PLl9kRkvFJrlTF0MwNu94aMKws3EhIHR5v) | [Official video library](https://temporal.io/resources/on-demand/replay)
-2026-05-05-SREday Austin 2026 Q2,recording:https://www.youtube.com/playlist?list=PLLOT_X_KTyPE
 2026-05-06-DevOpsDays Zurich 2026,recording:https://www.youtube.com/playlist?list=PLLrth_HolxBcndX1XGDrXfB04-C0yhmCh
 2026-05-06-GraphQLConf,recording:https://www.youtube.com/playlist?list=PLu_TLSnl46RqumoahQfG7Yz2p8kAx4j-F
 2026-05-06-KyvernoCon Virtual,recording:https://www.youtube.com/playlist?list=PLj6h78yzYM2MZe94YU-C7zb2-RZ_YM-wH
@@ -925,7 +910,6 @@ event_id,attendees
 2026-05-14-AI Security Summit - London,recording:https://www.youtube.com/playlist?list=PLLIJ0iQnyVB8
 2026-05-14-IaCConf,recording:[All talks](https://www.youtube.com/playlist?list=PLocaoeyiLZlU_w5e_uxzWqWVlJPpAY_Hg) | [AI in IaC spotlight](https://www.youtube.com/playlist?list=PLocaoeyiLZlV-URZwKwI4aam119LR0KJZ)
 2026-05-14-JSHeroes,recording:https://www.youtube.com/playlist?list=PLB9NqTp0uKrR4o4yUvMJPSAf2Qfo8ZgmH
-2026-05-14-SREday Munich 2026 Q2,recording:https://www.youtube.com/playlist?list=PLO8YIHpZfDac
 2026-05-15-Devopsdays TASHKENT,recording:https://www.youtube.com/playlist?list=PLfxac9SJZ5QZfUnEkLscL6PbL3vs7HsgT
 2026-05-15-Evento Internacional de datos Valencia 2026,recording:https://www.youtube.com/playlist?list=PLkb8P70owGbjMgJgzRTlJZW8U0Nez6Whw
 2026-05-18-Embedded Lixnux Conference North America,recording:[All sessions](https://www.youtube.com/playlist?list=PLbzoR-pLrL6p2URzlq8xlNtBhPspd2xpi) | [Keynotes](https://www.youtube.com/playlist?list=PLbzoR-pLrL6rPXcrTJb--zHJAdYr4tHq5)
@@ -968,11 +952,9 @@ event_id,attendees
 2026-06-01-Snowflake Summit 2026,recording:https://www.youtube.com/playlist?list=PL4IM5KTx_T7gNwtams0rYZ-McLFy0dbIH
 2026-06-01-DevTalks Romania 2026,recording:https://www.youtube.com/playlist?list=PLWkNEdWu-Ug8
 2026-06-01-Neos Conference 2026,recording:https://www.youtube.com/playlist?list=PLmMUGpq3yu-gir0jz_xqHbzNCXzjMj0rU
-2026-06-01-SREday NYC 2026 Q2,recording:https://youtu.be/Y0M-ZmEj2Xs
 2026-06-01-fwd:cloudsec North America 2026,recording:https://www.youtube.com/playlist?list=PLCPCP1pNWD7O2zbp9sao2mNInjpvHWsnR
 2026-06-02-Craft Conference 2026,recording:[Márton Szabó](https://www.youtube.com/watch?v=wvWz_uqp9S0) | [Neal Ford](https://www.youtube.com/watch?v=zlWw5SlTO8c) | [Michael Feathers](https://www.youtube.com/watch?v=Mcsb4_7U-LY) | [Kent Beck](https://www.youtube.com/watch?v=amQnub3sHIQ) | [Cat Swetel](https://www.youtube.com/watch?v=NLbT-DkW5_U) | [Adam Tornhill](https://www.youtube.com/watch?v=rT_o59v4m00) | [Gergely Orosz](https://www.youtube.com/watch?v=kKNKqut7t1Q) | [Joseph Pelrine](https://www.youtube.com/watch?v=3zrrE374l1M)
 2026-06-03-jPrime,recording:https://www.youtube.com/playlist?list=PLcqA4DRMgIYuzJKDipPl9KzOVv_Z0MCRW
-2026-06-02-AI Native DevCon London 2026,recording:https://youtube.com/watch?v=b9izY52Yzkk
 2026-06-03-DevTalks,recording:https://www.youtube.com/playlist?list=PLTkKWAKC66E8
 2026-06-04-Conf42 Database DevOps 2026,recording:https://www.youtube.com/playlist?list=PLIuxSyKxlQrCwmGmMnd2P7QS42DFYdMUU
 2026-06-04-WordCamp Europe 2026,recording:https://www.youtube.com/playlist?list=PL1pJFUVKQ7ET_os7azDwYFsUDoc0Y9plA
@@ -1132,7 +1114,6 @@ event_id,attendees
 2026-10-14-Virtual EnvoyCon 10 Year Anniversary Edition,recording:https://www.youtube.com/playlist?list=PLUynla4qtA9w
 2026-10-14-NIC 2026,recording:https://www.youtube.com/playlist?list=PL5U4HI1vS6ocrY0ks5VN8G0HZei_zfhyr
 2026-10-15-AWS Community Day Australia 2026,recording:https://www.youtube.com/playlist?list=PLHt9prFuepCo
-2026-10-15-Conf42 DevSecOps 2026,recording:https://www.youtube.com/playlist?list=PLIuxSyKxlQrBJIQwI28zPTt68a4GzhOc9
 2026-10-15-KubeVirt Summit Virtual,recording:https://www.youtube.com/playlist?list=PLV0EVNI8RJRI
 2026-10-15-TalosCon,recording:https://www.youtube.com/playlist?list=PLakh3rfRgpeU
 2026-10-16-Open Source AI Week,recording:https://www.youtube.com/playlist?list=PLI-CQ5Wx4QmQ
@@ -1172,7 +1153,6 @@ event_id,attendees
 2026-11-10-Porto Tech Hub Conference 2026,recording:https://www.youtube.com/playlist?list=PLBukrQJj-BUc
 2026-11-12-Nordic APIs Summit 2026,recording:https://www.youtube.com/playlist?list=PLCPtVszuNWsw
 2026-11-18-Nerdearla Mexico,recording:https://www.youtube.com/playlist?list=PLJACC8Jd7ToE
-2026-11-18-Nerdearla México 2026,recording:https://www.youtube.com/playlist?list=PLJACC8Jd7ToE
 2023-10-08-AI Engineer Summit,recording:[Talks](https://www.youtube.com/playlist?list=PLcfpQ4tk2k0VfsL23518EQF5lkA2QIIsJ) | [Remote talks](https://www.youtube.com/playlist?list=PLcfpQ4tk2k0UkITX5LuOtcrSYwiqfQNin) | [Workshops](https://www.youtube.com/playlist?list=PLcfpQ4tk2k0U3Nr2KKWJsVnjF5S9bTXY-)
 2025-09-23-AI Engineer Paris,recording:[Day 1 opening keynotes](https://www.youtube.com/watch?v=d6dp_dwgpYQ) | [Day 2](https://www.youtube.com/watch?v=wyUdpmj9-64)
 2026-11-10-AI Engineer CODE Summit SF 2026,recording:[Complete playlist](https://www.youtube.com/playlist?list=PLZUQJ1aon-40) | [Online talks](https://www.youtube.com/playlist?list=PLbhiZl98JSQI) | [Day 1 livestream](https://www.youtube.com/watch?v=ZZ19zhYnDKY) | [Day 2 livestream](https://www.youtube.com/watch?v=y9JtCCZP2MQ)
