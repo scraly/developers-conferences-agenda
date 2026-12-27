@@ -155,7 +155,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2025-03-20-BSides Regina 2025,topic:security,language:english
 2025-03-20-move(data) 2025,topic:data,language:english
 2025-03-20-Agile Niort,topic:agile,language:french
-"2025-03-21-Frontrunners Mar 21, 2025",topic:web-development,language:english
 2025-03-21-Open Source Day,topic:open-source,language:italian
 2025-03-21-HackConRD 2025,topic:security,language:spanish
 2025-03-21-PHPerKaigi 2025,tech:php,language:japanese
@@ -372,7 +371,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2025-05-20-Expo:QA,topic:testing,language:english,language:spanish
 2025-05-20-Oracle Dev Days,tech:oracle,language:english,language:french
 2025-05-20-Upper Bound AI Conference,topic:ai,language:english
-2025-05-21-Spring I/O,tech:java,tech:spring,language:english
 2025-05-21-KotlinConf 2025,tech:kotlin,language:english
 2025-05-21-DevDays Europe,topic:web-development,language:english
 2025-05-21-GITEX EUROPE,topic:tech-industry,language:english
@@ -408,7 +406,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2025-05-28-PyCon Italia,tech:python,language:english,language:italian
 2025-05-29-Open Source North,topic:open-source,language:english
 2025-05-29-Microsoft Community Days 2025,tech:microsoft,tech:azure,language:spanish,language:english
-2025-05-29-OWASP Global AppSec EU 2025 - CFP,topic:security,language:english
 2025-05-29-JSHeroes 2025,tech:javascript,language:english
 2025-05-29-FlutterNinjas Tokyo 2025,tech:flutter,topic:mobile,language:english,language:japanese
 2025-05-30-AWS Community Day Malta 2025,tech:aws,topic:cloud,language:english
@@ -603,7 +600,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2025-08-12-MozCon,topic:web-development,language:english
 2025-08-13-PyCon Somalia 2025,tech:python,language:english
 2025-08-13-GopherCon UK,tech:go,language:english
-2025-08-13-DevOpsDays KC 2025,topic:devops,language:english
 2025-08-13-Kansas City Developer Conference KCDC 2025,topic:web-development,language:english
 2025-08-14-Open Source Festival (OSCAFEST) 2025,topic:open-source,language:english
 2025-08-15-AWS Community Day Australia 2025,tech:aws,language:english
@@ -642,7 +638,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2025-09-03-CloudX 2025,topic:cloud,language:english
 2025-09-03-DataWeek 2025,topic:data,language:english
 2025-09-04-Conf42.com Platform Engineering 2025,topic:devops,language:english
-2025-09-04-OWASP New Zealand Day,topic:security,language:english
 2025-09-05-AWS Community Day Adria 2025,tech:aws,language:english
 2025-09-05-DevOpsDays Santiago 2025,topic:devops,language:spanish
 2025-09-05-JUG Summer Camp 2025,tech:java,language:french
@@ -695,7 +690,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2025-09-18-API Platform Conference,tech:api,language:french
 2025-09-18-EuRuKo 2025,tech:ruby,language:english
 2025-09-19-Fyne Conf 2025,tech:go,language:english
-2025-09-19-AI4DEVS Amsterdam,topic:ai,language:english
 2025-09-19-Nordic Summit 2025,topic:technology,language:english
 2025-09-19-Confitura 2025,topic:technology,language:polish
 2025-09-19-IndiaFOSS 2025,topic:open-source,language:english
@@ -811,7 +805,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2025-10-16-Momentum 2025,topic:web-development,language:english
 2025-10-16-Power 365 - 2025,tech:microsoft,language:french
 2025-10-16-Prompt Engineering Conference 2025,topic:ai,language:english
-2025-10-16-AWS Community Day CEE,tech:aws,language:english
 2025-10-16-DevFest Nantes,tech:google,language:french
 2025-10-17-Sylius Con 2025,tech:php,language:english
 2025-10-17-ScalaIO 2025,tech:scala,language:french
@@ -957,12 +950,10 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2025-11-15-DevFest @ Bletchley Park 2025,tech:google,topic:web-development,language:english
 2025-11-15-DevFest Vienna 2025,tech:google,topic:web-development,language:german
 2025-11-15-Capitole du Libre,topic:open-source,language:french
-2025-11-15-Pycon Ireland 2025,tech:python,language:english
 2025-11-17-Wey Wey Web 2025,topic:web-development,language:spanish
 2025-11-17-AI by the Bay,topic:ai,language:english
 2025-11-17-QCon San Francisco,topic:software-development,language:english
 2025-11-18-Mid West Tech Conference,topic:technology,language:english
-2025-11-18-JSNation US,tech:javascript,language:english
 2025-11-19-gRPConf India,tech:grpc,language:english
 2025-11-19-OWASP AppSec Training Days Uruguay 2025,topic:security,language:spanish
 2025-11-19-SREday Paris 2025 Q4,topic:devops,language:french
@@ -1040,7 +1031,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2025-10-21-Python Brasil 2025,tech:python,topic:data,language:portuguese
 2025-10-30-PyCon Sweden,tech:python,language:swedish
 2025-11-01-PyCon Malaysia 2025,tech:python,language:english
-2025-11-03-JupyterCon 2025,tech:jupyter,topic:data-science,language:english
 2025-11-05-PyData Tel Aviv 2025,tech:python,topic:data,language:hebrew
 2025-11-15-PyCon Ireland 2025,tech:python,language:english
 2025-11-18-React Summit,tech:react,topic:frontend,language:english
@@ -3589,7 +3579,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-11-28-BSides Newcastle 2026,language:english,tech:cybersecurity,topic:security,topic:networking
 2026-12-05-GDG Ahmedabad DevFest 2026,language:english,tech:android,topic:mobile,topic:web
 2026-12-11-Christmas Power Data Platform 2026,language:english,tech:cloud,topic:database,topic:platform
-2026-10-20-Matrix Conference 2026,topic:open-source,topic:sovereignty,tech:opensource,tech:privacy,topic:messaging,tech:open-networking
 2026-11-17-LLMDay + Data TLV,topic:data,topic:ai,topic:llm,topic:agentic-ai,topic:data-management
 2026-11-06-Dev Days Students | Madrid,language:english,tech:python,topic:data,topic:open-source
 2026-12-19-Power Platform Days Barcelona 2026,language:english,tech:microsoft,topic:cloud,topic:automation
@@ -3598,7 +3587,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-03-19-JSWorld Conference,language:english,tech:javascript,topic:web-development,topic:conferences
 2027-03-23-ParisTestconf,language:english,tech:testing,topic:quality-assurance,topic:software-testing
 2027-03-23-Devfest Strasbourg,language:french,tech:google,topic:developer-events,topic:tech-conferences
-2027-04-15-React Summit Asia,language:english,tech:react,topic:frontend,topic:web-development
 2027-05-20-Devopsdays Nashville,language:english,tech:devops,topic:cloud,topic:automation
 2027-05-25-WeTest Athens,language:greek,tech:testing,topic:quality-assurance,topic:software-testing
 2027-05-26-WebExpo,language:czech,tech:web,topic:development,topic:conferences
@@ -3614,7 +3602,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-01-21-JChampions Conference,language:english,tech:software,topic:development,topic:online
 2027-01-23-.NET Saturday 2027 Pordenone,language:italian,topic:development,topic:workshop
 2027-02-01-CfgMgmtCamp 2027 Ghent,language:english,tech:devops,topic:automation,topic:community
-2027-02-18-Open Source Forum,language:english,tech:open-source,topic:security,topic:forum
 2027-02-19-Global Power Platform Bootcamp Barcelona 2027,language:spanish,tech:cloud,topic:platform,topic:development
 2027-02-22-The Linux Foundation Member Summit,language:english,tech:linux,topic:open-source,topic:summit
 2027-03-15-Agentics Day: MCP + Agents Europe,language:spanish,tech:cloud,topic:agents,topic:devops
@@ -3788,7 +3775,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-04-27-DevOpsDays Raleigh 2027,language:english,tech:ci-cd,topic:devops,topic:cloud
 2027-04-27-GrafanaCON 2027,language:english,tech:grafana,topic:observability,topic:monitoring,topic:open-source
 2027-04-28-PyCon Lithuania 2027,language:english,tech:python,topic:programming
-2027-04-30-Mobile Makers,language:english,tech:mobile,topic:mobile-development
 2027-05-10-SQLDay 2027,language:english,tech:sql,topic:database
 2027-05-13-DataGrillen 2027,language:german,tech:sql,topic:data,topic:analytics
 2027-05-18-Experts Live UK 2027,language:english,tech:microsoft-365,topic:business
@@ -3799,7 +3785,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-06-01-OSSFE 2027,language:english,tech:javascript,topic:frontend,topic:open-source
 2027-06-10-AI in Production,language:english,tech:ai,topic:mlops,topic:production
 2027-06-11-PG DATA 2027,language:english,tech:postgresql,topic:database,topic:data
-2027-06-14-GopherCon Europe 2027,language:english,tech:go,topic:programming
 2027-06-14-Cloud Native Summit 2027,language:english,tech:kubernetes,topic:cloud-native,topic:cloud
 2027-06-21-VibeKode Munich,language:english,tech:ai,topic:ai-coding
 2027-07-02-Normandie.ai 2026,language:french,tech:ai,topic:artificial-intelligence
@@ -3832,7 +3817,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-11-21-DevFest Armenia 2026,language:english
 2026-11-21-DevFest Johannesburg 2026,language:english
 2026-11-21-DevFest Girona 2026,language:spanish
-2026-11-21-DevFest Lokoja 2026,language:english
 2026-11-21-DevFest Stuttgart 2026,language:english
 2026-11-21-DevFest Jaén 2026,language:spanish
 2026-11-21-DevFest Umuahia 2026,language:english
@@ -3853,12 +3837,10 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-12-05-Oxford DevFest 2026,language:english
 2026-12-05-DevFest Asaba 2026,language:english
 2026-12-05-DevFest Yola 2026,language:english
-2026-12-05-DevFest Enugu 2026,language:english
 2026-12-05-DevFest Aba 2026,language:english
 2026-12-05-Devfest Gusau 2026,language:english
 2026-12-05-DevFest New Cairo '26,language:english
 2026-12-05-DevFest @ Bletchley Park 2026,language:english
-2026-12-05-DevFest Aix 2026,language:french
 2026-12-07-DevFest AIngular TLV,language:english
 2026-12-08-DevFest Kırklareli'26,language:english
 2026-12-12-DevFest Thessaloniki 2026,language:english
@@ -3868,17 +3850,13 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-12-12-DEVFEST SOWETO 2026,language:english
 2026-12-12-DevFest Benin 2026,language:english
 2026-12-12-Alexandria DevFest 2026 Kickoff,language:english
-2026-12-12-DevFest 2026 Ahlen,language:english
-2026-12-12-Devfest 2026,language:english
 2026-12-12-DevFest'26 Elazığ,language:english
-2026-12-12-DevFest,language:english
 2026-12-12-DevFest Lomé 2026,language:english
 2026-12-12-DevFest Meetup Ikot Ekpene 2026,language:english
 2026-12-12-DevFest Assiut 2026,language:english
 2026-12-18-Devfest Lleida 2026, Intel.ligència Artesanal, 13a edición,language:spanish
 2026-12-19-Kickstart DevFest 2026,language:english
 2026-12-19-DevFest Istanbul 2026,language:english
-2026-12-19-DevFest Libreville 2026,language:english
 2026-12-19-DevFest Bursa 2026,language:english
 2026-12-19-DevFest Kigali 2026,language:english
 2026-12-26-GDG Aqaba,language:english
@@ -3904,7 +3882,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-04-13-Transform Together 2027,language:german,topic:digital-transformation,topic:community,topic:innovation
 2027-04-13-Open Community Experience,language:english,topic:open-source,topic:community
 2027-04-17-Java Day Istanbul,language:english,tech:java,topic:java
-2027-04-21-CityAI 2027,language:english,tech:javascript,topic:artificial-intelligence,topic:web
 2027-04-23-LinuxFest Northwest 2027,language:english,tech:linux,topic:open-source,topic:community
 2027-04-26-TokioConf 2027,language:english,tech:rust,topic:asynchronous,topic:concurrency
 2027-04-28-Spring I/O,language:english,tech:spring,tech:java,topic:java
@@ -3922,7 +3899,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-06-14-ILA Women and Leadership Conference 2027,language:english,topic:leadership,topic:women,topic:networking
 2027-06-19-eduWeb Summit 2027,language:english,tech:web,topic:education
 2027-10-04-Devoxx Belgium,language:english,tech:java,topic:java
-2026-10-28-DevFest is coming to Wales,language:english,tech:google,topic:devfest,topic:developers,topic:community
 2026-10-29-Hackfest - Level UP,language:english,tech:web,topic:hackathon,topic:developers,topic:community
 2026-10-31-DevFest Trabzon 2026,language:turkish,tech:google,topic:devfest,topic:developers,topic:community
 2026-10-31-DevFest Baku 2026,language:azerbaijani,tech:google,topic:devfest,topic:developers,topic:community
@@ -3933,13 +3909,11 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-10-31-GDG Arusha DevFest 2026,language:english,tech:google,tech:ai,topic:devfest,topic:security,topic:developers
 2026-10-31-DevFest Kaduna City '26,language:english,tech:google,topic:devfest,topic:developers,topic:community
 2026-10-31-DevFest Ebonyi 2026,language:english,tech:google,topic:devfest,topic:developers,topic:community
-2026-10-31-DevFest Trabzon,language:turkish,tech:google,topic:devfest,topic:developers,topic:community
 2026-11-05-DevFest Red Sea,language:arabic,tech:google,topic:devfest,topic:beginners,topic:developers
 2026-11-06-DevFest Ilorin 2026,language:english,tech:google,topic:devfest,topic:developers,topic:community
 2026-11-07-DevFest Nuremberg 2026,language:german,tech:google,topic:devfest,topic:developers,topic:community
 2026-11-07-DevFest Lagos, Portugal 2026,language:portuguese,tech:google,topic:devfest,topic:developers,topic:community
 2026-11-07-DevFest Dutse '26,language:english,tech:google,topic:devfest,topic:developers,topic:community
-2026-11-07-DevFest 2026 Malta,language:english,tech:google,topic:devfest,topic:developers,topic:community
 2026-11-07-DevFest GDG Abomey-Calavi 2026,language:french,tech:google,topic:devfest,topic:developers,topic:community
 2026-11-07-DevFest 2026 by GDG Abu Dhabi,language:english,tech:google,topic:devfest,topic:developers,topic:community
 2026-11-07-DevFest Makurdi 2026,language:english,tech:google,topic:devfest,topic:developers,topic:community
@@ -3982,10 +3956,8 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-11-13-DevFest Almaty 2026,language:english
 2026-11-13-Google DevFest 2026 Wroclaw,language:english
 2026-11-14-Devfest UB 2026,language:english
-2026-11-14-DevFest Nairobi 2026,language:english
 2026-11-14-DevFest  Évora-Alentejo 2026,language:english
 2026-11-14-DevFest Tamale 2026,language:english
-2026-11-14-DevFest 2026,language:english
 2026-11-15-DevFest Catania 2026,language:english
 2026-11-15-Devfest'26 Gaziantep,language:english
 2026-11-17-DevFest'26,language:english
@@ -4052,7 +4024,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-12-26-Alexandria DevFest 2026,language:arabic,tech:google,topic:developer,topic:conference
 2027-01-29-FOSSapalooza,language:english,tech:linux,topic:open-source,topic:conference
 2027-02-22-Code Remix Summit,language:english,tech:ai,topic:developer,topic:summit
-2027-03-05-Winterkongress,language:german,topic:technology,topic:conference
 2027-03-15-NeoCloudCon Europe,language:english,tech:cloud,tech:kubernetes,topic:cloud-native
 2027-03-18-RubyConf AU 2027,language:english,tech:ruby,topic:developer,topic:conference
 2027-04-01-SunSecCon,language:english,tech:security,topic:security,topic:conference
@@ -4082,7 +4053,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-04-20-PyCon DE 2027,language:german,tech:python,topic:python
 2027-05-02-Write the Docs Portland 2027,language:english,topic:documentation,topic:open-source
 2027-05-13-Open Data Hub Day 2027,language:english,topic:data,topic:open-data,topic:open-source
-2027-05-21-OffensiveCon27,language:german,tech:security,topic:security,topic:offensive-security
 2027-05-25-OW2con'27,language:french,topic:open-source,topic:software
 2026-11-23-GDG Palermo - Last commit of the year 2026,language:italian,tech:google,topic:developers,topic:community
 2026-11-28-AWS Student Community Day 2026,language:portuguese,tech:aws,topic:cloud,topic:students,topic:community
@@ -4108,7 +4078,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2027-04-19-Arc of AI 2027,language:english,topic:ai,topic:machine-learning,topic:developers
 2027-04-22-Women in Tech Conference 2027,language:spanish,topic:women-in-tech,topic:community
 2027-04-22-ElixirConf EU 2027,language:english,tech:elixir,topic:programming,topic:community
-2027-06-16-AGNTSummit Sydney,language:english,topic:ai,topic:agents,topic:open-source
 2027-11-01-AGNTSummit New York City,language:english,topic:ai,topic:agents,topic:open-source
 2026-11-20-DevTalks 2026: Where AI Takes Us Next,topic:agentic-ai,topic:architecture,topic:infrastructure,topic:ai,topic:ai-coding,topic:agent-based-ai
 2026-11-21-WordCamp Bengaluru 2026,language:english,tech:wordpress,topic:web,topic:cms
@@ -4119,7 +4088,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-12-10-.NET Conf 2026,language:english,tech:dotnet,topic:programming
 2026-12-15-Global AI Nights Sofia 2026,language:english,tech:ai,topic:ai
 2026-12-18-.NET Conf 2026,language:italian,tech:dotnet,topic:programming
-2027-01-28-FOSSapalooza 2027,language:english,tech:linux,topic:open-source,topic:community
 2027-02-19-Global Power Platform & Agent Bootcamp Polish Edition Online 2027,language:polish,tech:powerplatform,topic:ai,topic:low-code
 2027-02-19-Experience Global Power Platform & Agent Bootcamp 2027,language:english,tech:powerplatform,topic:ai,topic:low-code
 2027-02-20-Global Power Platform & Agent Bootcamp 2027,language:english,tech:powerplatform,topic:ai,topic:low-code
@@ -4178,7 +4146,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-12-17-Dev Fest Essen,language:german,tech:android,topic:ai,topic:cloud
 2026-12-18-DevFest Menorca 2026,language:spanish,tech:android,topic:ai,topic:cloud
 2026-12-26-DevFest Sana'a 2026,language:arabic,tech:android,topic:ai,topic:cloud
-2027-10-27-OffensiveCon27 - Tokyo,language:english,topic:security,topic:offensive-security,topic:ctf
 2026-11-23-BeNeLux Power 2026,language:english,tech:power-bi,topic:business-intelligence
 2026-12-02-Oh My Hack,language:english,tech:security,topic:cybersecurity
 2026-12-12-DevFest in the Cloud,language:english,tech:cloud,topic:developers
@@ -4266,7 +4233,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-12-11-DevFest Machala 2026,language:spanish,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
 2026-12-11-GDG DevFest Toronto 2026,language:english,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
 2026-12-12-DevFest Edirne,language:turkish,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
-2026-12-12-GHI-Con 2026,language:english,topic:developer,topic:conference
 2026-12-12-DevFest Libreville 2026,language:french,tech:android,tech:cloud,tech:ai,topic:security,topic:developer
 2026-12-19-Devfest 2026,language:english,tech:android,tech:cloud,tech:ai,topic:security,topic:developer
 2026-12-19-DevFest Makassar 2026,language:indonesian,tech:android,tech:cloud,tech:ai,topic:developer,topic:conference
