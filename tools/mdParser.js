@@ -15,6 +15,47 @@ const MONTHS_SHORTNAMES = MONTHS_NAMES.map((m) => m.slice(0, 3));
 
 const getTimeStamp = (year,month,day) => new Date(Date.UTC(year,month,day,0,0,0)).getTime()
 
+// Splits a CSV row at its commas. A comma inside "..." does not split, and ""
+// inside quotes is a quote. Quotes only count at the start of a field or right
+// after its key (recording:"..."), so a quote inside a name stays as it is.
+const splitRow = (line) => {
+  const parts = [''];
+  let quoted = false;
+
+  for (let i = 0; i < line.length; i++) {
+    const char = line[i];
+    const last = parts.length - 1;
+
+    if (quoted && char === '"' && line[i + 1] === '"') {
+      parts[last] += '"';
+      i++;
+    } else if (quoted && char === '"') {
+      quoted = false;
+    } else if (char === '"' && /^(?:\w+:)?$/.test(parts[last])) {
+      quoted = true;
+    } else if (char === ',' && !quoted) {
+      parts.push('');
+    } else {
+      parts[last] += char;
+    }
+  }
+
+  if (quoted) console.warn(`Quote is never closed: ${line}`);
+  return parts;
+};
+
+// Event ids may contain commas without being quoted (e.g.
+// "2025-06-27-The Perl & Raku Conference in Greenville, SC 2025"), so the id
+// ends where the first "key:" field starts.
+const splitEventRow = (line, keys) => {
+  const field = new RegExp(`^\\s*(?:${keys.join('|')}):`);
+  const parts = splitRow(line);
+  const firstField = parts.findIndex((part) => field.test(part));
+  const end = firstField === -1 ? parts.length : firstField;
+
+  return { eventId: parts.slice(0, end).join(','), fields: parts.slice(end) };
+};
+
 const parseTags = () => {
   try {
     const tagsContent = fs.readFileSync(TAGS_INPUT, 'utf8');
@@ -25,9 +66,8 @@ const parseTags = () => {
       const line = lines[i].trim();
       if (!line) continue;
       
-      const [eventId, ...tagsParts] = line.split(',');
-      const tagsString = tagsParts.join(',');
-      const tags = tagsString.split(',')
+      const { eventId, fields } = splitEventRow(line, ['tech', 'topic', 'language']);
+      const tags = fields
         .map(tag => tag.trim())
         .filter(tag => tag !== '' && tag.includes(':'))
         .map(tag => {
@@ -44,11 +84,6 @@ const parseTags = () => {
   }
 }
 
-// Event ids may contain commas (e.g.
-// "2025-06-27-The Perl & Raku Conference in Greenville, SC 2025"), so split
-// metadata lines at the field boundaries instead of at every comma.
-const METADATA_FIELD_SEPARATOR = /,(?=(?:attendees|recording):)/;
-
 // A recording value holds one or more entries separated by "|".
 // Each entry is "[label](url)" or a bare url.
 const parseRecordings = (value) => {
@@ -60,7 +95,7 @@ const parseRecordings = (value) => {
     const link = text.match(/^\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)$/);
     if (link) {
       entries.push({ label: link[1].trim(), url: link[2].trim() });
-    } else if (/^https?:\/\/[^,\s|]+$/.test(text)) {
+    } else if (/^https?:\/\/[^\s|]+$/.test(text)) {
       entries.push({ label: '', url: text });
     }
   }
@@ -69,15 +104,15 @@ const parseRecordings = (value) => {
 };
 
 const splitMetadataLine = (line) => {
-  const separatorIndex = line.search(METADATA_FIELD_SEPARATOR);
-  if (separatorIndex === -1) {
-    return { eventId: line.trim(), fields: [] };
+  const { eventId, fields: parts } = splitEventRow(line, ['attendees', 'recording']);
+  const fields = [];
+  for (const part of parts) {
+    // An unquoted label may contain commas too, so join what they split.
+    if (/^\s*(?:attendees|recording):/.test(part)) fields.push(part);
+    else fields[fields.length - 1] += `,${part}`;
   }
 
-  return {
-    eventId: line.slice(0, separatorIndex).trim(),
-    fields: line.slice(separatorIndex + 1).split(METADATA_FIELD_SEPARATOR),
-  };
+  return { eventId: eventId.trim(), fields };
 };
 
 const parseMetadata = () => {
@@ -277,12 +312,11 @@ const parseCfpDurations = () => {
     const durationsMap = new Map();
 
     for (const line of lines) {
-      const match = line.trim().match(/^(.*?),(?=(?:talk|workshop):)/);
-      if (!match) continue;
-      const durations = line.slice(match[0].length).split(',')
+      const { eventId, fields } = splitEventRow(line, ['talk', 'workshop']);
+      const durations = fields
         .map(duration => duration.trim())
         .filter(duration => /^(talk|workshop):(?:\d+|half-day|full-day)$/.test(duration));
-      if (durations.length > 0) durationsMap.set(match[1], durations);
+      if (durations.length > 0) durationsMap.set(eventId, durations);
     }
 
     return durationsMap;
@@ -391,6 +425,13 @@ if (require.main === module) {
     };
   });
 
+  // A row that matches no event is ignored, so say which ones.
+  const eventIds = new Set(allConfs.map(generateEventId));
+  [['TAGS.csv', tagsMap], ['METADATA.csv', metadataMap], ['CFP.csv', cfpDurationsMap]].forEach(([file, rows]) => {
+    const unknown = [...rows.keys()].filter((eventId) => !eventIds.has(eventId));
+    if (unknown.length > 0) console.warn(`${file}: ${unknown.length} rows match no event\n${unknown.join('\n')}`);
+  });
+
   try {
     fs.writeFileSync(MAIN_OUTPUT, JSON.stringify(allConfs));
   } catch (error) {
@@ -413,4 +454,4 @@ if (require.main === module) {
   fs.writeFileSync(CFP_OUTPUT, JSON.stringify(allCFPs));
 }
 
-module.exports = { getTimeSpan, parseRecordings, splitMetadataLine };
+module.exports = { getTimeSpan, parseRecordings, splitEventRow, splitMetadataLine };
