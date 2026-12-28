@@ -43,6 +43,10 @@ export const getMonthNames = () => [
 export const getMonthName = (month) => getMonthNames()[month]
 export const getMonthNameShort = (month) => getMonthName(month).slice(0, 3)
 
+// Get the month name for a month number from the URL ('1' to '12'), or null if it is not valid
+export const getMonthNameFromParam = (param) =>
+  /^([1-9]|1[0-2])$/.test(param) ? getMonthName(Number(param) - 1) : null
+
 // Get translated month name using translation function
 export const getTranslatedMonthName = (monthIndex, t) => {
   if (!Number.isInteger(monthIndex) || monthIndex < 0 || monthIndex > 11) {

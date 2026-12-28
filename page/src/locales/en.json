@@ -273,6 +273,7 @@
     "cfpDeadlines": "CFP Deadlines:",
     "monthEvents": "{month} Events:",
     "monthCfpDeadlines": "{month} CFP Deadlines:",
+    "goToMonth": "Go to month",
     "jan": "Jan",
     "feb": "Feb",
     "mar": "Mar",

@@ -270,6 +270,7 @@
     "cfpDeadlines": "Dates limites CFP :",
     "monthEvents": "Événements de {month} :",
     "monthCfpDeadlines": "Dates limites CFP de {month} :",
+    "goToMonth": "Aller au mois",
     "jan": "Jan",
     "feb": "Fév",
     "mar": "Mar",
