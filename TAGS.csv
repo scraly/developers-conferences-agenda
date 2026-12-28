@@ -3537,7 +3537,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-11-19-PostGIS Day 2026,language:english,tech:postgis,tech:postgresql,topic:gis,topic:open-source
 2026-11-19-PyCon Sweden 2026,language:english,tech:python,topic:python,topic:open-source
 2026-11-20-ARIA Community,language:english,tech:accessibility,topic:web
-2026-11-20-DevFest Lokoja 2026,language:english,tech:android,topic:google,topic:developer
 2026-11-20-PWNORDIE 2026,language:english,tech:security,topic:ctf
 2026-11-21-DevFest Lafia 2026,language:english,tech:android,topic:google,topic:developer
 2026-11-21-DevFest Yaoundé 2026,language:french,tech:android,topic:google,topic:developer
@@ -3909,7 +3908,6 @@ event_id,tag1,tag2,tag3,tag4,tag5,tag6
 2026-11-28-.NET Conf 2026 Ahmedabad,language:english,tech:dotnet,topic:developers,topic:community
 2026-11-30-Global Security Bootcamp Melbourne 2026,language:english,topic:security,topic:bootcamp,topic:training
 2026-12-05-DevFest Ottawa 2026,language:english,tech:google,topic:developers,topic:ai,topic:agents,topic:security
-2026-12-05-Devfest Yola 2026,language:english,tech:google,topic:developers,topic:community
 2026-12-10-Open Compliance Summit 2026,language:english,topic:compliance,topic:security,topic:open-source
 2026-12-12-Pune DevCon 2026,language:english,topic:developers,topic:community
 2026-12-12-PyTorch Day 2026,language:chinese,tech:pytorch,topic:machine-learning,topic:open-source
