@@ -13,7 +13,8 @@
     "react-dom": "^18.2.0",
     "react-leaflet": "^4.2.1",
     "react-router-dom": "7.18.7",
-    "react-select": "^5.10.2"
+    "react-select": "^5.10.2",
+    "webmcp-tools": "^0.1.2"
   },
   "scripts": {
     "start": "vite",
