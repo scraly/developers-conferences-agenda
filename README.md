@@ -650,6 +650,7 @@ All the data (past and coming) are available publicly in JSON:
 * 21-26: [JChampions Conference](https://jchampionsconf.com) - Online
 * 21: [Conf42 DevOps 2027](https://www.conf42.com/devops2027) - Online <a href="https://cfp.ninja/e/conf42-devops-2027"><img alt="CFP Conf42 DevOps 2027" src="https://img.shields.io/static/v1?label=CFP&message=until%2024-December-2026&color=red"></a>
 * 22: [KCD Panama 2027](https://community2.cncf.io/events/details/cncf-kcd-panama-presents-kcd-panama-2026/) - Panama City (Panama)
+* 22: [We Shield Cyber 2026](https://wsc.kucc.ku.edu.np) - Dhulikhel (Nepal) <a href="https://sessionize.com/weshieldcyber2026/"><img alt="CFP We Shield Cyber 2026" src="https://img.shields.io/static/v1?label=CFP&message=until%2016-January-2027&color=green"></a>
 * 22-23: [Bitbash 2027](https://www.bitbash.nl/) - Veenendaal (Netherlands) <a href="https://sessionize.com/bitbash-2027"><img alt="CFP Bitbash" src="https://img.shields.io/static/v1?label=CFP&message=until%2015-September-2026&color=red"></a>
 * 22-23: [PyCon CI 2027](https://pycon.ci/) - Abidjan (Ivory Coast)
 * 23: [PHPBenelux](https://conference.phpbenelux.eu) - Edegem (Belgium) <a href="https://sessionize.com/phpbenelux-2027"><img alt="CFP PHPBenelux" src="https://img.shields.io/static/v1?label=CFP&message=until%2021-October-2026&color=red"></a>
