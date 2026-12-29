@@ -1,9 +1,10 @@
 import React, { useEffect, useRef } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import 'styles/ListView.css';
 
 import {useYearEvents} from 'app.hooks';
 import { useFilters } from 'app.hooks';
-import {getMonthName, getMonthNames, getTranslatedMonthName} from 'utils';
+import {getMonthName, getMonthNameFromParam, getMonthNames, getTranslatedMonthName, getTranslatedMonthNameShort} from 'utils';
 import ShortDate from 'components/ShortDate/ShortDate';
 import FavoriteButton from 'components/FavoriteButton/FavoriteButton';
 import TagBadges from 'components/TagBadges/TagBadges';
@@ -79,18 +80,54 @@ const ListView = () => {
 
   const [editEvent, setEditEvent] = React.useState(null);
 
-  const currentMonthName = getMonthName(new Date().getMonth());
-  const currentMonthRef = useRef(null);
+  const [searchParams, setSearchParams] = useSearchParams();
+  const selectedMonth = getMonthNameFromParam(searchParams.get('month'));
+  const monthRefs = useRef({});
+  const isFirstRender = useRef(true);
 
+  const scrollToMonth = (month) => {
+    monthRefs.current[month]?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  };
+
+  // Scroll to the month of the URL, or to the current month when the list opens without one
   useEffect(() => {
-    if (currentMonthRef.current) {
-      setTimeout(() => {
-        currentMonthRef.current.scrollIntoView({ behavior: 'smooth', block: 'start' });
-      }, 100);
+    const month = selectedMonth || (isFirstRender.current ? getMonthName(new Date().getMonth()) : null);
+    isFirstRender.current = false;
+    if (month) {
+      setTimeout(() => scrollToMonth(month), 100);
     }
-  }, []);
+  }, [selectedMonth]);
+
+  const handleMonthClick = (month) => {
+    if (month === selectedMonth) {
+      scrollToMonth(month);
+      return;
+    }
+    const newSearchParams = new URLSearchParams(searchParams);
+    newSearchParams.set('month', getMonthNames().indexOf(month) + 1);
+    setSearchParams(newSearchParams);
+  };
 
   return (
+    <>
+    {filters.sort !== 'attendees' && monthOrder.length > 1 ? (
+      <nav aria-label={t('months.goToMonth')} className="month-navigation">
+        {monthOrder.map(month => {
+          const monthIndex = getMonthNames().indexOf(month);
+          return (
+            <button
+              aria-current={month === selectedMonth ? 'true' : undefined}
+              aria-label={getTranslatedMonthName(monthIndex, t)}
+              key={month}
+              onClick={() => handleMonthClick(month)}
+              type="button"
+            >
+              {getTranslatedMonthNameShort(monthIndex, t)}
+            </button>
+          );
+        })}
+      </nav>
+    ) : null}
     <div className="listView">
       {monthOrder.map(month => {
         const monthIndex = getMonthNames().indexOf(month);
@@ -98,7 +135,7 @@ const ListView = () => {
         
         return (
           <React.Fragment key={month}>
-            <h1 ref={month === currentMonthName ? currentMonthRef : null}>{filters.sort === 'attendees'
+            <h1 ref={element => { monthRefs.current[month] = element; }}>{filters.sort === 'attendees'
               ? t('filters.sortAttendees')
               : filters.sort === 'cfp' 
               ? t('months.monthCfpDeadlines').replace('{month}', translatedMonth)
@@ -186,6 +223,7 @@ const ListView = () => {
         <EditEventInlineForm event={editEvent} onClose={() => setEditEvent(null)} />
       )}
     </div>
+    </>
   );
 };
 

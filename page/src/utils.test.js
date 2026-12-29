@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest'
 
-import { createUTCDate, formatDate, getUTCDateValue, isSameUTCDate, isUTCDateInRange } from './utils.js'
+import { createUTCDate, formatDate, getMonthNameFromParam, getUTCDateValue, isSameUTCDate, isUTCDateInRange } from './utils.js'
 
 describe('UTC date helpers', () => {
   it('formats UTC event timestamps without shifting the day', () => {
@@ -25,5 +25,16 @@ describe('UTC date helpers', () => {
     expect(isUTCDateInRange(selectedDay, startDate, endDate)).toBe(true)
     expect(isUTCDateInRange(createUTCDate(2025, 5, 14), startDate, endDate)).toBe(true)
     expect(isUTCDateInRange(createUTCDate(2025, 5, 10), startDate, endDate)).toBe(false)
+  })
+})
+
+describe('getMonthNameFromParam', () => {
+  it('returns the name of a month number', () => {
+    expect(getMonthNameFromParam('1')).toBe('January')
+    expect(getMonthNameFromParam('12')).toBe('December')
+  })
+
+  it.each([null, '', '0', '13', '1.5', '01', 'may'])('returns null for %j', (param) => {
+    expect(getMonthNameFromParam(param)).toBeNull()
   })
 })
