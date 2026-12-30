@@ -1,5 +1,6 @@
 import React from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
+import { MemoryRouter } from 'react-router-dom'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 
 import CfpView from '../CfpView/CfpView'
@@ -28,7 +29,7 @@ vi.mock('../../contexts/FavoritesContext', () => ({ useFavoritesContext: () => (
 vi.mock('components/TagBadges/TagBadges', () => ({ default: () => null }))
 vi.mock('components/EditEventForm/EditEventInlineForm', () => ({ default: () => null }))
 
-const getMonths = (view) => [...renderToStaticMarkup(view).matchAll(/<h1>(.*?)<\/h1>/g)].map((match) => match[1])
+const getMonths = (view) => [...renderToStaticMarkup(<MemoryRouter>{view}</MemoryRouter>).matchAll(/<h1>(.*?)<\/h1>/g)].map((match) => match[1])
 
 describe('month sections in a time zone behind UTC', () => {
   beforeEach(() => vi.stubEnv('TZ', 'America/New_York'))

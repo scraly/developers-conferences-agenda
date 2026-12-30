@@ -1,3 +1,42 @@
+.month-navigation {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  gap: 0.25rem;
+  padding: 0.5rem 1rem;
+  background-color: var(--bg-primary);
+}
+
+.month-navigation button {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--border-color);
+  border-radius: 3px;
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.month-navigation button:hover,
+.month-navigation button[aria-current] {
+  border-color: var(--color-primary);
+}
+
+/* Keep the title of the month visible below the sticky month navigation */
+.listView h1 {
+  scroll-margin-top: 4rem;
+}
+
+@media screen and (max-width: 768px) {
+  .month-navigation {
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding: 0.5rem;
+  }
+}
+
 .listView {
   display: flex;
   gap: 0.5rem;

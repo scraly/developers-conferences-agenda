@@ -1,5 +1,6 @@
 const fs=require('fs');
 const { findSimilarEvents } = require('./duplicateEvents');
+const { splitEventRow } = require('./mdParser');
 
 const ROOT= "../"
 const MAIN_INPUT = ROOT+"README.md"
@@ -262,9 +263,7 @@ const duplicateMetadataValidator = () => {
         .slice(1)
         .map((line) => line.trim())
         .filter((line) => line.length > 0 && !line.startsWith("#"))
-        // Event ids may contain commas, so split at the first metadata field
-        // boundary instead of at every comma.
-        .map((line) => line.split(/,(?=(?:attendees|recording):)/)[0]);
+        .map((line) => splitEventRow(line, ['attendees', 'recording']).eventId);
     const uniqueEventIds = new Set();
     const duplicates = [];
 
