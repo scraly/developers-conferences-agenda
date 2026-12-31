@@ -3,7 +3,7 @@ import 'styles/CfpView.css';
 import { CalendarClock } from 'lucide-react';
 
 import { useCfpEvents, useFilters } from 'app.hooks';
-import { getMonthName, getMonthNames, getTranslatedMonthName } from 'utils';
+import { getMonthName, getMonthNames, getTranslatedMonthName, getUTCMonth } from 'utils';
 import { flag } from 'country-emoji';
 import FavoriteButton from '../FavoriteButton/FavoriteButton';
 import TagBadges from 'components/TagBadges/TagBadges';
@@ -30,7 +30,7 @@ const CfpView = () => {
 
   const eventsByMonth = events.reduce((acc, cur) => {
     let monthKey;
-    monthKey = getMonthName(new Date(cur.cfp.untilDate).getMonth());
+    monthKey = getMonthName(getUTCMonth(cur.cfp.untilDate));
     if (!acc[monthKey]) {
       acc[monthKey] = [];
     }

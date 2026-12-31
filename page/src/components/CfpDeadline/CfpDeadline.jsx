@@ -3,7 +3,7 @@ import { Clock, AlertCircle } from 'lucide-react';
 import { isToday, isTomorrow, addDays } from 'date-fns';
 import 'styles/CfpDeadline.css';
 import { useTranslation } from 'contexts/LanguageContext';
-import { getTranslatedMonthName } from 'utils';
+import { getTranslatedMonthName, getUTCDay, getUTCMonth, getUTCYear } from 'utils';
 
 const isInTwoDays = (date) => {
   const twoDaysFromNow = addDays(new Date(), 2);
@@ -14,7 +14,8 @@ const isInTwoDays = (date) => {
 
 const CfpDeadline = ({ until, untilDate }) => {
   const { t } = useTranslation();
-  const date = new Date(untilDate);
+  // untilDate is midnight UTC, take the same calendar day in the visitor's time zone
+  const date = new Date(getUTCYear(untilDate), getUTCMonth(untilDate), getUTCDay(untilDate));
   const isUrgent = isToday(date);
   const isClosingSoon = isTomorrow(date) || isInTwoDays(date);
 
