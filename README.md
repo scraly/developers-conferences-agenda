@@ -1282,6 +1282,7 @@ All the data (past and coming) are available publicly in JSON:
 * 9: [AGNTSummit Tokyo](https://events.linuxfoundation.org/agntsummit-tokyo/) - Tokyo (Japan)
 * 10-12: [GopherConAU 2027](https://gophercon.com.au/) - Sydney (Australia)
 * 10-12: [Singapore FinTech Festival 2027](https://www.fintechfestival.sg/) - Singapore (Singapore) & Online
+* 11-12: [Tokyo Test Fest](https://tokyotestfest.com/en/) - Tokyo (Japan)
 * 16-17: [Azure Summit 2027](https://events.m365-summits.de/AzureSummit1617November2027) - Online
 * 17: [AGNTSummit Nairobi](https://events.linuxfoundation.org/agntsummit-nairobi/) - Nairobi (Kenya)
 * 17-18: [Agentic Engineering Days Zurich 2027](https://www.agenticdays.com/) - Zurich (Switzerland)
